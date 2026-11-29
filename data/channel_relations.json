@@ -6,8 +6,8 @@
     "channel_b_name": "AI Explained",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:47:26.918175+00:00"
+    "description": "Karpathy频道可能侧重LLM的技术实现与底层原理，而AI Explained则聚焦于LLM的产业动态、社会影响及宏观分析，两者在内容上形成互补。",
+    "generated_at": "2026-11-29T20:00:00.679510+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -17,7 +17,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:47:42.028939+00:00"
+    "generated_at": "2026-11-29T20:00:25.346643+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -26,8 +26,8 @@
     "channel_b_name": "Two Minute Papers",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:47:57.106039+00:00"
+    "description": "Andrej Karpathy频道可能侧重LLM的工程实现与技术细节，而Two Minute Papers则关注LLM的前沿研究进展及行业应用，两者内容互补。",
+    "generated_at": "2026-11-29T20:00:46.108873+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -37,7 +37,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:48:12.191000+00:00"
+    "generated_at": "2026-11-29T20:01:06.811973+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -47,7 +47,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:48:27.266266+00:00"
+    "generated_at": "2026-11-29T20:01:37.332438+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -56,8 +56,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:48:42.347557+00:00"
+    "description": "Andrej Karpathy频道虽暂无数据但预期会专注于LLM技术实现，而David Shapiro频道则侧重于其社会经济影响及批判性分析，两者从不同维度互补地探讨LLM/AI话题。",
+    "generated_at": "2026-11-29T20:02:03.083258+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -66,8 +66,8 @@
     "channel_b_name": "Yannic Kilcher",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:48:57.421045+00:00"
+    "description": "“AI Explained”频道主要聚焦大语言模型的产业动态与宏观分析；而Yannic Kilcher频道虽无足够内容数据，但两者在LLM领域可望通过涵盖不同细分侧重而形成互补关系。",
+    "generated_at": "2026-11-29T20:02:37.302844+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -76,8 +76,8 @@
     "channel_b_name": "Sam Witteveen",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:49:12.489172+00:00"
+    "description": "A频道专注于大语言模型产业动态与深度分析，而B频道因新设缺乏足够内容，两者在当前内容上无直接重叠，但可能在LLM/AI领域提供不同侧重的互补视角。",
+    "generated_at": "2026-11-29T20:03:10.875883+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -87,7 +87,7 @@
     "topic_overlap": 0.222,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:49:27.569722+00:00"
+    "generated_at": "2026-11-29T20:03:28.614276+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -97,7 +97,7 @@
     "topic_overlap": 0.385,
     "relation_type": "complementary",
     "description": "两者在38%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:49:42.647858+00:00"
+    "generated_at": "2026-11-29T20:03:46.949210+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -106,8 +106,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.429,
     "relation_type": "complementary",
-    "description": "两者在43%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:49:57.749430+00:00"
+    "description": "AI Explained 侧重LLM产业动态、社会影响及宏观分析，Prompt Engineering 则深入探讨LLM应用、技术细节与性能优化，两者形成互补。",
+    "generated_at": "2026-11-29T20:04:07.247139+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -117,7 +117,7 @@
     "topic_overlap": 0.5,
     "relation_type": "complementary",
     "description": "两者在50%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:50:12.828403+00:00"
+    "generated_at": "2026-11-29T20:04:22.359005+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -126,8 +126,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.556,
     "relation_type": "complementary",
-    "description": "两者在56%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:50:27.890876+00:00"
+    "description": "AI Explained频道侧重深度解读LLM的技术发展、产业动态及前沿报告，而David Shapiro频道则通过批判性视角探讨LLM对社会经济和政治格局的深远影响，两者互为补充。",
+    "generated_at": "2026-11-29T20:04:44.103170+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -136,8 +136,8 @@
     "channel_b_name": "AI Jason",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:50:42.971864+00:00"
+    "description": "A频道（假设其内容延续Yannic Kilcher一贯的深度分析风格）侧重于LLM/AI的理论解析与模型机制，而B频道则专注于LLM的实际应用、工具集成及自动化工作流，两者从不同层面互相补充。",
+    "generated_at": "2026-11-29T20:05:05.805864+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -147,7 +147,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:50:58.051410+00:00"
+    "generated_at": "2026-11-29T20:05:20.905446+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -156,8 +156,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:51:13.126626+00:00"
+    "description": "B频道专注于LLM的前沿应用、技术挑战及性能优化，而Yannic Kilcher频道（尽管是新频道暂无数据）通常被认知为深入解读AI研究和基础理论，两者在实践与理论层面形成互补。",
+    "generated_at": "2026-11-29T20:06:24.118481+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -167,7 +167,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:51:28.243220+00:00"
+    "generated_at": "2026-11-29T20:06:41.764511+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -177,7 +177,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:51:43.319104+00:00"
+    "generated_at": "2026-11-29T20:06:56.876162+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -187,7 +187,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:51:58.396181+00:00"
+    "generated_at": "2026-11-29T20:07:11.970167+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -197,7 +197,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:52:13.474763+00:00"
+    "generated_at": "2026-11-29T20:07:27.094264+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -206,8 +206,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:52:28.536477+00:00"
+    "description": "由于频道A内容尚不明确，但若其与频道B均聚焦LLM/AI且无主题重叠，则两者可能从不同视角提供互补内容。",
+    "generated_at": "2026-11-29T20:07:52.938963+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -217,7 +217,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:52:43.626896+00:00"
+    "generated_at": "2026-11-29T20:08:08.046752+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -227,7 +227,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-29T05:52:58.721874+00:00"
+    "generated_at": "2026-11-29T20:08:23.761736+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -237,7 +237,7 @@
     "topic_overlap": 0.417,
     "relation_type": "complementary",
     "description": "两者在42%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:53:13.794778+00:00"
+    "generated_at": "2026-11-29T20:08:38.876382+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -246,8 +246,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.357,
     "relation_type": "complementary",
-    "description": "两者在36%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:53:28.875657+00:00"
+    "description": "AI Jason侧重LLM的实战应用与工具组合，而Prompt Engineering则深入探讨LLM的前沿技术与模型优化，两者互为补充，一个重落地实践，一个重技术洞察。",
+    "generated_at": "2026-11-29T20:08:59.047280+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -257,7 +257,7 @@
     "topic_overlap": 0.417,
     "relation_type": "complementary",
     "description": "两者在42%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:53:43.957505+00:00"
+    "generated_at": "2026-11-29T20:09:14.154144+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -267,7 +267,7 @@
     "topic_overlap": 0.444,
     "relation_type": "complementary",
     "description": "两者在44%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:53:59.030641+00:00"
+    "generated_at": "2026-11-29T20:09:29.283522+00:00"
   },
   {
     "channel_a_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -276,8 +276,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.733,
     "relation_type": "complementary",
-    "description": "两者在73%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:54:14.113968+00:00"
+    "description": "Two Minute Papers 关注LLM的宏观应用与社会影响，而 Prompt Engineering 则深入探讨其技术细节与前沿优化，两者提供互补的视角。",
+    "generated_at": "2026-11-29T20:09:50.070859+00:00"
   },
   {
     "channel_a_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -287,7 +287,7 @@
     "topic_overlap": 0.714,
     "relation_type": "complementary",
     "description": "两者在71%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:54:29.180155+00:00"
+    "generated_at": "2026-11-29T20:10:05.205558+00:00"
   },
   {
     "channel_a_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -297,7 +297,7 @@
     "topic_overlap": 0.667,
     "relation_type": "complementary",
     "description": "两者在67%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:54:44.263671+00:00"
+    "generated_at": "2026-11-29T20:10:20.343607+00:00"
   },
   {
     "channel_a_id": "UCDq7SjbgRKty5TgGafW8Clg",
@@ -307,7 +307,7 @@
     "topic_overlap": 0.857,
     "relation_type": "complementary",
     "description": "两者在86%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:54:59.342950+00:00"
+    "generated_at": "2026-11-29T20:10:35.441636+00:00"
   },
   {
     "channel_a_id": "UCDq7SjbgRKty5TgGafW8Clg",
@@ -317,7 +317,7 @@
     "topic_overlap": 0.571,
     "relation_type": "complementary",
     "description": "两者在57%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:55:14.415028+00:00"
+    "generated_at": "2026-11-29T20:10:50.542101+00:00"
   },
   {
     "channel_a_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
@@ -326,7 +326,7 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.667,
     "relation_type": "complementary",
-    "description": "两者在67%的LLM主题上有重叠",
-    "generated_at": "2026-11-29T05:55:29.477705+00:00"
+    "description": "Channel A深入探讨LLM的技术瓶颈与研究前沿，而Channel B则分析其对产业与社会的深远影响，两者从不同维度互补。",
+    "generated_at": "2026-11-29T20:11:10.314106+00:00"
   }
 ]
