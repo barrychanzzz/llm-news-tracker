@@ -8,18 +8,18 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:51.853473+00:00",
-    "updated_at": "2026-11-29T19:57:32.453536+00:00"
+    "updated_at": "2026-11-30T06:19:20.213142+00:00"
   },
   {
     "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
     "name": "AI Explained",
     "url": "https://www.youtube.com/@aiexplained-official",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
-    "content_focus": "“AI Explained”频道主要聚焦大语言模型（LLM）的产业动态、社会影响、安全对齐及性能评估。它通过深入解读前沿报告、行业新闻和专家观点，以独特的视角提供对LLM技术发展及其深层意义的独到分析。该频道尤其适合希望全面把握LLM领域最新趋势、潜在风险及全局视野的专业人士与爱好者。",
+    "content_focus": "该频道深入解读LLM领域的最新进展，从行业事件、新模型发布、安全与对齐问题，到对复杂研究报告的深度解析，提供全面且独特的视角。对于希望紧跟LLM前沿、深入理解其技术及社会影响的专业人士、研究者和爱好者，该频道是获取高质量分析的理想选择。",
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:54.105017+00:00",
-    "updated_at": "2026-11-29T19:57:32.613752+00:00"
+    "updated_at": "2026-11-30T06:19:20.260213+00:00"
   },
   {
     "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -30,7 +30,7 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:56.931738+00:00",
-    "updated_at": "2026-11-29T19:57:32.679788+00:00"
+    "updated_at": "2026-11-30T06:19:20.298117+00:00"
   },
   {
     "channel_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -41,61 +41,61 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:58.979663+00:00",
-    "updated_at": "2026-11-29T19:57:32.788007+00:00"
+    "updated_at": "2026-11-30T06:19:20.485938+00:00"
   },
   {
     "channel_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
     "name": "AI Jason",
     "url": "https://www.youtube.com/@AIJasonZ",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw",
-    "content_focus": "AI Jason频道主要聚焦于LLM的代理能力、工具使用及多模态应用，特色在于提供实战性的AI工具组合与自动化工作流解决方案。它通过演示如何将不同AI模型和工具高效结合，帮助开发者、创业者和内容创作者将先进的LLM技术落地应用，以提升生产力或构建创新系统。特别适合寻求实际AI落地策略和自动化方案的实践者。",
+    "content_focus": "该频道深入探讨大语言模型的代理（Agent）应用与工具使用，并着重于如何巧妙组合多模态AI和各种工具，以实现高效自动化工作流。对于希望利用LLM进行自动化、提高生产力或开展AI驱动营销活动的开发者、创业者和技术爱好者，该频道提供了大量实用的方法和工具组合策略。",
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:25:03.963499+00:00",
-    "updated_at": "2026-11-29T19:57:32.836391+00:00"
+    "updated_at": "2026-11-30T06:19:20.524445+00:00"
   },
   {
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "name": "Two Minute Papers",
     "url": "https://www.youtube.com/@TwoMinutePapers",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
-    "content_focus": "Two Minute Papers频道主要关注大型语言模型（LLM）的行业应用、社会影响、前沿研究进展及认知能力。它通过与Dr. Károly Zsolnai-Fehér等专家的对话形式，深入浅出地解析DeepMind和Claude AI等重大突破，特别适合希望全面了解LLM最新动态、行业趋势及其深远影响的研究者、行业人士及AI爱好者。",
+    "content_focus": "主要关注Industry & Society相关内容",
     "is_seed": true,
     "active_score": 3,
     "added_at": "2026-05-13T09:25:06.568868+00:00",
-    "updated_at": "2026-11-29T19:57:32.894284+00:00"
+    "updated_at": "2026-11-30T06:19:20.565203+00:00"
   },
   {
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "name": "Prompt Engineering",
     "url": "https://www.youtube.com/@engineerprompt",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDq7SjbgRKty5TgGafW8Clg",
-    "content_focus": "“Prompt Engineering”频道主要聚焦大型语言模型（LLM）的前沿应用，涵盖多模态、LLM代理、模型评估与基准测试以及高级提示工程等核心话题。其独特之处在于深入探讨LLM的最新进展、技术挑战（如上下文腐烂）及性能优化（如模型蒸馏），提供对模型能力、训练方法和实际应用问题解决的深刻见解。对于希望深入了解LLM技术细节、追求前沿开发和解决实际问题的AI研究者、开发者及工程师来说，该频道极具参考价值。",
+    "content_focus": "主要关注Multimodal相关内容",
     "is_seed": true,
     "active_score": 2,
     "added_at": "2026-05-13T09:25:08.955538+00:00",
-    "updated_at": "2026-11-29T19:57:33.037940+00:00"
+    "updated_at": "2026-11-30T06:19:20.605927+00:00"
   },
   {
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "name": "Machine Learning Street Talk",
     "url": "https://www.youtube.com/@MachineLearningStreetTalk",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
-    "content_focus": "Machine Learning Street Talk 频道主要深入探讨大语言模型 (LLM) 的研究与认知、行业应用、评估基准及多模态和推理等核心议题。其独特之处在于邀请顶尖专家进行批判性、前瞻性的深度对话，剖析LLM的技术瓶颈、实践挑战乃至哲学思辨。该频道非常适合希望对LLM有深刻理解、追求深度洞察的研究者、开发者和高级从业者。",
+    "content_focus": "主要关注Research & Cognition相关内容",
     "is_seed": true,
     "active_score": 7,
     "added_at": "2026-05-13T09:25:12.030214+00:00",
-    "updated_at": "2026-11-29T19:57:33.106834+00:00"
+    "updated_at": "2026-11-30T06:19:20.642805+00:00"
   },
   {
     "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
     "name": "David Shapiro",
     "url": "https://www.youtube.com/@DaveShap",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvKRFNawVcuz4b9ihUTApCg",
-    "content_focus": "David Shapiro频道主要探讨大型语言模型（LLM）在产业与社会层面的广泛影响。他常结合其“后劳动经济学”理论，对LLM相关的行业趋势、政策动向及社会变革进行深入且带有批判性的个人分析。该频道特别适合关注AI对未来社会、经济和政治格局影响的观众，尤其是那些寻求独到见解和深刻批判性思考的用户。",
+    "content_focus": "主要关注Industry & Society相关内容",
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:25:15.878631+00:00",
-    "updated_at": "2026-11-29T19:57:33.169185+00:00"
+    "updated_at": "2026-11-30T06:19:20.680848+00:00"
   }
 ]
