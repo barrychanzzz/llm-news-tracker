@@ -6,8 +6,8 @@
     "channel_b_name": "AI Explained",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:21:18.644493+00:00"
+    "description": "Karpathy频道预计侧重LLM的技术原理与实现，而AI Explained则聚焦行业动态和模型评测，两者在LLM领域提供不同维度，相互补充。",
+    "generated_at": "2026-12-01T01:10:03.072637+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -17,7 +17,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:21:33.727984+00:00"
+    "generated_at": "2026-12-01T01:10:20.039372+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -26,8 +26,8 @@
     "channel_b_name": "Two Minute Papers",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:21:48.802379+00:00"
+    "description": "Karpathy 的频道预计深入探讨LLM的工程实现与核心机制，Two Minute Papers则专注于LLM的最新研究概览、应用与影响，两者内容互补。",
+    "generated_at": "2026-12-01T01:10:42.175123+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -36,8 +36,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:22:03.876830+00:00"
+    "description": "A 频道（Karpathy）可能侧重 LLM 的底层构建与原理，而 B 频道则专注于前沿应用与模型评估，二者形成互补。",
+    "generated_at": "2026-12-01T01:11:04.287545+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -46,8 +46,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:22:18.980774+00:00"
+    "description": "Karpathy 的频道可能更侧重于基础原理与实践构建，而 Machine Learning Street Talk 则深入探讨研究与认知层面的问题，两者互补。",
+    "generated_at": "2026-12-01T01:11:25.398924+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -56,8 +56,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:22:34.059105+00:00"
+    "description": "A频道（基于其背景推断）侧重AI/LLM的技术与工程实现，B频道则深入探讨其对社会、经济及政治的广泛影响，两者提供了互补的视角。",
+    "generated_at": "2026-12-01T01:11:45.300092+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -66,8 +66,8 @@
     "channel_b_name": "Yannic Kilcher",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:22:49.157360+00:00"
+    "description": "尽管频道B缺乏具体内容数据，但鉴于两个频道都关注LLM/AI主题，它们的内容可能在不同层面互补。",
+    "generated_at": "2026-12-01T01:12:11.358737+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -76,8 +76,8 @@
     "channel_b_name": "Sam Witteveen",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:23:04.268974+00:00"
+    "description": "A频道深入解读LLM前沿报告与行业动态，而B频道作为新频道，目前与A频道内容主题无重叠，预示着二者可能在LLM/AI领域提供互补视角。",
+    "generated_at": "2026-12-01T01:12:37.023557+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -86,8 +86,8 @@
     "channel_b_name": "AI Jason",
     "topic_overlap": 0.222,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:23:19.366356+00:00"
+    "description": "AI Explained 侧重于大语言模型的理论前沿、行业动态与性能分析，而 AI Jason 则专注于大语言模型的实战应用、工具整合与自动化工作流，两者共同构成了LLM领域的宏观洞察与微观实践的互补视角。",
+    "generated_at": "2026-12-01T01:12:57.347021+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -96,8 +96,8 @@
     "channel_b_name": "Two Minute Papers",
     "topic_overlap": 0.385,
     "relation_type": "complementary",
-    "description": "两者在38%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:23:34.467503+00:00"
+    "description": "“AI Explained”侧重对LLM新模型和前沿报告进行深入分析与实测数据解读，而“Two Minute Papers”则通过专家对话形式探讨LLM的应用、影响及研究进展，两者内容互补，共同为观众提供全面视角。",
+    "generated_at": "2026-12-01T01:13:17.539589+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -106,8 +106,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.429,
     "relation_type": "complementary",
-    "description": "两者在43%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:23:49.543057+00:00"
+    "description": "AI Explained 侧重于LLM行业动态与前沿报告的宏观分析，Prompt Engineering 则专注于模型的实践应用与技术优化，二者形成互补。",
+    "generated_at": "2026-12-01T01:13:38.382109+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -116,8 +116,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.5,
     "relation_type": "complementary",
-    "description": "两者在50%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:24:04.640049+00:00"
+    "description": "AI Explained侧重于LLM行业的宏观动态和前沿进展分析，而Machine Learning Street Talk则通过专家访谈深入探讨LLM背后的研究与技术细节，两者互为补充，为观众提供全面视角。",
+    "generated_at": "2026-12-01T01:13:58.542117+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -126,8 +126,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.556,
     "relation_type": "complementary",
-    "description": "两者在56%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:24:19.721443+00:00"
+    "description": "AI Explained侧重于LLM技术前沿与行业动态，David Shapiro则分析其社会经济与政治影响，两者视角互补。",
+    "generated_at": "2026-12-01T01:14:18.903914+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -136,8 +136,8 @@
     "channel_b_name": "AI Jason",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:24:34.794245+00:00"
+    "description": "AI Jason频道专注于大语言模型的实战应用和自动化工作流，与Yannic Kilcher频道（暂无详细数据）可能侧重的LLM/AI理论或研究方向形成互补。",
+    "generated_at": "2026-12-01T01:14:45.765177+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -147,7 +147,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:24:49.886268+00:00"
+    "generated_at": "2026-12-01T01:15:01.910286+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -156,8 +156,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:25:04.978197+00:00"
+    "description": "A频道可能侧重于AI/LLM的理论与基础研究解读，而B频道则专注于其前沿应用、最新模型评估与工程实践，两者内容互相补充。",
+    "generated_at": "2026-12-01T01:15:24.826626+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -166,8 +166,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:25:20.077852+00:00"
+    "description": "A频道可能侧重于解释AI研究的技术细节和机制，而B频道则提供关于AI研究及其认知影响的专家讨论和批判性分析，两者互补。",
+    "generated_at": "2026-12-01T01:15:47.127194+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -176,8 +176,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:25:35.176690+00:00"
+    "description": "Yannic Kilcher的频道可能侧重LLM的技术实现与研究解读，而David Shapiro的频道则聚焦其深远的社会、经济及政治影响，两者在不同层面互补。",
+    "generated_at": "2026-12-01T01:16:06.354994+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -186,8 +186,8 @@
     "channel_b_name": "AI Jason",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:25:50.273950+00:00"
+    "description": "B频道专注于大语言模型的实战应用和工具整合，而A频道（新频道）作为该领域的新进入者，很可能从不同角度切入，两者在广阔的LLM/AI主题下形成互补。",
+    "generated_at": "2026-12-01T01:16:28.273489+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -197,7 +197,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:26:05.361511+00:00"
+    "generated_at": "2026-12-01T01:16:43.414373+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -207,7 +207,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:26:20.446064+00:00"
+    "generated_at": "2026-12-01T01:16:59.201021+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -216,8 +216,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:26:35.539491+00:00"
+    "description": "Machine Learning Street Talk侧重LLM/AI的深度研究与认知探讨，Sam Witteveen频道若聚焦于实践或入门内容，则两者可形成互补关系。",
+    "generated_at": "2026-12-01T01:17:22.010401+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -227,7 +227,7 @@
     "topic_overlap": 0.0,
     "relation_type": "complementary",
     "description": "两个频道都在LLM领域，但侧重不同",
-    "generated_at": "2026-11-30T06:26:50.639106+00:00"
+    "generated_at": "2026-12-01T01:17:37.153193+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -237,7 +237,7 @@
     "topic_overlap": 0.417,
     "relation_type": "complementary",
     "description": "两者在42%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:27:05.748013+00:00"
+    "generated_at": "2026-12-01T01:17:52.279815+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -247,7 +247,7 @@
     "topic_overlap": 0.357,
     "relation_type": "complementary",
     "description": "两者在36%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:27:20.827875+00:00"
+    "generated_at": "2026-12-01T01:18:07.413608+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -257,7 +257,7 @@
     "topic_overlap": 0.417,
     "relation_type": "complementary",
     "description": "两者在42%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:27:35.901324+00:00"
+    "generated_at": "2026-12-01T01:18:22.563600+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -267,7 +267,7 @@
     "topic_overlap": 0.444,
     "relation_type": "complementary",
     "description": "两者在44%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:27:50.986382+00:00"
+    "generated_at": "2026-12-01T01:18:37.698100+00:00"
   },
   {
     "channel_a_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -277,7 +277,7 @@
     "topic_overlap": 0.733,
     "relation_type": "complementary",
     "description": "两者在73%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:28:06.133356+00:00"
+    "generated_at": "2026-12-01T01:18:52.831499+00:00"
   },
   {
     "channel_a_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -287,7 +287,7 @@
     "topic_overlap": 0.714,
     "relation_type": "complementary",
     "description": "两者在71%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:28:21.205619+00:00"
+    "generated_at": "2026-12-01T01:19:07.998469+00:00"
   },
   {
     "channel_a_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -297,7 +297,7 @@
     "topic_overlap": 0.667,
     "relation_type": "complementary",
     "description": "两者在67%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:28:36.296121+00:00"
+    "generated_at": "2026-12-01T01:19:23.135855+00:00"
   },
   {
     "channel_a_id": "UCDq7SjbgRKty5TgGafW8Clg",
@@ -307,7 +307,7 @@
     "topic_overlap": 0.857,
     "relation_type": "complementary",
     "description": "两者在86%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:28:51.384268+00:00"
+    "generated_at": "2026-12-01T01:19:38.265316+00:00"
   },
   {
     "channel_a_id": "UCDq7SjbgRKty5TgGafW8Clg",
@@ -317,7 +317,7 @@
     "topic_overlap": 0.571,
     "relation_type": "complementary",
     "description": "两者在57%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:29:06.473808+00:00"
+    "generated_at": "2026-12-01T01:19:53.416712+00:00"
   },
   {
     "channel_a_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
@@ -327,6 +327,6 @@
     "topic_overlap": 0.667,
     "relation_type": "complementary",
     "description": "两者在67%的LLM主题上有重叠",
-    "generated_at": "2026-11-30T06:29:21.549427+00:00"
+    "generated_at": "2026-12-01T01:20:08.543799+00:00"
   }
 ]

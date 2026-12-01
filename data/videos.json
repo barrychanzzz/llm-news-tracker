@@ -1,5 +1,62 @@
 [
   {
+    "video_id": "2fslBcnoSJc",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "The creativity bottleneck is real",
+    "url": "https://www.youtube.com/shorts/2fslBcnoSJc",
+    "published_at": "2026-12-01T00:52:46+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "The creativity bottleneck is real.\n\nIsn't it interesting that we've got these magical automation machines that can do (and optimise) almost anything we know how to ask. They're brilliant at turning a what into a how. But they can't come up with the whats, or the whys.\n\nWhen we are being creative; we discover the specification one step at a time. It's open-ended. It turns out that the economy is open-ended too, and AI mostly speeds up the convergent part, optimising pockets of stuff we already kn",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-01T01:07:46.569635+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】The creativity bottleneck is real. Isn't it interesting that we've got these magical automation machines that can do (and optimise) almost anything we know how ",
+      "topics": [
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-01T01:07:46.569802+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "mvqsiQk5iqQ",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Gemini Neon + Code Mode: 95% Fewer Tokens",
+    "url": "https://www.youtube.com/watch?v=mvqsiQk5iqQ",
+    "published_at": "2026-11-30T14:00:32+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Gemini API tool retrieval and code mode cut my agent's input tokens from about 564,000 to 30,000 on the same task, with the same correct answer. This video explains how code mode (code execution with MCP) keeps raw tool results out of the context window, how Gemini's tool retrieval (tool_search and defer_loading) loads only the tool definitions the model asks for, and how to wire the two into one agent. It also covers file slicing, which loads only the pages of a PDF or the cells of a spreadshee",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-01T01:07:32.878694+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Gemini API tool retrieval and code mode cut my agent's input tokens from about 564,000 to 30,000 on the same task, with the same correct answer. This video expl",
+      "topics": [
+        "RAG",
+        "Agent",
+        "Multimodal",
+        "Evaluation & Benchmark"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-01T01:07:32.879066+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "N3lMEjynpr8",
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "channel_name": "Prompt Engineering",
@@ -6087,65 +6144,6 @@
       "speaker": "Unknown",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.864495+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "_36g9LVM3wA",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Fable 5.1 — Anthropic Finally Listened?",
-    "url": "https://www.youtube.com/watch?v=_36g9LVM3wA",
-    "published_at": "2026-09-01T20:11:01+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "In this video, I break down Anthropic’s new Claude Fable 5.1 release, including its improved token efficiency, benchmark results, and what the new cache-read pricing means for real-world costs.\n\nLINKS:\nhttps://www.anthropic.com/claude-fable-and-mythos-5-1\nhttps://pbs.twimg.com/media/HRJoa2QWIAAAOJX?format=png&amp;name=4096x4096\nhttps://x.com/cognition/status/2094849472119374145\nhttps://pbs.twimg.com/media/HRJ4-32XgAAkK3P?format=jpg&amp;name=4096x4096\nPrompt Caching video: https://youtu.be/HDMqDV",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-02T16:00:30.138700+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】In this video, I break down Anthropic’s new Claude Fable 5.1 release, including its improved token efficiency, benchmark results, and what the new cache-read pr",
-      "topics": [
-        "Prompt Engineering",
-        "Multimodal",
-        "Inference Optimization",
-        "Evaluation & Benchmark"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.864552+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "w9RDunJACkc",
-    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-    "channel_name": "Two Minute Papers",
-    "title": "GLM 5.3: Powerful AI Is Becoming Almost Free",
-    "url": "https://www.youtube.com/watch?v=w9RDunJACkc",
-    "published_at": "2026-09-01T09:04:56+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 GLM 5.3 Flash:\nhttps://z.ai/blog/glm-5.3-flash\n\nSources:\nhttps://x.com/louszbd/status/2092694163104113016\nhttps://x.com/semianalysis_/status/2092623833630998556\nhttps://x.com/skalskip92/status/2092748209802154201\nhttps://x.com/louszbd/status/2093047548550525165\nhttps://x.com/atomic_chat_hq/status/2093433913238552712\nhttps://x.com/holytrinity/status/2094093933584257334\nhttps://x.com/KinasRemek/status/20900816118",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-01T16:07:23.857537+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society：GLM 5.3: Powerful AI Is Becoming Almost Free",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "Dr. Károly Zsolnai-Fehér",
-      "technical_level": "Beginner",
-      "analyzed_at": "2026-11-25T07:00:12.864631+00:00",
       "_fallback": true
     }
   }
