@@ -1,5 +1,33 @@
 [
   {
+    "video_id": "rQktQuQajV0",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "Claude's Cryptography AI: Things Got Out of Control",
+    "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+    "published_at": "2026-12-03T09:52:34+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://github.com/anthropics/formal-math/tree/main/lattices\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen S",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-03T14:30:22.613700+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society, Research & Cognition：Claude's Cryptography AI: Things Got Out of Control",
+      "topics": [
+        "Industry & Society",
+        "Research & Cognition"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-03T14:30:22.614085+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "qDpU-JsDfz4",
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "channel_name": "Two Minute Papers",
@@ -24,7 +52,7 @@
       "analyzed_at": "2026-12-02T10:10:06.691884+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "2fslBcnoSJc",
@@ -51,7 +79,7 @@
       "analyzed_at": "2026-12-01T01:07:46.569802+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "mvqsiQk5iqQ",
@@ -81,7 +109,7 @@
       "analyzed_at": "2026-12-01T01:07:32.879066+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "N3lMEjynpr8",
@@ -6022,68 +6050,6 @@
       "speaker": "David Shapiro",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.864166+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "rKUKTIb3Q-o",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "GPT-6 Astra: The harness matters more than you think",
-    "url": "https://www.youtube.com/watch?v=rKUKTIb3Q-o",
-    "published_at": "2026-09-04T13:30:10+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "GPT-6 Astra just solved ARC-AGI 3 thanks to its native harness that preserves thinking and compaction. This video explores how to use these learning in your own harness. \n\nLINKS:\nhttps://arcprize.org/blog/astra\nhttps://openai.com/index/gpt-6-astra/\nhttps://engineerprompt.ai/writing/ox-alpha-harness/\n\nMy voice to text App: whryte.com\nWebsite: https://engineerprompt.ai/\nRAG Beyond Basics Course:\nhttps://prompt-s-site.thinkific.com/courses/rag\nSignup for Newsletter, localgpt:\nhttps://tally.so/r/3y9",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-04T15:48:53.052671+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】GPT-6 Astra just solved ARC-AGI 3 thanks to its native harness that preserves thinking and compaction. This video explores how to use these learning in your own",
-      "topics": [
-        "RAG",
-        "Agent",
-        "Prompt Engineering",
-        "Multimodal"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.864224+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "Spuza-KwTJ4",
-    "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-    "channel_name": "AI Explained",
-    "title": "GPT 6 Astra, so good even OpenAI are worried",
-    "url": "https://www.youtube.com/watch?v=Spuza-KwTJ4",
-    "published_at": "2026-09-04T11:37:27+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Where to start? A new era of cost-efficient AI on a day benchmark-makers got humbled, traders got excited, and AI safety researchers got unnerved. From monitorability losing hold of GPT-6 Astra’s chains of thought to breakthrough discoveries, Fable-mogging and much more…\n\nExclusive Vids ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n00:53 - vs Fable\n05:27 - most impressive results\n13:06 - bonus comparisons (plus trading)\n18:40 - concerning trend\n21:24 - Cot Control\n\nG",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-04T15:48:36.808445+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Where to start? A new era of cost-efficient AI on a day benchmark-makers got humbled, traders got excited, and AI safety researchers got unnerved. From monitora",
-      "topics": [
-        "Inference Optimization",
-        "Evaluation & Benchmark",
-        "Safety & Alignment",
-        "Industry & Society"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.864294+00:00",
       "_fallback": true
     }
   }
