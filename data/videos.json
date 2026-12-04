@@ -1,5 +1,65 @@
 [
   {
+    "video_id": "byLuno5jEe0",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Qwen just released Qwen4-35B-A3B",
+    "url": "https://www.youtube.com/shorts/byLuno5jEe0",
+    "published_at": "2026-12-04T05:15:41+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Qwen just released Qwen4-35B-A3B, the first open-weight Qwen 4 model, under Apache 2.0. It’s a 35B mixture-of-experts model with about 3B active per token, takes text, images and video, and has a 1M-token context. Here is how it compares according to Qwen, and how much memory each quantization needs to run it locally.\n\nQwen’s post: https://x.com/Alibaba_Qwen/status/2128672205282435077\nModel on Hugging Face: https://huggingface.co/Qwen/Qwen4-35B-A3B\nHugging Face blog: https://huggingface.co/blog/",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-04T13:01:12.440086+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Qwen just released Qwen4-35B-A3B, the first open-weight Qwen 4 model, under Apache 2.0. It’s a 35B mixture-of-experts model with about 3B active per token, take",
+      "topics": [
+        "RAG",
+        "Multimodal",
+        "Inference Optimization",
+        "Open Source"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-04T13:01:12.440639+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "KfjOqvJyzXk",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "MedGemma 2: Google’s Medical AI That Runs on a Phone",
+    "url": "https://www.youtube.com/shorts/KfjOqvJyzXk",
+    "published_at": "2026-12-03T19:02:34+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "MedGemma 2 is Google’s new open model for healthcare, built on Gemma 4. It can now call tools: it pulls patient records, writes code to calculate clinical scores and cites guidelines. It comes in two sizes, a 26B mixture of experts (4B active) for hospital servers and a small E4B model that runs offline on phones and laptops.\n\nGoogle’s announcement: https://blog.google/innovation-and-ai/technology/health/medgemma-2/\nTechnical details (Google Research): https://research.google/blog/introducing-me",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-04T13:01:26.930430+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】MedGemma 2 is Google’s new open model for healthcare, built on Gemma 4. It can now call tools: it pulls patient records, writes code to calculate clinical score",
+      "topics": [
+        "Model Architecture",
+        "Evaluation & Benchmark",
+        "Open Source",
+        "Tool Use"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-04T13:01:26.930898+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "rQktQuQajV0",
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "channel_name": "Two Minute Papers",
@@ -25,7 +85,7 @@
       "analyzed_at": "2026-12-03T14:30:22.614085+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "qDpU-JsDfz4",
@@ -52,7 +112,7 @@
       "analyzed_at": "2026-12-02T10:10:06.691884+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "2fslBcnoSJc",
