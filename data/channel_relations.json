@@ -6,8 +6,8 @@
     "channel_b_name": "AI Explained",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "A侧重深度前沿研究与个人洞察，B聚焦行业动态与技术报告解析，两者互补",
-    "generated_at": "2026-12-05T06:10:28.569421+00:00"
+    "description": "A专注于前沿AI技术的深度工程剖析与教育，B擅长速读并解析数百页的复杂行业技术报告，两者在内容形式上形成良好互补",
+    "generated_at": "2026-12-05T19:57:07.421105+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -16,8 +16,8 @@
     "channel_b_name": "AI Jason",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "A侧重底层AI研究与理论教学，B聚焦智能体与自动化工作流的业务落地，两者内容形成互补",
-    "generated_at": "2026-12-05T06:10:51.183555+00:00"
+    "description": "A侧重底层原理与前沿研究，B专注于实操落地与自动化应用，两者在AI领域形成互补",
+    "generated_at": "2026-12-05T19:57:23.101440+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -26,8 +26,8 @@
     "channel_b_name": "Two Minute Papers",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "A侧重于深度技术解析与工程实践，B以精炼的节奏解读前沿科研进展，两者内容相辅相成",
-    "generated_at": "2026-12-05T06:11:13.537140+00:00"
+    "description": "Andrej Karpathy侧重于AI技术底层的深度代码实现与教育，而Two Minute Papers专注于前沿学术论文的视觉化普及，两者内容相辅相成。",
+    "generated_at": "2026-12-05T19:57:38.755568+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -36,8 +36,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "A侧重人工智能基础理论与深度学习教育，B专注大模型前沿应用与实操技巧，两者互补。",
-    "generated_at": "2026-12-05T06:11:35.858514+00:00"
+    "description": "A侧重人工智能基础理论与深度洞察，B聚焦大模型前沿应用与实操案例，两者内容互补。",
+    "generated_at": "2026-12-05T19:57:54.394195+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -46,8 +46,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Andrej Karpathy新频道暂无数据，目前两者无法形成直接的业务关联或互补。",
-    "generated_at": "2026-12-05T06:11:57.875745+00:00"
+    "description": "A侧重个人深度技术洞察与实操，B聚焦前沿学术访谈与行业批判性讨论，两者在AI内容生态上形成互补。",
+    "generated_at": "2026-12-05T19:58:09.979409+00:00"
   },
   {
     "channel_a_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
@@ -56,8 +56,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Andrej Karpathy频道暂无足够数据，无法进行实质性内容对比，目前两者在AI领域的宏观社会探讨与技术实现方向上形成潜在的互补关系。",
-    "generated_at": "2026-12-05T06:12:26.367981+00:00"
+    "description": "由于Andrej Karpathy频道暂无数据，目前无法构成实质性的内容关联，但在AI领域中通常技术极客与宏观哲学视角天然互补",
+    "generated_at": "2026-12-05T19:58:25.761293+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -66,8 +66,8 @@
     "channel_b_name": "Yannic Kilcher",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "AI Explained侧重深度剖析前沿研究与行业动态，两者在宏观AI趋势探讨上具有互补性",
-    "generated_at": "2026-12-05T06:12:48.775679+00:00"
+    "description": "由于Yannic Kilcher频道暂无数据，目前无法进行实质性对比，但在AI大模型领域两者通常分别侧重于论文深度精读与前沿动态解析，理论上具有互补性。",
+    "generated_at": "2026-12-05T19:58:41.455709+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -76,8 +76,8 @@
     "channel_b_name": "Sam Witteveen",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "AI Explained侧重前沿研究与行业趋势剖析，Sam Witteveen专注代码实现与技术实操，两者形成理论与工程的互补。",
-    "generated_at": "2026-12-05T06:13:10.443995+00:00"
+    "description": "AI Explained侧重深度解析前沿技术报告与行业趋势，而Sam Witteveen专注于实操代码与应用落地，两者在LLM领域形成理论与实践的互补",
+    "generated_at": "2026-12-05T19:58:57.175302+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -86,8 +86,8 @@
     "channel_b_name": "AI Jason",
     "topic_overlap": 0.25,
     "relation_type": "complementary",
-    "description": "AI Explained侧重前沿技术研究与行业趋势深度剖析，而AI Jason聚焦AI智能体与工具的实际应用与业务落地，两者相辅相成。",
-    "generated_at": "2026-12-05T06:13:32.680645+00:00"
+    "description": "AI Explained侧重前沿技术报告的深度解析，AI Jason专注AI Agent与工作流的工程实操，两者互为补充",
+    "generated_at": "2026-12-05T19:59:12.834198+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -96,8 +96,8 @@
     "channel_b_name": "Two Minute Papers",
     "topic_overlap": 0.417,
     "relation_type": "complementary",
-    "description": "AI Explained侧重深度剖析行业动态与技术报告，Two Minute Papers擅长快速解读前沿科研突破，两者互补。",
-    "generated_at": "2026-12-05T06:13:48.540441+00:00"
+    "description": "AI Explained侧重深度剖析百页长文与行业趋势，Two Minute Papers擅长将复杂学术论文进行视觉化快速演示，两者内容高度互补",
+    "generated_at": "2026-12-05T19:59:28.431665+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -106,8 +106,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.357,
     "relation_type": "complementary",
-    "description": "AI Explained侧重深度剖析前沿研究与行业大趋势，Prompt Engineering聚焦智能体与提示词等技术实操，两者互补",
-    "generated_at": "2026-12-05T06:14:10.161946+00:00"
+    "description": "AI Explained侧重深度解析前沿技术报告与行业趋势，而Prompt Engineering聚焦于模型评估、提示词工程与实操案例，两者在LLM领域形成理论与应用的互补。",
+    "generated_at": "2026-12-05T19:59:44.266860+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -116,8 +116,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.417,
     "relation_type": "complementary",
-    "description": "AI Explained侧重于深度剖析行业动态与技术报告，Machine Learning Street Talk聚焦于专家访谈与底层原理探讨，两者形成很好的内容互补",
-    "generated_at": "2026-12-05T06:14:30.852366+00:00"
+    "description": "AI Explained侧重深度解析前沿技术报告与行业动态，Machine Learning Street Talk则通过专家访谈探讨底层原理与技术哲学，两者在LLM领域形成内容互补。",
+    "generated_at": "2026-12-05T20:00:00.161100+00:00"
   },
   {
     "channel_a_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
@@ -126,8 +126,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.625,
     "relation_type": "complementary",
-    "description": "AI Explained侧重深度剖析技术前沿与模型进展，而David Shapiro聚焦宏观社会学与经济影响，两者从微观技术与宏观趋势互补。",
-    "generated_at": "2026-12-05T06:14:50.335054+00:00"
+    "description": "A侧重硬核前沿技术的深度解析，B侧重宏观社会与经济影响的哲学探讨，两者互补",
+    "generated_at": "2026-12-05T20:00:15.940609+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -136,8 +136,8 @@
     "channel_b_name": "AI Jason",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Yannic Kilcher暂无足够数据，无法进行深度对比，但基于其学术与底层研究背景，理论上与聚焦AI智能体和业务落地的AI Jason形成内容互补",
-    "generated_at": "2026-12-05T06:15:06.289363+00:00"
+    "description": "A由于数据不足暂无明确侧重点，B专注于AI Agent与自动化工具的实操落地，两者在内容生态上形成互补",
+    "generated_at": "2026-12-05T20:00:32.470760+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -146,8 +146,8 @@
     "channel_b_name": "Two Minute Papers",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Yannic Kilcher暂无足够数据，无法进行深度对比，但基于领域常规，两者未来可能形成技术深度解析与前沿成果速递的互补关系。",
-    "generated_at": "2026-12-05T06:15:27.584523+00:00"
+    "description": "由于Yannic Kilcher暂无足够数据，暂时无法准确评估两者的关联方式，但在AI领域通常呈现理论深度与视觉化科普的互补关系。",
+    "generated_at": "2026-12-05T20:00:48.081420+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -156,8 +156,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Yannic Kilcher暂无数据，Prompt Engineering专注于大模型应用与前沿技术实操，两者在AI领域形成内容互补",
-    "generated_at": "2026-12-05T06:15:49.372528+00:00"
+    "description": "A与B在AI领域各有侧重，共同为观众提供全面的大模型技术视角，形成内容互补。",
+    "generated_at": "2026-12-05T20:01:03.812940+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -166,8 +166,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Yannic Kilcher暂无足够数据，两频道目前无法进行有效的深度内容关联分析。",
-    "generated_at": "2026-12-05T06:16:11.406611+00:00"
+    "description": "由于Yannic Kilcher暂无足够数据，暂时无法准确评估两者的关联关系，但从AI内容生态来看通常形成技术深度与学术访谈的互补。",
+    "generated_at": "2026-12-05T20:01:19.437041+00:00"
   },
   {
     "channel_a_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -176,8 +176,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Yannic Kilcher暂无足够数据，无法准确定义两者的具体关联，但通常该领域频道在技术与宏观视角上具有潜在的互补性。",
-    "generated_at": "2026-12-05T06:16:32.857870+00:00"
+    "description": "由于Yannic Kilcher暂无足够数据，暂时无法准确评估两者的关联关系，但从AI领域的内容生态来看，两者在技术与宏观社科视角上具有潜在的互补性",
+    "generated_at": "2026-12-05T20:01:35.172707+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -186,8 +186,8 @@
     "channel_b_name": "AI Jason",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Sam Witteveen频道暂无数据，两者目前无法有效对比，但AI Jason侧重于AI智能体与自动化工作流的实际应用。",
-    "generated_at": "2026-12-05T06:16:54.478659+00:00"
+    "description": "由于Sam Witteveen频道暂无足够数据，暂时无法准确评估两者的关联关系，但AI Jason专注于AI Agent实操与自动化落地",
+    "generated_at": "2026-12-05T20:01:50.678860+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -196,8 +196,8 @@
     "channel_b_name": "Two Minute Papers",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Sam Witteveen暂无足够数据，两频道目前无法构成有效的对比或交叉引用关系，但在AI领域内容上具有潜在的互补性。",
-    "generated_at": "2026-12-05T06:17:16.959259+00:00"
+    "description": "由于Sam Witteveen暂无足够数据，无法明确具体关系，但理论上其侧重实操的技术频道可与Two Minute Papers的前沿学术速递形成内容互补。",
+    "generated_at": "2026-12-05T20:02:06.485891+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -206,8 +206,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Sam Witteveen频道暂无足够数据，暂时无法准确评估两者的关联关系，但它们同属于LLM与AI技术领域，未来可望在代码实现与前沿解析方面形成互补。",
-    "generated_at": "2026-12-05T06:17:38.667970+00:00"
+    "description": "由于Channel A暂无数据而Channel B专注于前沿LLM技术剖析，两者在内容生态上可形成潜在的互补关系。",
+    "generated_at": "2026-12-05T20:02:22.170112+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -216,8 +216,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "Sam Witteveen暂无足够数据，而Machine Learning Street Talk专注于前沿学术研究与深度访谈，两者在内容深度上形成潜在的互补关系",
-    "generated_at": "2026-12-05T06:18:00.388870+00:00"
+    "description": "A侧重实用的技术应用，B提供前沿的学术探讨，两者在AI内容上形成互补",
+    "generated_at": "2026-12-05T20:02:37.873781+00:00"
   },
   {
     "channel_a_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -226,8 +226,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.0,
     "relation_type": "complementary",
-    "description": "由于Sam Witteveen暂无足够数据，无法形成有效的内容关联，目前两者在数据层面上无重叠。",
-    "generated_at": "2026-12-05T06:18:22.068270+00:00"
+    "description": "由于Sam Witteveen频道暂无足够数据，无法进行有效的深度关联分析。",
+    "generated_at": "2026-12-05T20:02:53.533719+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -236,8 +236,8 @@
     "channel_b_name": "Two Minute Papers",
     "topic_overlap": 0.417,
     "relation_type": "complementary",
-    "description": "AI Jason侧重工程实现与业务落地，Two Minute Papers聚焦前沿科研与技术突破，两者互补。",
-    "generated_at": "2026-12-05T06:18:43.697875+00:00"
+    "description": "AI Jason侧重工程落地与实操演练，Two Minute Papers聚焦前沿学术研究与视觉化呈现，两者在LLM领域形成从理论到实践的完美互补。",
+    "generated_at": "2026-12-05T20:03:09.369164+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -246,8 +246,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.357,
     "relation_type": "complementary",
-    "description": "AI Jason侧重业务场景的自动化落地与工具组合，Prompt Engineering专注于前沿模型评估与技术深度解析，两者互补",
-    "generated_at": "2026-12-05T06:19:05.369796+00:00"
+    "description": "AI Jason侧重AI Agent与自动化工具的实操落地，Prompt Engineering专注于大模型评估与前沿技术剖析，两者在LLM应用开发领域形成互补",
+    "generated_at": "2026-12-05T20:03:25.062970+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -256,8 +256,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.417,
     "relation_type": "complementary",
-    "description": "AI Jason侧重工程实现与业务落地，Machine Learning Street Talk深耕学术前沿与底层原理，两者互补。",
-    "generated_at": "2026-12-05T06:19:21.175719+00:00"
+    "description": "AI Jason侧重实操落地与工作流构建，Machine Learning Street Talk深耕前沿学术与底层原理，两者互为补充",
+    "generated_at": "2026-12-05T20:03:41.039081+00:00"
   },
   {
     "channel_a_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
@@ -266,8 +266,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.444,
     "relation_type": "complementary",
-    "description": "AI Jason侧重技术落地与自动化工作流的应用实践，David Shapiro聚焦AI对未来社会的宏观影响与经济变革，两者内容形成互补。",
-    "generated_at": "2026-12-05T06:19:43.549845+00:00"
+    "description": "AI Jason侧重技术落地与实操演练，David Shapiro关注宏观影响与未来学视角，两者在LLM领域形成工程与理论的互补。",
+    "generated_at": "2026-12-05T20:03:56.786880+00:00"
   },
   {
     "channel_a_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -276,8 +276,8 @@
     "channel_b_name": "Prompt Engineering",
     "topic_overlap": 0.733,
     "relation_type": "complementary",
-    "description": "Two Minute Papers侧重于前沿科研突破的通俗化视觉解读，而Prompt Engineering聚焦于大模型与智能体的实操技术与工程落地，两者在AI内容生态上形成互补。",
-    "generated_at": "2026-12-05T06:20:05.110481+00:00"
+    "description": "Two Minute Papers侧重前沿学术研究与视觉化科普，而Prompt Engineering聚焦大模型工程实现与应用落地，两者相辅相成。",
+    "generated_at": "2026-12-05T20:04:12.288094+00:00"
   },
   {
     "channel_a_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -286,8 +286,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.714,
     "relation_type": "complementary",
-    "description": "Two Minute Papers侧重快速精炼地解读前沿论文，Machine Learning Street Talk则通过深度访谈探讨底层技术原理，两者在AI内容传播上形成科普与深度的互补。",
-    "generated_at": "2026-12-05T06:20:27.335732+00:00"
+    "description": "A侧重前沿学术成果的视觉化科普，B聚焦深度专家访谈与技术哲学探讨，两者在AI内容传播上形成互补",
+    "generated_at": "2026-12-05T20:04:28.039252+00:00"
   },
   {
     "channel_a_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -296,8 +296,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.667,
     "relation_type": "complementary",
-    "description": "A侧重前沿科研与技术的快速视觉化解读，B聚焦宏观社会学与未来经济影响，两者视角互补",
-    "generated_at": "2026-12-05T06:20:49.375770+00:00"
+    "description": "Two Minute Papers侧重前沿学术论文的视觉化科普，David Shapiro聚焦宏观社会与经济影响，两者视角互补",
+    "generated_at": "2026-12-05T20:04:43.652872+00:00"
   },
   {
     "channel_a_id": "UCDq7SjbgRKty5TgGafW8Clg",
@@ -306,8 +306,8 @@
     "channel_b_name": "Machine Learning Street Talk",
     "topic_overlap": 0.857,
     "relation_type": "complementary",
-    "description": "A侧重前沿模型的工程实现与实操应用，B聚焦底层技术原理与学术访谈，两者优势互补。",
-    "generated_at": "2026-12-05T06:21:11.530535+00:00"
+    "description": "Prompt Engineering侧重于前沿大模型的技术应用与工程实现，而Machine Learning Street Talk专注于底层原理与学术研究的深度探讨，两者在LLM领域形成从工程实践到学术理论的互补。",
+    "generated_at": "2026-12-05T20:04:59.258159+00:00"
   },
   {
     "channel_a_id": "UCDq7SjbgRKty5TgGafW8Clg",
@@ -316,8 +316,8 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.571,
     "relation_type": "complementary",
-    "description": "A侧重前沿技术与工程实现，B聚焦宏观社会影响与未来趋势，两者互补",
-    "generated_at": "2026-12-05T06:21:33.179266+00:00"
+    "description": "Prompt Engineering侧重前沿技术与工程落地，而David Shapiro聚焦宏观社会影响与未来学视角，两者互补",
+    "generated_at": "2026-12-05T20:05:15.113738+00:00"
   },
   {
     "channel_a_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
@@ -326,7 +326,7 @@
     "channel_b_name": "David Shapiro",
     "topic_overlap": 0.667,
     "relation_type": "complementary",
-    "description": "Machine Learning Street Talk侧重学术前沿与底层技术探讨，而David Shapiro聚焦宏观社会学与未来经济影响，两者互为补充",
-    "generated_at": "2026-12-05T06:21:55.430375+00:00"
+    "description": "Machine Learning Street Talk侧重学术前沿与底层原理的深度探讨，而David Shapiro聚焦于AI引发的宏观社会与经济变革，两者从技术与社会两个维度形成互补。",
+    "generated_at": "2026-12-05T20:05:31.053764+00:00"
   }
 ]

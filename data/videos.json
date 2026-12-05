@@ -1,5 +1,88 @@
 [
   {
+    "video_id": "NImDGmfDSJQ",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
+    "url": "https://www.youtube.com/shorts/NImDGmfDSJQ",
+    "published_at": "2026-12-05T13:24:45+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Mathematician Julian Gould (Sakana AI) on sophistication - a tweak to Kolmogorov complexity where both a blank canvas and TV static score low, and meaningful structure sits in the middle.\n\nIt looks like a way to measure open-endedness without hand-picking external human constraints. The catch is a theorem: randomised algorithms have a very thin right tail for outputting high-sophistication strings. If high sophistication maps onto open-endedness, we're in pretty bad shape for solving it algorith",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-05T19:54:30.801761+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Mathematician Julian Gould (Sakana AI) on sophistication - a tweak to Kolmogorov complexity where both a blank canvas and TV static score low, and meaningful st",
+      "topics": [
+        "Evaluation & Benchmark",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-05T19:54:30.802125+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "_UAuT0lICmg",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why Firing Linguists Made AI Smarter | Paul Lessard",
+    "url": "https://www.youtube.com/shorts/_UAuT0lICmg",
+    "published_at": "2026-12-05T11:16:38+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Fred Jelinek famously joked that every time he fired a linguist, his NLP system improved. Category theorist and mathematician Paul Lessard explains why ripping hand-crafted parse trees out of language models like BERT worked, and why he wants to build the mathematics that explains how linguistic structure emerges from pure statistics.\n\nFull conversation with Paul Lessard coming soon on Machine Learning Street Talk.\n\n#AI #Linguistics #NLP #BERT #Mathematics #MachineLearning #MLST",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-05T19:54:44.332578+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Fred Jelinek famously joked that every time he fired a linguist, his NLP system improved. Category theorist and mathematician Paul Lessard explains why ripping ",
+      "topics": [
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-05T19:54:44.332734+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "RDgVafTlQAk",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "We're Paying AI Labs to Own Our Math | Paul Lessard",
+    "url": "https://www.youtube.com/shorts/RDgVafTlQAk",
+    "published_at": "2026-12-05T10:43:56+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "When researchers ask frontier models whether a mathematical result is already known, they are feeding unpublished ideas straight into future training runs. Mathematician Paul Lessard argues that mathematical knowledge should remain a public commons, not something researchers pay AI labs for the privilege of handing over.\n\nFull conversation with Paul Lessard coming soon on Machine Learning Street Talk.\n\n#AI #Mathematics #OpenScience #LLMs #MachineLearning #MLST",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-05T19:54:57.776923+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】When researchers ask frontier models whether a mathematical result is already known, they are feeding unpublished ideas straight into future training runs. Math",
+      "topics": [
+        "Fine-tuning"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-05T19:54:57.777096+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "byLuno5jEe0",
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "channel_name": "Prompt Engineering",
@@ -27,7 +110,7 @@
       "analyzed_at": "2026-12-04T13:01:12.440639+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "KfjOqvJyzXk",
@@ -57,7 +140,7 @@
       "analyzed_at": "2026-12-04T13:01:26.930898+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "rQktQuQajV0",
@@ -6080,36 +6163,6 @@
       "speaker": "Dr. Károly Zsolnai-Fehér",
       "technical_level": "Beginner",
       "analyzed_at": "2026-11-25T07:00:12.864103+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "vjaj7ccQe9A",
-    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
-    "channel_name": "David Shapiro",
-    "title": "Unpacking what Astra means",
-    "url": "https://www.youtube.com/watch?v=vjaj7ccQe9A",
-    "published_at": "2026-09-06T14:19:48+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Today's sponsor is Dad Brand hats. Get 25% off any purchase over $30 with code SHAPI25 or at this link: https://dadbrand.com/SHAPI25 \n\nGet in touch with Dalibor at The Summit Leadership Alliance to inquire about consultations at Info@TheSummitLA.com\n\nAll other communication with Summit go through Greetings@TheSummitLA.com \n\nThis podcast will be available on YouTube, Substack, and Spotify at the following platforms:\n\nDalibor's YouTube channel is TechTonic Conversations: https://www.youtube.com/ch",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-06T14:58:14.884441+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Today's sponsor is Dad Brand hats. Get 25% off any purchase over $30 with code SHAPI25 or at this link:  Get in touch with Dalibor at The Summit Leadership Alli",
-      "topics": [
-        "Tool Use",
-        "Industry & Society",
-        "Research & Cognition"
-      ],
-      "speaker": "David Shapiro",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.864166+00:00",
       "_fallback": true
     }
   }
