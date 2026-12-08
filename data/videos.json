@@ -1,5 +1,175 @@
 [
   {
+    "video_id": "phJuX__-a5Q",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
+    "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
+    "published_at": "2026-12-07T21:14:08+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Jeremy Avigad is a professor of philosophy and mathematical sciences at Carnegie Mellon University and one of the people behind the Lean theorem prover. We sat down with him to talk about what formal verification actually does for mathematics, and where machine-checked proof stops short of real understanding.\n\nSPONSOR:\nThis episode is brought to you by GiveDirectly, a nonprofit that sends no-strings cash straight to families in extreme poverty. Their research and financials are all public at htt",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-08T01:19:36.055631+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Jeremy Avigad is a professor of philosophy and mathematical sciences at Carnegie Mellon University and one of the people behind the Lean theorem prover. We sat ",
+      "topics": [
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-08T01:19:36.055835+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "S402tNrNeg4",
+    "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+    "channel_name": "AI Explained",
+    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+    "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+    "published_at": "2026-12-07T15:40:40+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how unpredictable the near future might be...\n\nhttps://www.patreon.com/AIExplained/posts/crucial-curve-in-176463479\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nChapters:\n00:00 - Introduction\n",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-08T01:19:08.798143+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’",
+      "topics": [
+        "Industry & Society",
+        "Research & Cognition"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-08T01:19:08.798533+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "aMRrKa24V84",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Stop Micro-managing Your Agents",
+    "url": "https://www.youtube.com/watch?v=aMRrKa24V84",
+    "published_at": "2026-12-07T14:00:30+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Thanks to Port for making this video possible. Get up to 5 seats: https://portio.digital/4exYMIr \nPort's software factory map, for choosing your stack: https://www.port.io/blog/how-to-choose-your-software-factory-stack\n\nHuman-in-the-loop approval doesn't keep AI coding agents safe anymore. In Anthropic's auto mode study, people approving commands by hand caught only about 14% of the dangerous ones. This video covers the five jobs you used to do by hand (steering, approving, saying no, checking t",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-08T01:19:22.868651+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Thanks to Port for making this video possible. Get up to 5 seats:  Port's software factory map, for choosing your stack:  Human-in-the-loop approval doesn't kee",
+      "topics": [
+        "Agent",
+        "Multimodal",
+        "Industry & Society",
+        "Research & Cognition"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-08T01:19:22.868816+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "SmqupF28MIk",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Thoughts Are Soft, Fuzzy Legos — Paul Lessard",
+    "url": "https://www.youtube.com/shorts/SmqupF28MIk",
+    "published_at": "2026-12-07T11:35:30+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Mathematician and category theorist Paul Lessard argues that human thought isn't a rigid formal language, but a soft algebraic structure — thoughts built like fuzzy, bendable Legos with approximate interfaces that still obey real compositional structure.\n\nRecorded with Paul Lessard at NeurIPS 2026 in Sydney. Full conversation coming soon on Machine Learning Street Talk.\n\n#AI #CategoryTheory #Mathematics #CognitiveScience #MachineLearning #NeurIPS #MLST #Shorts",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-08T01:19:50.409617+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Mathematician and category theorist Paul Lessard argues that human thought isn't a rigid formal language, but a soft algebraic structure — thoughts built like f",
+      "topics": [
+        "Reasoning",
+        "Industry & Society",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-08T01:19:50.409807+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "k22vOVX8fBE",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Turing Saw Both Roads to AI — Math Is Ground Zero | Jeremy Avigad #Shorts",
+    "url": "https://www.youtube.com/shorts/k22vOVX8fBE",
+    "published_at": "2026-12-07T10:36:24+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "In the final paragraph of Alan Turing's 1950 paper, he saw both roads to AI: neural learning and formal symbolic reasoning — and pointed to mathematics as ground zero for where they meet.\n\nJeremy Avigad (Carnegie Mellon University) on Machine Learning Street Talk.\n\n#AI #Mathematics #AlanTuring #Lean4 #MachineLearning #MLST #Shorts",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-08T01:20:03.057292+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】In the final paragraph of Alan Turing's 1950 paper, he saw both roads to AI: neural learning and formal symbolic reasoning — and pointed to mathematics as groun",
+      "topics": [
+        "RAG",
+        "Reasoning"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-08T01:20:03.057453+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "wn4Sy7CUe7s",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Symbolic vs Neural AI: Best of Both Worlds | Jeremy Avigad",
+    "url": "https://www.youtube.com/shorts/wn4Sy7CUe7s",
+    "published_at": "2026-12-07T09:08:01+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Symbolic AI gives you rule-following, independently checkable artefacts, but gets lost in search without seeing the forest for the trees. Neural networks synthesize huge amounts of data from five thousand feet, yet struggle to get the exact details right. Jeremy Avigad explains why combining the two traditions gives us the best of both worlds.\n\nFull conversation with Jeremy Avigad coming soon on Machine Learning Street Talk.\n\n#Shorts #AI #NeurosymbolicAI #SymbolicAI #FormalVerification #DeepLear",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-08T01:20:15.775144+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Symbolic AI gives you rule-following, independently checkable artefacts, but gets lost in search without seeing the forest for the trees. Neural networks synthe",
+      "topics": [
+        "Evaluation & Benchmark"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-08T01:20:15.775324+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "tia-WQJnEdY",
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "channel_name": "Machine Learning Street Talk",
@@ -25,7 +195,7 @@
       "analyzed_at": "2026-12-07T06:22:23.107263+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "UT_Isi9SWA8",
@@ -55,7 +225,7 @@
       "analyzed_at": "2026-12-06T19:53:44.005192+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "NImDGmfDSJQ",
@@ -6165,62 +6335,6 @@
       "speaker": "Unknown",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.863950+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "z5Xix4h5UlU",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "How Many Narrow AIs Could Behave Like One Superintelligence - Daniel Kokotajlo and Thomas Larsen",
-    "url": "https://www.youtube.com/watch?v=z5Xix4h5UlU",
-    "published_at": "2026-09-08T10:34:51+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Could slowing AI development make superintelligence safer? Daniel Kokotajlo and Thomas Larsen of the AI Futures Project join Tim Scarfe to examine AI 2040: Plan A, a proposal to buy time before AI exceeds human control.\n\nSPONSOR:\n---\nCyber Fund built the Monastery to help founders ship products that were impossible a year ago.\nApply now: https://cyber.fund\n---\n\nAfter revisiting AI 2027 and the limits of forecasting, they ask what happens when AI can automate research and sustain an economy witho",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-08T16:03:28.281838+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Could slowing AI development make superintelligence safer? Daniel Kokotajlo and Thomas Larsen of the AI Futures Project join Tim Scarfe to examine AI 2040: Plan",
-      "topics": [
-        "Research & Cognition"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.864030+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "eVBJIUxv8N8",
-    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-    "channel_name": "Two Minute Papers",
-    "title": "GPT-6 Astra Changes Everything",
-    "url": "https://www.youtube.com/watch?v=eVBJIUxv8N8",
-    "published_at": "2026-09-08T08:24:27+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\nLinks / sources:\nHoney sim: search for \"Variational Stokes: A Unified Pressure-Viscosity Solver for Accurate Viscous Liquids\" here: https://cs.uwaterloo.ca/~c2batty/\nhttps://x.com/mindblown_ai/status/2095661874037813298?s=20\nhttps://x.com/aollivier82/status/2096226819401801896?s=46\nhttps://x.com/sahilexec/status/2095688272269984016?s=46\nhttps://x.com/petergostev/status/2095596176804307342?s=20\nhttps://x.com/matts",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-08T16:03:11.832957+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society：GPT-6 Astra Changes Everything",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "Dr. Károly Zsolnai-Fehér",
-      "technical_level": "Beginner",
-      "analyzed_at": "2026-11-25T07:00:12.864103+00:00",
       "_fallback": true
     }
   }
