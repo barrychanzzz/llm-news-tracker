@@ -1,5 +1,92 @@
 [
   {
+    "video_id": "R8wQNWGAOM0",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Nano Banana 3.0",
+    "url": "https://www.youtube.com/shorts/R8wQNWGAOM0",
+    "published_at": "2026-12-08T17:10:02+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Nano Banana 3 is Google's new image model. Besides making and editing images, it can split a flat photo into layers, edit one masked object, keep reflections and lighting consistent, and retype text that bends with the surface. All demo clips are Google's, and some images in the opening are from my own early-access tests.\n\nNanoBanana: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\n\n#NanoBanana3 #Gemini #GoogleAI #AIImageEditing #Shorts",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-08T23:09:04.298525+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Nano Banana 3 is Google's new image model. Besides making and editing images, it can split a flat photo into layers, edit one masked object, keep reflections an",
+      "topics": [
+        "Multimodal",
+        "Evaluation & Benchmark",
+        "Tool Use",
+        "Industry & Society"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-08T23:09:04.298653+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "9cAkSBXcPUk",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+    "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+    "published_at": "2026-12-08T14:23:44+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witcheer/status/2128798970592030934\nhttps://x.com/analogalok/status/2128823743585902893\nhttps://x.com/loktar00/status/2128699741164777781\nhttps://x.com/loktar00/status/2128695052377756142\nhttps://x.com/talkaboutdesign/status/2129245762525528462\nhttps://x.com/leo11411",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-08T23:08:49.791227+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society：This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-08T23:08:49.791632+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "X7_rbPb0Zpg",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Google Just Solved AI's Biggest Memory Problem?",
+    "url": "https://www.youtube.com/watch?v=X7_rbPb0Zpg",
+    "published_at": "2026-12-08T14:00:11+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Google Research’s sleep framework gives a language model a sleep phase: it consolidates what it learned into long-term weights, then “dreams” to practise on examples it writes itself. This video explains how the method from the paper “Language Models Need Sleep” works (memory consolidation, knowledge seeding with distillation, dreaming), what the results show on new facts, new languages, long context and math, and where the limits are.\n\n\nPaper, \"Language Models Need Sleep\": https://arxiv.org/abs",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-08T23:09:18.334304+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Google Research’s sleep framework gives a language model a sleep phase: it consolidates what it learned into long-term weights, then “dreams” to practise on exa",
+      "topics": [
+        "RAG",
+        "Fine-tuning",
+        "Model Architecture",
+        "Multimodal"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-08T23:09:18.334495+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "phJuX__-a5Q",
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "channel_name": "Machine Learning Street Talk",
@@ -25,7 +112,7 @@
       "analyzed_at": "2026-12-08T01:19:36.055835+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "S402tNrNeg4",
@@ -53,7 +140,7 @@
       "analyzed_at": "2026-12-08T01:19:08.798533+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "aMRrKa24V84",
@@ -83,7 +170,7 @@
       "analyzed_at": "2026-12-08T01:19:22.868816+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "SmqupF28MIk",
@@ -112,7 +199,7 @@
       "analyzed_at": "2026-12-08T01:19:50.409807+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "k22vOVX8fBE",
@@ -140,7 +227,7 @@
       "analyzed_at": "2026-12-08T01:20:03.057453+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "wn4Sy7CUe7s",
@@ -167,7 +254,7 @@
       "analyzed_at": "2026-12-08T01:20:15.775324+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "tia-WQJnEdY",
@@ -195,7 +282,7 @@
       "analyzed_at": "2026-12-07T06:22:23.107263+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "UT_Isi9SWA8",
@@ -6304,37 +6391,6 @@
       "speaker": "Various Guests",
       "technical_level": "Advanced",
       "analyzed_at": "2026-11-25T07:00:12.863889+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "PKMikGcIhIc",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Long Agent Runs Make Models Dumber",
-    "url": "https://www.youtube.com/watch?v=PKMikGcIhIc",
-    "published_at": "2026-09-09T13:00:03+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Thanks to TrueFoundry for making this video possible. \n\nTrueForge is an MIT licensed open-source general purpose agentic harness that you can deploy on your own infrastructure. Its a powerful model agnostic harness. \n\nLINKS:\nGithub Repo: https://github.com/truefoundry/trueforge\nBenchmarks: https://trueforge.dev/benchmarking\n\nMy voice to text App: whryte.com\nWebsite: https://engineerprompt.ai/\nRAG Beyond Basics Course:\nhttps://prompt-s-site.thinkific.com/courses/rag\nSignup for Newsletter, localgp",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-09T15:58:38.311900+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Thanks to TrueFoundry for making this video possible. TrueForge is an MIT licensed open-source general purpose agentic harness that you can deploy on your own i",
-      "topics": [
-        "RAG",
-        "Agent",
-        "Prompt Engineering",
-        "Multimodal"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.863950+00:00",
       "_fallback": true
     }
   }
