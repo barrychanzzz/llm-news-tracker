@@ -1,5 +1,64 @@
 [
   {
+    "video_id": "bWaBdFvc794",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why AI Traces Trigger False Trust — Subbarao Kambhampati #shorts",
+    "url": "https://www.youtube.com/shorts/bWaBdFvc794",
+    "published_at": "2026-12-09T06:43:59+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Prof. Subbarao Kambhampati (Arizona State University) at NeurIPS 2026 Sydney explains why human-looking LLM chain-of-thought traces trigger dangerous false trust — even when the answer is wrong.\n\nFull Machine Learning Street Talk (MLST) interview coming soon.\n\n#AI #MachineLearning #LLM #NeurIPS #Reasoning",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-09T09:47:38.987434+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Prof. Subbarao Kambhampati (Arizona State University) at NeurIPS 2026 Sydney explains why human-looking LLM chain-of-thought traces trigger dangerous false trus",
+      "topics": [
+        "Prompt Engineering",
+        "Evaluation & Benchmark",
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-09T09:47:38.987923+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "kHl9EFwa5AY",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "AI Thinking Is Magic Incantations — Subbarao Kambhampati #shorts",
+    "url": "https://www.youtube.com/shorts/kHl9EFwa5AY",
+    "published_at": "2026-12-09T06:43:46+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Prof. Subbarao Kambhampati (Arizona State University) at NeurIPS 2026 Sydney explains why LLM intermediate tokens aren't human reasoning — they're 'magic incantations', and why distilling them into smaller models is like watching someone make coffee out of thin air.\n\nFull Machine Learning Street Talk (MLST) interview coming soon.\n\n#AI #MachineLearning #LLM #NeurIPS #Reasoning",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-09T09:47:54.702441+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Prof. Subbarao Kambhampati (Arizona State University) at NeurIPS 2026 Sydney explains why LLM intermediate tokens aren't human reasoning — they're 'magic incant",
+      "topics": [
+        "Fine-tuning",
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-09T09:47:54.702673+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "R8wQNWGAOM0",
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "channel_name": "Prompt Engineering",
@@ -27,7 +86,7 @@
       "analyzed_at": "2026-12-08T23:09:04.298653+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "9cAkSBXcPUk",
@@ -54,7 +113,7 @@
       "analyzed_at": "2026-12-08T23:08:49.791632+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "X7_rbPb0Zpg",
@@ -84,7 +143,7 @@
       "analyzed_at": "2026-12-08T23:09:18.334495+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "phJuX__-a5Q",
@@ -112,7 +171,7 @@
       "analyzed_at": "2026-12-08T01:19:36.055835+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "S402tNrNeg4",
@@ -140,7 +199,7 @@
       "analyzed_at": "2026-12-08T01:19:08.798533+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "aMRrKa24V84",
@@ -170,7 +229,7 @@
       "analyzed_at": "2026-12-08T01:19:22.868816+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "SmqupF28MIk",
@@ -199,7 +258,7 @@
       "analyzed_at": "2026-12-08T01:19:50.409807+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "k22vOVX8fBE",
@@ -227,7 +286,7 @@
       "analyzed_at": "2026-12-08T01:20:03.057453+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "wn4Sy7CUe7s",
@@ -254,7 +313,7 @@
       "analyzed_at": "2026-12-08T01:20:15.775324+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "tia-WQJnEdY",
@@ -6335,62 +6394,6 @@
       "speaker": "Various Guests",
       "technical_level": "Advanced",
       "analyzed_at": "2026-11-25T07:00:12.863743+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "mOvtumfyjCs",
-    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-    "channel_name": "Two Minute Papers",
-    "title": "I Never Thought I’d See This Happen",
-    "url": "https://www.youtube.com/watch?v=mOvtumfyjCs",
-    "published_at": "2026-09-10T08:47:23+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 The Navier-Stokes solution paper is available here:\nhttps://openai.com/index/navier-stokes-solution/\n\nMy fluid simulations and papers:\nhttps://users.cg.tuwien.ac.at/zsolnai/gfx/fluid_control_msc_thesis/\nhttps://users.cg.tuwien.ac.at/zsolnai/gfx/real_time_fluid_control_eg/\nThe flow from simulation to reality: https://www.nature.com/articles/s41567-022-01788-5\nAll papers: https://users.cg.tuwien.ac.at/zsolnai/\n\nF",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-10T15:54:17.494098+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Research & Cognition：I Never Thought I’d See This Happen",
-      "topics": [
-        "Research & Cognition"
-      ],
-      "speaker": "Dr. Károly Zsolnai-Fehér",
-      "technical_level": "Beginner",
-      "analyzed_at": "2026-11-25T07:00:12.863830+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "kKotymNf2_s",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "AI Can Look Safe and Still Be Dangerous | Daniel Kokotajlo",
-    "url": "https://www.youtube.com/shorts/kKotymNf2_s",
-    "published_at": "2026-09-10T07:22:52+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "The hardest AI alignment failure to spot may be the one that looks like success. Daniel Kokotajlo explains why more capable models could behave correctly while remaining misaligned.\n\nWatch the full conversation with Daniel Kokotajlo and Thomas Larsen:\nhttps://www.youtube.com/watch?v=z5Xix4h5UlU\n\nMachine Learning Street Talk\n#AI #AIAlignment #Shorts",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-10T15:54:32.117970+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】The hardest AI alignment failure to spot may be the one that looks like success. Daniel Kokotajlo explains why more capable models could behave correctly while ",
-      "topics": [
-        "Safety & Alignment"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.863889+00:00",
       "_fallback": true
     }
   }
