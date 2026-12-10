@@ -1,5 +1,60 @@
 [
   {
+    "video_id": "E8QSQ_rITKY",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Gemini Agent - Minis",
+    "url": "https://www.youtube.com/shorts/E8QSQ_rITKY",
+    "published_at": "2026-12-09T21:43:36+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Google expanded the Gemini agent to every business and added minis: specialized agents you build alongside it, either personal (they only see what you give them) or team (their own email address, zero access until you share, and they wait for your approval before anything sensitive goes out).\n\nGoogle Cloud blog, \"Scaling the Gemini agent for every business\": https://g.dev/ai/gemini-for-business\n\nThis Short is based on public information, and the views are my own, not my employer. \n\n#GeminiAgent ",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-10T02:29:40.251487+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Google expanded the Gemini agent to every business and added minis: specialized agents you build alongside it, either personal (they only see what you give them",
+      "topics": [
+        "Agent",
+        "Industry & Society"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-10T02:29:40.251847+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "ytemKIdw3jk",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why Next-Token Prediction Solves Meta-Learning | Phillip Isola (MIT)",
+    "url": "https://www.youtube.com/shorts/ytemKIdw3jk",
+    "published_at": "2026-12-09T09:46:01+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Next-token prediction doesn't converge to a single solution. It lands in a \"neural thicket\" where thousands of task experts sit one tiny step away.\n\nProf. Phillip Isola (MIT CSAIL) explains his Neural Thickets paper with Yulu Gan — and the irony that the best meta-learning algorithm we ever found turned out to be large next-token predictor models.\n\nFull conversation with Phillip Isola coming soon on Machine Learning Street Talk:\nhttps://www.youtube.com/@MachineLearningStreetTalk\n\n#NeuralThickets",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-10T02:30:35.764199+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Next-token prediction doesn't converge to a single solution. It lands in a \"neural thicket\" where thousands of task experts sit one tiny step away. Prof. Philli",
+      "topics": [
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-10T02:30:35.764420+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "bWaBdFvc794",
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "channel_name": "Machine Learning Street Talk",
@@ -27,7 +82,7 @@
       "analyzed_at": "2026-12-09T09:47:38.987923+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "kHl9EFwa5AY",
@@ -56,7 +111,7 @@
       "analyzed_at": "2026-12-09T09:47:54.702673+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "R8wQNWGAOM0",
@@ -86,7 +141,7 @@
       "analyzed_at": "2026-12-08T23:09:04.298653+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "9cAkSBXcPUk",
@@ -113,7 +168,7 @@
       "analyzed_at": "2026-12-08T23:08:49.791632+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "X7_rbPb0Zpg",
@@ -143,7 +198,7 @@
       "analyzed_at": "2026-12-08T23:09:18.334495+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "phJuX__-a5Q",
