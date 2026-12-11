@@ -1,5 +1,114 @@
 [
   {
+    "video_id": "Vl-RJ7MMhx8",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
+    "url": "https://www.youtube.com/shorts/Vl-RJ7MMhx8",
+    "published_at": "2026-12-10T22:16:07+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "If deterministic computation adds no information, what is AlphaZero actually learning? Andrew Gordon Wilson (NYU) on why a computationally bounded learner, forced to discover strategies and structure rather than brute-force search, can generalise better out of distribution. From our interview at NeurIPS 2026 in Sydney. Full interview coming soon on Machine Learning Street Talk.\n\nPaper: From Entropy to Epiplexity (Finzi et al., arXiv:2601.03220)\n\n#shorts #AI #machinelearning",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-11T05:20:56.686830+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】If deterministic computation adds no information, what is AlphaZero actually learning? Andrew Gordon Wilson (NYU) on why a computationally bounded learner, forc",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-11T05:20:56.687029+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "DmudawvX-d8",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "The Cup of Coffee That Entropy Can't Explain - Andrew Gordon Wilson",
+    "url": "https://www.youtube.com/shorts/DmudawvX-d8",
+    "published_at": "2026-12-10T22:15:43+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Stir cream into coffee and entropy only ever goes up, yet the interesting structure rises and then disappears. Andrew Gordon Wilson (NYU) on Scott Aaronson's coffee-and-cream example and what epiplexity measures that entropy can't, from our interview at NeurIPS 2026 in Sydney. Full interview coming soon on Machine Learning Street Talk.\n\nPaper: From Entropy to Epiplexity (Finzi et al., arXiv:2601.03220)\n\n#shorts #AI #machinelearning",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-11T05:21:11.388992+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Stir cream into coffee and entropy only ever goes up, yet the interesting structure rises and then disappears. Andrew Gordon Wilson (NYU) on Scott Aaronson's co",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-11T05:21:11.389166+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "juQ2sx2wcpA",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Random to You Isn't Random to a Bigger Computer",
+    "url": "https://www.youtube.com/shorts/juQ2sx2wcpA",
+    "published_at": "2026-12-10T20:40:02+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "What looks random to a computationally bounded observer can have real structure once you have enough compute. Andrew Gordon Wilson (NYU) on epiplexity, from our interview at NeurIPS 2026 in Sydney. Full interview coming soon on Machine Learning Street Talk.\n\nPaper: From Entropy to Epiplexity (Finzi et al., arXiv:2601.03220)\n\n#shorts #AI #machinelearning",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-11T05:21:24.982148+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】What looks random to a computationally bounded observer can have real structure once you have enough compute. Andrew Gordon Wilson (NYU) on epiplexity, from our",
+      "topics": [
+        "Industry & Society",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-11T05:21:24.982308+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "BsfkD3cw1fU",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+    "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+    "published_at": "2026-12-10T09:22:15+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/2130085353239261390\nhttps://github.com/scottstts/NeDO-Web-Sim\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://three-drape.pages.dev/\n\nBlender Addon: \nhttps://github.com/Ni-zav/nedo-blender\nhttps://x.com/hyungjin_luke/status/2129949712304468219\n\nSour",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-11T05:20:42.943589+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society：NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-11T05:20:42.944101+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "E8QSQ_rITKY",
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "channel_name": "Prompt Engineering",
@@ -25,7 +134,7 @@
       "analyzed_at": "2026-12-10T02:29:40.251847+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "ytemKIdw3jk",
@@ -52,7 +161,7 @@
       "analyzed_at": "2026-12-10T02:30:35.764420+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "bWaBdFvc794",
@@ -82,7 +191,7 @@
       "analyzed_at": "2026-12-09T09:47:38.987923+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "kHl9EFwa5AY",
@@ -111,7 +220,7 @@
       "analyzed_at": "2026-12-09T09:47:54.702673+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "R8wQNWGAOM0",
@@ -6365,90 +6474,6 @@
       "speaker": "Various Guests",
       "technical_level": "Advanced",
       "analyzed_at": "2026-11-25T07:00:12.863531+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "P4bYjTJvD28",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "What Building an AI Scientist Actually Requires Beyond Intelligence — Edward Hughes",
-    "url": "https://www.youtube.com/watch?v=P4bYjTJvD28",
-    "published_at": "2026-09-11T21:35:37+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Can a machine learn the judgement that separates a plausible-looking result from a faithful experiment? Edward Hughes, Chief Scientist and co-founder of Inherent, joins Tim Scarfe to argue that creativity is not optimisation, and that the missing capability in AI is choosing which questions are worth asking.\n\nSPONSOR:\n---\nCyber Fund built the Monastery to help founders ship products that were impossible a year ago.\nApply now: https://cyber.fund\n---\n\nEdward makes the case that Move 37 was innovat",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-12T15:02:15.013663+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Can a machine learn the judgement that separates a plausible-looking result from a faithful experiment? Edward Hughes, Chief Scientist and co-founder of Inheren",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.863616+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "cpqC9ib0-Kw",
-    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
-    "channel_name": "David Shapiro",
-    "title": "Opening act of the Singularity",
-    "url": "https://www.youtube.com/watch?v=cpqC9ib0-Kw",
-    "published_at": "2026-09-11T20:36:31+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "00:00 - Exciting News\n45:44 - Practical Business\n\nToday's sponsor is Dad Brand hats. Get 25% off any purchase over $30 with code SHAPI25 or at this link: https://dadbrand.com/SHAPI25 \n\nGet in touch with Dalibor at The Summit Leadership Alliance to inquire about consultations at Info@TheSummitLA.com\n\nAll other communication with Summit go through Greetings@TheSummitLA.com \n\nThis podcast will be available on YouTube, Substack, and Spotify at the following platforms:\n\nDalibor's YouTube channel is T",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-12T15:02:30.158242+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】00:00 - Exciting News 45:44 - Practical Business Today's sponsor is Dad Brand hats. Get 25% off any purchase over $30 with code SHAPI25 or at this link:  Get in",
-      "topics": [
-        "Tool Use"
-      ],
-      "speaker": "David Shapiro",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.863688+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "X7gS0-Xjz2M",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "Llama Loves Pirates — Tom McGrath",
-    "url": "https://www.youtube.com/shorts/X7gS0-Xjz2M",
-    "published_at": "2026-09-11T12:19:09+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Train a model on maths written in pirate-speak, and it can learn both. Tom McGrath of Goodfire explains the tricky challenge: improve the maths without picking up the pirate style.\n\nWatch the full conversation: https://www.youtube.com/watch?v=_egu7OFem-k\n\nhttps://www.goodfire.com/blog/intentional-design",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-11T15:55:03.879122+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Train a model on maths written in pirate-speak, and it can learn both. Tom McGrath of Goodfire explains the tricky challenge: improve the maths without picking ",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.863743+00:00",
       "_fallback": true
     }
   }
