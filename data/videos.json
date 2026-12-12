@@ -1,5 +1,172 @@
 [
   {
+    "video_id": "DaKNvTaKo6U",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Google Just Solved AI Coding's Self-Review Problem?",
+    "url": "https://www.youtube.com/watch?v=DaKNvTaKo6U",
+    "published_at": "2026-12-11T14:15:13+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Can a coding agent review its own work? I tested Google's open-source Elephant-Goldfish Model (EGM) in Antigravity to compare a same-chat self-review with a fresh reviewer that has no memory of the conversation. One long session, the elephant, plans a feature with you and writes a design document. Fresh sessions, the goldfish, review that document against your code.\n\nIn this video, you'll learn why an agent struggles to check its own plan (context limits, compaction, and self-conditioning), how ",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-12T05:09:29.333600+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Can a coding agent review its own work? I tested Google's open-source Elephant-Goldfish Model (EGM) in Antigravity to compare a same-chat self-review with a fre",
+      "topics": [
+        "RAG",
+        "Agent",
+        "Multimodal",
+        "Evaluation & Benchmark"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-12T05:09:29.334035+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "DuoomprS4Vk",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "The Mental Abacus (Jay McClelland)",
+    "url": "https://www.youtube.com/shorts/DuoomprS4Vk",
+    "published_at": "2026-12-11T14:08:21+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Abacus experts can add 20-digit numbers in their heads by picturing the beads.\n\nJay McClelland (Stanford) on the mental abacus, the spatial memory experts use to do arithmetic, and how it fits David Krakauer's idea of exbodiment: we think with the real world and its constraints, then build mental representations of what we did.\n\nShown: David C. Krakauer, \"Exbodiment: The Mind Made Matter\", arXiv:2412.10957 (2024), CC BY 4.0.\nSlide: David Krakauer, Santa Fe Institute (2025).\nPhotos: Chinese suanp",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-12T05:09:42.589289+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Abacus experts can add 20-digit numbers in their heads by picturing the beads. Jay McClelland (Stanford) on the mental abacus, the spatial memory experts use to",
+      "topics": [
+        "RAG",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-12T05:09:42.589476+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "WJoLgmfoALM",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Proving the Riemann Hypothesis Won't Take Your Job",
+    "url": "https://www.youtube.com/shorts/WJoLgmfoALM",
+    "published_at": "2026-12-11T13:54:12+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "If AI can prove the Riemann hypothesis, is your job next? Andrew Gordon Wilson (NYU) finds that argument incredibly reductive. Deep Blue beat Kasparov through tree search and brute-force computation, and it never threatened most people's jobs. What matters is why a system is good at something, because that decides whether the skill generalises to other settings. From our interview at NeurIPS 2026 in Sydney. Full interview coming soon on Machine Learning Street Talk.\n\nPaper: From Entropy to Epipl",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-12T05:09:58.059768+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】If AI can prove the Riemann hypothesis, is your job next? Andrew Gordon Wilson (NYU) finds that argument incredibly reductive. Deep Blue beat Kasparov through t",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-12T05:09:58.059951+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "Bhkb0e4gPRQ",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Remembering David Rumelhart (Jay McClelland)",
+    "url": "https://www.youtube.com/shorts/Bhkb0e4gPRQ",
+    "published_at": "2026-12-11T13:32:26+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "David Rumelhart developed backpropagation, the algorithm that drives modern AI.\n\nJay McClelland (Stanford) remembers Rumelhart as the prime mover of the neural network research he and Geoffrey Hinton did with him in the late '70s and early '80s.\n\nShown: Rumelhart, Hinton & Williams (1986), \"Learning representations by back-propagating errors\", Nature 323:533-536; and Parallel Distributed Processing, Vol. 1 (MIT Press, 1986).\nPhoto of David Rumelhart: Rolf Kickuth / Wikimedia Commons, CC BY-SA 4.",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-12T05:10:13.087904+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】David Rumelhart developed backpropagation, the algorithm that drives modern AI. Jay McClelland (Stanford) remembers Rumelhart as the prime mover of the neural n",
+      "topics": [
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-12T05:10:13.088080+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "4c0VCSCuVzg",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "I Have Disabused Myself (Jay McClelland)",
+    "url": "https://www.youtube.com/shorts/4c0VCSCuVzg",
+    "published_at": "2026-12-11T11:18:38+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Kids who can answer 3 + 7 = ? often can't answer 7 + ? = 10. It's about the data.\n\nJay McClelland (Stanford) on why our grasp of arithmetic relationships is learned from experience rather than built in, and why the mind only feels like Lego.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\n#CognitiveScience #Learning #Mathematics #Education #NeuralNetworks #MachineLearning #MLST",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-12T05:10:27.454599+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Kids who can answer 3 + 7 = ? often can't answer 7 + ? = 10. It's about the data. Jay McClelland (Stanford) on why our grasp of arithmetic relationships is lear",
+      "topics": [
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-12T05:10:27.454765+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "vkmTtrARKM0",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "The Natural Numbers Were Invented (Jay McClelland)",
+    "url": "https://www.youtube.com/shorts/vkmTtrARKM0",
+    "published_at": "2026-12-11T11:18:05+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "The natural numbers aren't innate. Humans invented them for cultural purposes.\n\nJay McClelland (Stanford) on the Pirahã language, which has no word even for \"one\", and on why Kronecker's \"God made the natural numbers\" gets it backwards.\n\nPaper shown: Frank, Everett, Fedorenko & Gibson (2008), \"Number as a cognitive technology: Evidence from Pirahã language and cognition\", Cognition 108.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\n#CognitiveScience #Mathematics #Language #Pir",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-12T05:10:41.976343+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】The natural numbers aren't innate. Humans invented them for cultural purposes. Jay McClelland (Stanford) on the Pirahã language, which has no word even for \"one",
+      "topics": [
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-12T05:10:41.976548+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "Vl-RJ7MMhx8",
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "channel_name": "Machine Learning Street Talk",
@@ -24,7 +191,7 @@
       "analyzed_at": "2026-12-11T05:20:56.687029+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "DmudawvX-d8",
@@ -51,7 +218,7 @@
       "analyzed_at": "2026-12-11T05:21:11.389166+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "juQ2sx2wcpA",
@@ -79,7 +246,7 @@
       "analyzed_at": "2026-12-11T05:21:24.982308+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "BsfkD3cw1fU",
@@ -106,7 +273,7 @@
       "analyzed_at": "2026-12-11T05:20:42.944101+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "E8QSQ_rITKY",
@@ -134,7 +301,7 @@
       "analyzed_at": "2026-12-10T02:29:40.251847+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "ytemKIdw3jk",
@@ -161,7 +328,7 @@
       "analyzed_at": "2026-12-10T02:30:35.764420+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "bWaBdFvc794",
@@ -6446,34 +6613,6 @@
       "speaker": "Various Guests",
       "technical_level": "Advanced",
       "analyzed_at": "2026-11-25T07:00:12.863466+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "uk0cscu_gXA",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "AlphaGo’s Move 37 Wasn’t Creative? | Edward Hughes",
-    "url": "https://www.youtube.com/shorts/uk0cscu_gXA",
-    "published_at": "2026-09-12T09:27:52+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Edward Hughes argues that AlphaGo’s Move 37 was innovative, but creativity requires another step: recognising the value of what you have done. In his account, that recognition came from the human commentators.\n\nWatch the full conversation on Machine Learning Street Talk:\nhttps://www.youtube.com/watch?v=P4bYjTJvD28\n\n#Shorts #AlphaGo #AI #Creativity",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-12T15:02:00.337586+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Edward Hughes argues that AlphaGo’s Move 37 was innovative, but creativity requires another step: recognising the value of what you have done. In his account, t",
-      "topics": [
-        "Research & Cognition"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.863531+00:00",
       "_fallback": true
     }
   }
