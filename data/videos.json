@@ -1,5 +1,91 @@
 [
   {
+    "video_id": "jjFPwswzZGg",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
+    "url": "https://www.youtube.com/shorts/jjFPwswzZGg",
+    "published_at": "2026-12-13T13:09:19+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Everybody is going to have access to the same AI agents—so automation just becomes the baseline. Prof. Phillip Isola (MIT CSAIL) explains why your real advantage is still what's in your head and how deeply you've developed as a thinker: engaging deeply with the universe, building real connections with colleagues, and doing a PhD for the love of the game.\n\nFull conversation with Phillip Isola coming soon on Machine Learning Street Talk:\nhttps://www.youtube.com/@MachineLearningStreetTalk\n\n#shorts ",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-14T03:18:26.774649+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Everybody is going to have access to the same AI agents—so automation just becomes the baseline. Prof. Phillip Isola (MIT CSAIL) explains why your real advantag",
+      "topics": [
+        "Agent",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-14T03:18:26.775163+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "do_vUSMnJqw",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Empty Mazes Break Reasoning Models — Subbarao Kambhampati #shorts",
+    "url": "https://www.youtube.com/shorts/do_vUSMnJqw",
+    "published_at": "2026-12-13T13:09:16+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Train a reasoning model on complex 30x30 mazes, then test it on an empty \"NoMaze\" where start and goal sit in open space with zero obstacles. Classical A* search solves it instantly—yet the reasoning model fills up its entire context length and still gives the wrong answer. Prof. Subbarao Kambhampati (Arizona State University) explains why longer chains of thought aren't really about problem difficulty, but about trying to pull an out-of-distribution problem back toward the training distribution",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-14T03:18:43.989974+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Train a reasoning model on complex 30x30 mazes, then test it on an empty \"NoMaze\" where start and goal sit in open space with zero obstacles. Classical A* searc",
+      "topics": [
+        "Fine-tuning",
+        "Evaluation & Benchmark",
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-14T03:18:43.990189+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "YhjEZ2zoChE",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "What Epiplexity Actually Measures - Andrew Gordon Wilson #shorts",
+    "url": "https://www.youtube.com/shorts/YhjEZ2zoChE",
+    "published_at": "2026-12-13T12:25:34+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Epiplexity stands for epistemic complexity: the structural, predictable information a computationally bounded learner can actually extract from data. Unlike Shannon information or Kolmogorov complexity, Andrew Gordon Wilson (NYU) explains why epiplexity is observer-dependent—it depends on the model and its current state of understanding—and how you can approximate it by the area under the training loss curve above its final value. Sustained drops in loss mean high epiplexity: the data has a lot ",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-14T03:18:57.781009+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Epiplexity stands for epistemic complexity: the structural, predictable information a computationally bounded learner can actually extract from data. Unlike Sha",
+      "topics": [
+        "Fine-tuning",
+        "Reasoning"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-14T03:18:57.781234+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "32s6sjLmk80",
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "channel_name": "Machine Learning Street Talk",
@@ -25,7 +111,7 @@
       "analyzed_at": "2026-12-13T03:57:29.133987+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "zLxpys9Dw1I",
@@ -53,7 +139,7 @@
       "analyzed_at": "2026-12-13T03:57:45.114091+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "NmhOtqnD6N8",
@@ -80,7 +166,7 @@
       "analyzed_at": "2026-12-13T03:57:58.007465+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "h4Nv7EFk73U",
@@ -107,7 +193,7 @@
       "analyzed_at": "2026-12-13T03:58:11.365504+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "lrnIfB9TXn0",
@@ -135,7 +221,7 @@
       "analyzed_at": "2026-12-13T03:58:27.309513+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "DaKNvTaKo6U",
@@ -165,7 +251,7 @@
       "analyzed_at": "2026-12-12T05:09:29.334035+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "DuoomprS4Vk",
@@ -193,7 +279,7 @@
       "analyzed_at": "2026-12-12T05:09:42.589476+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "WJoLgmfoALM",
@@ -220,7 +306,7 @@
       "analyzed_at": "2026-12-12T05:09:58.059951+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "Bhkb0e4gPRQ",
@@ -247,7 +333,7 @@
       "analyzed_at": "2026-12-12T05:10:13.088080+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "4c0VCSCuVzg",
@@ -274,7 +360,7 @@
       "analyzed_at": "2026-12-12T05:10:27.454765+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "vkmTtrARKM0",
@@ -302,7 +388,7 @@
       "analyzed_at": "2026-12-12T05:10:41.976548+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "Vl-RJ7MMhx8",
@@ -6629,68 +6715,6 @@
       "speaker": "Various Guests",
       "technical_level": "Advanced",
       "analyzed_at": "2026-11-25T07:00:12.863195+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "ixu0H8bsCts",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "Speech Recognition Is Not a Solved Problem — Pavan Muddireddy",
-    "url": "https://www.youtube.com/watch?v=ixu0H8bsCts",
-    "published_at": "2026-09-14T20:28:15+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Pavankumar Reddy Muddireddy leads audio research at Mistral AI. He joins Tim Scarfe for a deep technical tour of Voxtral — and explains why, after everything that has landed in the last two years, the frontier of deployed voice is still a cascade of specialised models rather than one end-to-end system.\n\nIN PARTNERSHIP WITH MISTRAL AI:\n---\nThis episode was produced in partnership with Mistral AI.\nMistral AI: https://mistral.ai/\n---\n\nThe conversation opens on architecture. Voxtral Chat feeds a 3B ",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-15T16:20:14.972269+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Pavankumar Reddy Muddireddy leads audio research at Mistral AI. He joins Tim Scarfe for a deep technical tour of Voxtral — and explains why, after everything th",
-      "topics": [
-        "Model Architecture",
-        "Multimodal",
-        "Evaluation & Benchmark",
-        "Industry & Society"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.863273+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "ztgFE6OGT04",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "DeepSeek V4.1 Flash Is WAY Better Than I Expected",
-    "url": "https://www.youtube.com/watch?v=ztgFE6OGT04",
-    "published_at": "2026-09-14T13:04:06+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "DeepSeek V4.1 Flash is built around one idea: make long-context AI dramatically more efficient. In this video, I break down how DeepSeek shrinks KV-cache memory to just 890 bytes per token, the architectural changes that make it possible, why this matters for long-running agents and huge codebases, and where the model still falls short against frontier systems.\n\nLINKS:\nBlogpost: https://www.deepseek.com/en/news/deepseek-v4-1-flash/\nHuggingface: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Fl",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-14T17:45:27.191747+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】DeepSeek V4.1 Flash is built around one idea: make long-context AI dramatically more efficient. In this video, I break down how DeepSeek shrinks KV-cache memory",
-      "topics": [
-        "RAG",
-        "Agent",
-        "Multimodal",
-        "Inference Optimization"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.863346+00:00",
       "_fallback": true
     }
   }
