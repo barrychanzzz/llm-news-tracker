@@ -1,5 +1,91 @@
 [
   {
+    "video_id": "osv6ZWx_vd0",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Gemini Titanium: Google's New Cybersecurity Model",
+    "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
+    "published_at": "2026-12-16T17:56:44+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Google announced Gemini Titanium, its cybersecurity model. It finds security holes in software, tests whether an attacker could use them, and writes the fix. This Short covers what it does, who can use it, and two early results: more than 100 zero-days in 48 hours, and a full break-in on a test app in 15 minutes.\n\nGoogle's post: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\nWiz's write-up: https://www.wiz.io/blog/gemini-titanium-o",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-16T20:48:54.457979+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Google announced Gemini Titanium, its cybersecurity model. It finds security holes in software, tests whether an attacker could use them, and writes the fix. Th",
+      "topics": [
+        "Evaluation & Benchmark",
+        "Industry & Society"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-16T20:48:54.458123+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "-bL153t2U1M",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "This AI Avatar Sees, Talks, and Copies You Live",
+    "url": "https://www.youtube.com/watch?v=-bL153t2U1M",
+    "published_at": "2026-12-16T14:15:10+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Build a real-time AI avatar that sees through your camera, talks back and copies your movements, using Gemini 4 Live and LiveKit. I show a live demo of Nova, then walk through the architecture, the tools that move the avatar, and how to deploy the agent.\n\nThanks to LiveKit for making this video possible: Sign up for LiveKit Cloud (free tier, no credit card): https://livek.it/lhm-prompt-engineering\n\nLINKS\nGemini 4 Live announcement: https://blog.google/innovation-and-ai/models-and-research/gemini",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-16T20:49:08.047100+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Build a real-time AI avatar that sees through your camera, talks back and copies your movements, using Gemini 4 Live and LiveKit. I show a live demo of Nova, th",
+      "topics": [
+        "Agent",
+        "Prompt Engineering",
+        "Model Architecture",
+        "Multimodal"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-16T20:49:08.047249+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "WsdgTvE8N4A",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+    "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+    "published_at": "2026-12-16T10:26:22+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav338876/status/2132498350578581585\n https://x.com/Super_Nius/status/2132460434422960298/video/1\n https://x.com/RezAIT00/status/2132462759807795390/video/1\n https://x.com/RezAIT00/status/2132468432788468024\n https://x.com/likka_ailive/status/2132467715428254043  \n",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-16T20:48:40.592099+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Multimodal, Tool Use：DeepSeek’s New AI: This Is Where It Gets Insane",
+      "topics": [
+        "Multimodal",
+        "Tool Use"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-16T20:48:40.592482+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "OvlxQGTuwow",
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "channel_name": "Two Minute Papers",
@@ -25,7 +111,7 @@
       "analyzed_at": "2026-12-16T05:35:30.672972+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "U8knr3QNY94",
@@ -53,7 +139,7 @@
       "analyzed_at": "2026-12-15T09:31:58.748128+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "h2Wq-v9WfUs",
@@ -80,7 +166,7 @@
       "analyzed_at": "2026-12-15T09:32:42.815663+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "O1itPiEfauQ",
@@ -110,7 +196,7 @@
       "analyzed_at": "2026-12-15T09:32:13.879712+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "WlCz8NFnyM4",
@@ -140,7 +226,7 @@
       "analyzed_at": "2026-12-15T09:32:26.970609+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "gLwz6-wDPt0",
@@ -168,7 +254,7 @@
       "analyzed_at": "2026-12-15T09:31:32.471205+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "pcAHBLaR3jY",
@@ -196,7 +282,7 @@
       "analyzed_at": "2026-12-15T09:31:45.220597+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "jjFPwswzZGg",
@@ -6707,37 +6793,6 @@
       "speaker": "Dr. Károly Zsolnai-Fehér",
       "technical_level": "Beginner",
       "analyzed_at": "2026-11-25T07:00:12.862659+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "5ohW_di1Rwc",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Union Alpha: The Stealth Model Outperforming Frontier Models?",
-    "url": "https://www.youtube.com/watch?v=5ohW_di1Rwc",
-    "published_at": "2026-09-17T13:15:11+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "In this video, we run an in-depth benchmark and stress-test on the stealth \"Union Alpha\" model across complex real-world agentic coding tasks. \n\nFrom building real-time interactive Three.js/WebGL physics simulations (Black Hole accretion disk) to procedural 3D voxel scenes and game engines, we evaluate how this lightweight active-parameter architecture stacks up against frontier models like Claude Opus 5 and GPT-6 Astra.\n\n📌 What We Cover:\n• DeepSWE agentic benchmark & task pass rates\n• Multi-tur",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-17T16:17:40.172328+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】In this video, we run an in-depth benchmark and stress-test on the stealth \"Union Alpha\" model across complex real-world agentic coding tasks. From building rea",
-      "topics": [
-        "Agent",
-        "Model Architecture",
-        "Multimodal",
-        "Evaluation & Benchmark"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.862729+00:00",
       "_fallback": true
     }
   }
