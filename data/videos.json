@@ -1,5 +1,33 @@
 [
   {
+    "video_id": "OvlxQGTuwow",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+    "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+    "published_at": "2026-12-15T12:39:27+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\nhttps://x.com/Dimillian/status/2131676819099361417\nhttps://x.com/korodesign/status/2131615964735348974\nhttps://x.com/TokenGremlin/status/2132062028676112460\nhttps://x.com/TokenGremlin/status/2131553197080576035\nhttps://x.com/mindblown_ai/status/213183215368811",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-16T05:35:30.672466+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Safety & Alignment, Industry & Society：OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "topics": [
+        "Safety & Alignment",
+        "Industry & Society"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-16T05:35:30.672972+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "U8knr3QNY94",
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "channel_name": "Prompt Engineering",
@@ -25,7 +53,7 @@
       "analyzed_at": "2026-12-15T09:31:58.748128+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "h2Wq-v9WfUs",
@@ -52,7 +80,7 @@
       "analyzed_at": "2026-12-15T09:32:42.815663+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "O1itPiEfauQ",
@@ -82,7 +110,7 @@
       "analyzed_at": "2026-12-15T09:32:13.879712+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "WlCz8NFnyM4",
@@ -112,7 +140,7 @@
       "analyzed_at": "2026-12-15T09:32:26.970609+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "gLwz6-wDPt0",
@@ -140,7 +168,7 @@
       "analyzed_at": "2026-12-15T09:31:32.471205+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "pcAHBLaR3jY",
@@ -168,7 +196,7 @@
       "analyzed_at": "2026-12-15T09:31:45.220597+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "jjFPwswzZGg",
@@ -196,7 +224,7 @@
       "analyzed_at": "2026-12-14T03:18:26.775163+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "do_vUSMnJqw",
@@ -226,7 +254,7 @@
       "analyzed_at": "2026-12-14T03:18:43.990189+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "YhjEZ2zoChE",
@@ -254,7 +282,7 @@
       "analyzed_at": "2026-12-14T03:18:57.781234+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "32s6sjLmk80",
@@ -6710,35 +6738,6 @@
       "speaker": "Unknown",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.862729+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "J3ljHm57yU0",
-    "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-    "channel_name": "AI Explained",
-    "title": "What AI Researchers Saw, Before Their Demand to ‘Pace’ AI",
-    "url": "https://www.youtube.com/watch?v=J3ljHm57yU0",
-    "published_at": "2026-09-16T20:51:40+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Why has it been the last few days that the calls to come to pace the frontier AI have come so loudly? The safety warnings, and lab leader messages? Let’s explore the six axes that the researchers are looking at, the incidence reports and trends, to get a better gauge on what has dominated the world’s headlines for over two weeks…\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n0:00 - The warnings that have gone omega-viral\n4:23 - Six axes the researchers s",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-17T03:32:56.983815+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Why has it been the last few days that the calls to come to pace the frontier AI have come so loudly? The safety warnings, and lab leader messages? Let’s explor",
-      "topics": [
-        "Safety & Alignment",
-        "Research & Cognition"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.862817+00:00",
       "_fallback": true
     }
   }
