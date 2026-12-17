@@ -25,7 +25,7 @@
       "analyzed_at": "2026-12-16T20:48:54.458123+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "-bL153t2U1M",
@@ -55,7 +55,7 @@
       "analyzed_at": "2026-12-16T20:49:08.047249+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "WsdgTvE8N4A",
@@ -83,7 +83,7 @@
       "analyzed_at": "2026-12-16T20:48:40.592482+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "OvlxQGTuwow",
@@ -6733,66 +6733,6 @@
       "speaker": "Unknown",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.862509+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "qbN559fQn7k",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Needle 3: You Don't Need an LLM for Function Calling",
-    "url": "https://www.youtube.com/watch?v=qbN559fQn7k",
-    "published_at": "2026-09-18T13:00:19+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Needle 3: A 35MB parameter model that runs function calling on a CPU in 66 milliseconds, with no GPU and no JSON parser. In this video I walk through Cactus Needle 3, run a live home automation demo, break down the simple attention network architecture, and show you a Colab notebook you can run yourself. I also cover four gotchas I hit while testing it, because knowing where a model breaks matters more than knowing where it shines.\n\nNotebook link below. Let me know in the comments what you'd use",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-18T15:53:36.617219+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Needle 3: A 35MB parameter model that runs function calling on a CPU in 66 milliseconds, with no GPU and no JSON parser. In this video I walk through Cactus Nee",
-      "topics": [
-        "Model Architecture",
-        "Multimodal",
-        "Evaluation & Benchmark",
-        "Tool Use"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.862579+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "vIHw_2VjSUw",
-    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-    "channel_name": "Two Minute Papers",
-    "title": "DeepSeek’s Insane New Architecture",
-    "url": "https://www.youtube.com/watch?v=vIHw_2VjSUw",
-    "published_at": "2026-09-18T07:03:46+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 The DeepSeek V4.1 Flash paper is available here:\nhttps://www.deepseek.com/en/news/deepseek-v4-1-flash/\n\nErratum: Opus 5.1 label at 3:23 should have been Opus 5. Apologies!\n\nSources:\nhttps://x.com/flowith/status/2099446892174406055/video/1\nhttps://x.com/loktar00/status/2097761803291726137\nhttps://x.com/loktar00/status/2099171901746688079\nhttps://x.com/loktar00/status/2097557594239897837\nhttps://x.com/loktar00/st",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-18T15:53:23.405212+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Model Architecture, Multimodal：DeepSeek’s Insane New Architecture",
-      "topics": [
-        "Model Architecture",
-        "Multimodal"
-      ],
-      "speaker": "Dr. Károly Zsolnai-Fehér",
-      "technical_level": "Beginner",
-      "analyzed_at": "2026-11-25T07:00:12.862659+00:00",
       "_fallback": true
     }
   }

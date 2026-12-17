@@ -8,18 +8,18 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:51.853473+00:00",
-    "updated_at": "2026-12-17T04:43:58.693440+00:00"
+    "updated_at": "2026-12-17T17:52:46.366901+00:00"
   },
   {
     "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
     "name": "AI Explained",
     "url": "https://www.youtube.com/@aiexplained-official",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
-    "content_focus": "该频道主要聚焦于大语言模型的前沿行业动态、国家安全影响及技术发展趋势。其独特之处在于能够将冗长复杂的官方报告与最新模型发布转化为通俗易懂的深度解析，并剖析技术背后的深层地缘政治与社会意义。非常适合对人工智能发展高度关注的技术从业者、研究人员以及希望把握AI时代变革脉搏的科技爱好者观看。",
+    "content_focus": "该频道主要聚焦于大语言模型的前沿行业动态、政策影响以及最新技术突破。其独特之处在于能够将复杂晦涩的学术论文、长篇技术报告和宏观政策（如NSA介入等）提炼为通俗易懂且深度剖析的内容。非常适合对AI发展趋势感兴趣的技术从业者、研究人员以及希望紧跟大模型时代脉搏的科技爱好者观看。",
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:54.105017+00:00",
-    "updated_at": "2026-12-17T04:43:58.739928+00:00"
+    "updated_at": "2026-12-17T17:52:46.450504+00:00"
   },
   {
     "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -30,7 +30,7 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:56.931738+00:00",
-    "updated_at": "2026-12-17T04:43:58.861576+00:00"
+    "updated_at": "2026-12-17T17:52:46.602879+00:00"
   },
   {
     "channel_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -41,61 +41,61 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:58.979663+00:00",
-    "updated_at": "2026-12-17T04:43:58.986778+00:00"
+    "updated_at": "2026-12-17T17:52:46.802289+00:00"
   },
   {
     "channel_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
     "name": "AI Jason",
     "url": "https://www.youtube.com/@AIJasonZ",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw",
-    "content_focus": "AI Jason 频道主要聚焦于大语言模型应用，涵盖提示词工程、工具使用、AI 智能体及多模态等前沿话题。该频道擅长通过具体、极具创意的“王牌组合”与自动化工作流实操（如应用搭建与视频创作），展示如何用 AI 颠覆传统工作模式。它非常适合渴望利用大模型提升生产力、进行独立开发和自动化落地的技术爱好者与创业者观看。",
+    "content_focus": "AI Jason 频道主要聚焦于大语言模型应用，涵盖提示词工程、工具调用、AI 智能体及多模态等前沿话题。其独特之处在于通过实战案例与热门工具组合（如 Claude Code、自动化工作流等），展示如何快速构建应用与实现复杂任务自动化。该频道非常适合希望利用 AI 提升开发效率、打造个人应用栈的开发者、独立创业者及技术爱好者观看。",
     "is_seed": true,
     "active_score": 1,
     "added_at": "2026-05-13T09:25:03.963499+00:00",
-    "updated_at": "2026-12-17T04:43:59.142674+00:00"
+    "updated_at": "2026-12-17T17:52:46.939859+00:00"
   },
   {
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "name": "Two Minute Papers",
     "url": "https://www.youtube.com/@TwoMinutePapers",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
-    "content_focus": "Two Minute Papers 频道主要聚焦于大语言模型领域的行业动态与社会影响、前沿研究与认知、工具使用及多模态技术等核心话题。其独特之处在于通过精炼生动的双分钟视频形式，将复杂的学术突破和前沿AI进展转化为通俗易懂且视觉化的高质量内容。该频道非常适合希望快速了解AI最新发展趋势的技术爱好者、研究人员以及渴望跟上科技前沿的普通大众观看。",
+    "content_focus": "该频道主要聚焦于人工智能与大语言模型的前沿学术研究、行业动态及多模态技术发展。其独特之处在于通过精炼生动的视觉化演示和通俗易懂的讲解，将复杂深奥的学术论文转化为几分钟的精彩短片。非常适合AI研究人员、科技爱好者以及希望快速了解大模型最新突破的泛科技受众观看。",
     "is_seed": true,
-    "active_score": 0,
+    "active_score": 3,
     "added_at": "2026-05-13T09:25:06.568868+00:00",
-    "updated_at": "2026-12-17T04:43:59.192660+00:00"
+    "updated_at": "2026-12-17T17:52:47.297293+00:00"
   },
   {
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "name": "Prompt Engineering",
     "url": "https://www.youtube.com/@engineerprompt",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDq7SjbgRKty5TgGafW8Clg",
-    "content_focus": "该频道专注于大语言模型的前沿进展，重点涵盖模型评估、多模态应用、AI智能体以及提示词工程等核心技术领域。其内容特色在于紧跟行业最新动态，通过具体的模型发布解读、蒸馏训练等实战案例剖析技术落地路径。非常适合AI开发者、研究人员以及希望深入了解LLM技术应用与行业趋势的技术爱好者观看。",
+    "content_focus": "该频道专注于大语言模型领域，重点涵盖模型评估与基准测试、多模态技术、AI智能体以及提示词工程等前沿内容。其独特之处在于紧跟行业最新动态，通过剖析如Claude、Qwen、Gemini等重磅模型的更新、微调实战及安全应用，提供极具时效性和实操性的深度解析。该频道非常适合AI开发者、研究人员以及希望深入了解LLM落地应用与技术演进的行业从业者观看。",
     "is_seed": true,
-    "active_score": 0,
+    "active_score": 6,
     "added_at": "2026-05-13T09:25:08.955538+00:00",
-    "updated_at": "2026-12-17T04:43:59.257081+00:00"
+    "updated_at": "2026-12-17T17:52:47.427642+00:00"
   },
   {
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "name": "Machine Learning Street Talk",
     "url": "https://www.youtube.com/@MachineLearningStreetTalk",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
-    "content_focus": "Machine Learning Street Talk 频道主要深入探讨大语言模型的底层研究、社会影响、推理能力及智能体应用，内容兼具技术深度与宏观视野。该频道采用深度访谈和批判性对话的独特视角，邀请顶尖学者与行业专家剖析AI发展中的本质问题，而非流于表面。它最适合对AI前沿研究、哲学思考及行业趋势有深度需求的AI研究人员、工程师和资深爱好者观看。",
+    "content_focus": "该频道主要聚焦于大语言模型的前沿研究与认知、行业影响、模型推理能力及评估基准等深度议题。其独特之处在于邀请顶尖学者与行业实践者进行硬核、批判性的长访谈，探讨AI的本质及工程局限。非常适合AI研究人员、高级工程师以及希望深入理解大模型底层逻辑的技术从业者观看。",
     "is_seed": true,
-    "active_score": 0,
+    "active_score": 15,
     "added_at": "2026-05-13T09:25:12.030214+00:00",
-    "updated_at": "2026-12-17T04:43:59.386652+00:00"
+    "updated_at": "2026-12-17T17:52:47.497458+00:00"
   },
   {
     "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
     "name": "David Shapiro",
     "url": "https://www.youtube.com/@DaveShap",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvKRFNawVcuz4b9ihUTApCg",
-    "content_focus": "David Shapiro频道的核心聚焦于大语言模型引发的行业变革与社会影响，探讨人工智能对未来经济和人类社会结构的深远改变。其独特之处在于结合前沿技术动态与宏观社会学视角（如后劳动力经济学），剖析AI发展带来的政治与体制挑战。该频道最适合对AI的宏观社会影响、未来经济形态以及科技伦理感兴趣的研究者、政策制定者及普通科技爱好者观看。",
+    "content_focus": "该频道主要聚焦于大语言模型引发的行业变革与社会影响，特别是其对未来经济和劳动力结构的作用。其独特之处在于结合政治、经济与技术动态，探讨人工智能对人类社会的深远宏观变革。适合对AI时代的经济学、行业趋势以及技术社会学感兴趣的政策制定者、研究者和公众观看。",
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:25:15.878631+00:00",
-    "updated_at": "2026-12-17T04:43:59.546190+00:00"
+    "updated_at": "2026-12-17T17:52:47.620881+00:00"
   }
 ]
