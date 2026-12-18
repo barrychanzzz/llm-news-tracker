@@ -24,7 +24,7 @@
       "analyzed_at": "2026-12-18T04:00:16.449707+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "osv6ZWx_vd0",
@@ -6731,35 +6731,6 @@
       "speaker": "Unknown",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.862436+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "FVzI3QAxwNs",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "JEV Is Just a Text Classifier...",
-    "url": "https://www.youtube.com/watch?v=FVzI3QAxwNs",
-    "published_at": "2026-09-19T16:10:43+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "JEV is being called a brand new model category, but single pass classifiers date back to 2018 and zero-shot label pipelines to 2019. I benchmarked JEV against three established approaches across four tasks, and a 22M parameter local model scored 93% on Banking77 against JEV's 80%, running in 8 milliseconds on a CPU for free. I also show the one thing JEV does that none of the older approaches can touch, which is dynamic instruction following.\n\nhttps://typesafe.ai/blog/introducing-system-one-mode",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-20T15:30:43.948442+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】JEV is being called a brand new model category, but single pass classifiers date back to 2018 and zero-shot label pipelines to 2019. I benchmarked JEV against t",
-      "topics": [
-        "Prompt Engineering",
-        "Evaluation & Benchmark"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.862509+00:00",
       "_fallback": true
     }
   }
