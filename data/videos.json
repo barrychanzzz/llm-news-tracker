@@ -1,5 +1,120 @@
 [
   {
+    "video_id": "6iUXhlpcHuc",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
+    "url": "https://www.youtube.com/shorts/6iUXhlpcHuc",
+    "published_at": "2026-12-19T09:02:39+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "How do you cut a human brain into slices just 50 micrometres thick without distorting them?\n\nAt Forschungszentrum Jülich, Denise Kalbe shows us how she sections a frozen brain and builds a 3D map. Then Markus Cremer turns a polarising filter — watch what happens to the fibres in the corpus callosum, the \"big data highway\" between the two hemispheres.\n\nFilmed on our visit with Yosef Grodzinsky.\n\nReferences:\n- 3D Polarized Light Imaging (3D-PLI): Axer et al. (2011), NeuroImage — https://doi.org/10",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-19T16:33:12.191217+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】How do you cut a human brain into slices just 50 micrometres thick without distorting them? At Forschungszentrum Jülich, Denise Kalbe shows us how she sections ",
+      "topics": [
+        "Multimodal",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-19T16:33:12.191564+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "reY8fqEvozE",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Can a yes or no question trigger a hallucination? Professor Chris Watkins",
+    "url": "https://www.youtube.com/shorts/reY8fqEvozE",
+    "published_at": "2026-12-19T05:41:13+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Ask an LLM a tricky yes-or-no question first and explain later, and it flips a coin—then invents rock history to defend its guess. Chris Watkins shares his favourite teaching example.\n\nChris Watkins (1989), Learning from Delayed Rewards (PhD thesis)\nhttps://www.cs.rhul.ac.uk/~chrisw/new_thesis.pdf\n\nWatkins & Dayan (1992), Q-Learning\nhttps://doi.org/10.1007/BF00992698\n\nThe full conversation is coming to Machine Learning Street Talk. Full episodes land first at https://www.patreon.com/MLST. Subscr",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-19T16:33:27.302808+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Ask an LLM a tricky yes-or-no question first and explain later, and it flips a coin—then invents rock history to defend its guess. Chris Watkins shares his favo",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-19T16:33:27.302986+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "vMZJuiriKIc",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why 100 Parallel AI Agents Cause \"Brain Freeze\" | Stefania Druga",
+    "url": "https://www.youtube.com/shorts/vMZJuiriKIc",
+    "published_at": "2026-12-19T04:59:52+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Running dozens of coding agents in parallel creates a new problem: brain freeze.\n\nStefania Druga explains why coordinating parallel multi-agent ecosystems fragments human context, makes every notification feel like an on-call emergency, and leaves human attention and verification as the real bottleneck.\n\nDruga and colleagues at Sakana AI on AutoSim:\nhttps://pub.sakana.ai/autosim/\nhttps://arxiv.org/abs/2612.11280\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nEarly access to ful",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-19T16:33:42.880681+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Running dozens of coding agents in parallel creates a new problem: brain freeze. Stefania Druga explains why coordinating parallel multi-agent ecosystems fragme",
+      "topics": [
+        "RAG",
+        "Agent",
+        "Model Architecture",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-19T16:33:42.880826+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "xXnf5WLL0Ws",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
+    "url": "https://www.youtube.com/shorts/xXnf5WLL0Ws",
+    "published_at": "2026-12-19T04:59:42+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "What happens when you hand Picbreeder—the classic open-ended human image evolution experiment—over to Vision-Language Models instead of humans? Sebastian Risi (Sakana AI) explains that VLMs did evolve genuinely interesting, recognisable cars and butterflies, yet kept hitting a striking failure mode: once one model stumbled onto a mushroom, the whole population collapsed into mushrooms, high-frequency textures, or repetitive colour patterns. Keeping true open-ended diversity without collapsing in",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-19T16:33:56.370632+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】What happens when you hand Picbreeder—the classic open-ended human image evolution experiment—over to Vision-Language Models instead of humans? Sebastian Risi (",
+      "topics": [
+        "Multimodal",
+        "Reasoning",
+        "Industry & Society",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-19T16:33:56.370798+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "uuG2Jw5yYAg",
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "channel_name": "Prompt Engineering",
@@ -25,7 +140,7 @@
       "analyzed_at": "2026-12-19T03:59:28.867773+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "7GZkLqD6qJg",
@@ -6728,37 +6843,6 @@
       "speaker": "David Shapiro",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.862360+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "UhGH8cNG0qs",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "JEV: RAG Reranking for 1/10th the Cost",
-    "url": "https://www.youtube.com/watch?v=UhGH8cNG0qs",
-    "published_at": "2026-09-20T13:00:32+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "JEV from TypeSafe AI can fix the reranker in RAG \n\n🔗 Helpful Resources & Links:\n\nBlogpost: https://typesafe.ai/blog/introducing-system-one-models-and-jev\nColab: https://colab.research.google.com/drive/1bn0CwklTOXAgJhg77iO14G87ouvhr3dE?usp=sharing\n\nIf you found this breakdown helpful, make sure to like the video and subscribe to Prompt Engineering for more in-depth AI and RAG architecture tutorials!\n\n#JEV #PromptEngineering #rage  #LLM #MachineLearning #ArtificialIntelligence\n\n\nMy voice to text A",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-20T15:30:30.259342+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】JEV from TypeSafe AI can fix the reranker in RAG 🔗 Helpful Resources &",
-      "topics": [
-        "RAG",
-        "Prompt Engineering",
-        "Model Architecture",
-        "Multimodal"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.862436+00:00",
       "_fallback": true
     }
   }
