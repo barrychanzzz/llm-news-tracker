@@ -1,5 +1,33 @@
 [
   {
+    "video_id": "uuG2Jw5yYAg",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Gemini Helium: All You Need to Know",
+    "url": "https://www.youtube.com/shorts/uuG2Jw5yYAg",
+    "published_at": "2026-12-18T17:52:30+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Google just released Gemini Helium, the fast model that takes over from Gemini Hydrogen. Google says it matches Hydrogen's top score with over 40% fewer output tokens, at the same price.\n\nGoogle's post: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n\n#GeminiHelium #Gemini #GoogleAI #AIModels #Shorts",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-19T03:59:28.867443+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Google just released Gemini Helium, the fast model that takes over from Gemini Hydrogen. Google says it matches Hydrogen's top score with over 40% fewer output ",
+      "topics": [
+        "Evaluation & Benchmark",
+        "Industry & Society"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-19T03:59:28.867773+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "7GZkLqD6qJg",
     "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
     "channel_name": "AI Explained",
@@ -24,7 +52,7 @@
       "analyzed_at": "2026-12-18T04:00:16.449707+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "osv6ZWx_vd0",
