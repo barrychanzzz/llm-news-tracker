@@ -25,7 +25,7 @@
       "analyzed_at": "2026-12-19T16:33:12.191564+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "reY8fqEvozE",
@@ -52,7 +52,7 @@
       "analyzed_at": "2026-12-19T16:33:27.302986+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "vMZJuiriKIc",
@@ -82,7 +82,7 @@
       "analyzed_at": "2026-12-19T16:33:42.880826+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "xXnf5WLL0Ws",
@@ -112,7 +112,7 @@
       "analyzed_at": "2026-12-19T16:33:56.370798+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "uuG2Jw5yYAg",
@@ -140,7 +140,7 @@
       "analyzed_at": "2026-12-19T03:59:28.867773+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "7GZkLqD6qJg",
@@ -6815,34 +6815,6 @@
       "speaker": "AI Jason",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.862287+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "kBZNi8zPUTQ",
-    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
-    "channel_name": "David Shapiro",
-    "title": "Most jobs are going away",
-    "url": "https://www.youtube.com/watch?v=kBZNi8zPUTQ",
-    "published_at": "2026-09-20T19:37:40+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Today's sponsor is Dad Brand hats. Get 25% off any purchase over $30 with code SHAPI25 or at this link: https://dadbrand.com/SHAPI25 \n\nGet in touch with Dalibor at The Summit Leadership Alliance to inquire about consultations at Info@TheSummitLA.com\n\nAll other communication with Summit go through Greetings@TheSummitLA.com \n\nThis podcast will be available on YouTube, Substack, and Spotify at the following platforms:\n\nDalibor's YouTube channel is TechTonic Conversations: https://www.youtube.com/ch",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-21T17:55:21.457035+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Today's sponsor is Dad Brand hats. Get 25% off any purchase over $30 with code SHAPI25 or at this link:  Get in touch with Dalibor at The Summit Leadership Alli",
-      "topics": [
-        "Tool Use"
-      ],
-      "speaker": "David Shapiro",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.862360+00:00",
       "_fallback": true
     }
   }
