@@ -1,5 +1,62 @@
 [
   {
+    "video_id": "N5BlCkiw7HQ",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Hill Climbing: Make Local AI 7x Faster Without Training",
+    "url": "https://www.youtube.com/watch?v=N5BlCkiw7HQ",
+    "published_at": "2026-12-20T14:15:03+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Can an AI agent systematically optimize real engineering code without training a new model or relying on prompt tricks? I tested Gemini 4 Neon inside a hill-climbing loop on local Gemma 4 models running on SGLang on an NVIDIA DGX Spark, pushing Gemma 4 12B over 7x faster without losing quality, including two custom GPU kernels the agent wrote from scratch.\n\nIn this video, I break down how hill climbing differs from standard coding agent loops, when it actually helps (RAG pipelines, SQL optimizat",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-20T16:52:17.859829+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Can an AI agent systematically optimize real engineering code without training a new model or relying on prompt tricks? I tested Gemini 4 Neon inside a hill-cli",
+      "topics": [
+        "RAG",
+        "Agent",
+        "Prompt Engineering",
+        "Fine-tuning"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-20T16:52:17.860298+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "WBduInNhsAc",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why a good simulation leaves things out — Dennis Wilson",
+    "url": "https://www.youtube.com/shorts/WBduInNhsAc",
+    "published_at": "2026-12-20T08:06:41+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Which bits of reality would you leave out? Dennis Wilson (Sakana AI, AutoSim co-author) explains why a scientist might prefer a few lines of readable code to a faithful reproduction of every wobble in the data.\n\nReferences:\n- AutoSim (Sakana AI): https://pub.sakana.ai/autosim/\n- AutoSim paper (arXiv:2612.11280): https://arxiv.org/abs/2612.11280\n\nThe full conversation is coming to Machine Learning Street Talk. Full episodes land first at https://www.patreon.com/MLST. Subscribe on YouTube and foll",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-20T16:52:31.773693+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Which bits of reality would you leave out? Dennis Wilson (Sakana AI, AutoSim co-author) explains why a scientist might prefer a few lines of readable code to a ",
+      "topics": [
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-20T16:52:31.773868+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "6iUXhlpcHuc",
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "channel_name": "Machine Learning Street Talk",
@@ -25,7 +82,7 @@
       "analyzed_at": "2026-12-19T16:33:12.191564+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "reY8fqEvozE",
@@ -52,7 +109,7 @@
       "analyzed_at": "2026-12-19T16:33:27.302986+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "vMZJuiriKIc",
@@ -82,7 +139,7 @@
       "analyzed_at": "2026-12-19T16:33:42.880826+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "xXnf5WLL0Ws",
@@ -112,7 +169,7 @@
       "analyzed_at": "2026-12-19T16:33:56.370798+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "uuG2Jw5yYAg",
@@ -6727,94 +6784,6 @@
       "speaker": "Various Guests",
       "technical_level": "Advanced",
       "analyzed_at": "2026-11-25T07:00:12.862083+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "1S1B4XkFCD8",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "Why Information Has a Price in Intelligence - Alexander Mattick",
-    "url": "https://www.youtube.com/watch?v=1S1B4XkFCD8",
-    "published_at": "2026-09-21T15:09:54+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Alexander Mattick is a researcher at Fraunhofer IIS and a PhD researcher at the University of Technology Nuremberg (UTN), and a regular on Yannic Kilcher's Discord. He first came on MLST in 2022, after helping research the Yann LeCun and Randall Balestriero episode on interpolation.\n\nSPONSOR:\n---\nCyber Fund built the Monastery to help founders ship products that were impossible a year ago. Applications for Batch 1 are now open.\nApply now: https://cyber.fund\n---\n\nAlexander treats inference as the",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-21T17:55:05.166960+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Alexander Mattick is a researcher at Fraunhofer IIS and a PhD researcher at the University of Technology Nuremberg (UTN), and a regular on Yannic Kilcher's Disc",
-      "topics": [
-        "Inference Optimization"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.862161+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "tM8Lb7Yk0KE",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Your Agent Doesn't Need a Bigger Model",
-    "url": "https://www.youtube.com/watch?v=tM8Lb7Yk0KE",
-    "published_at": "2026-09-21T13:00:09+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Thanks to Redis for making this video possible. \n\nYour AI agents don't fail because the model isn't smart enough. They fail because of the context you give them. In this video I break down why context engineering, not prompt engineering, decides whether agents work in production, using findings from Redis's State of Context Engineering report, then wire up a live coding agent with cross-session memory using the Redis Agent Memory Server.\n\nRead the State of Context Engineering report: https://fan",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-21T17:54:49.629561+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Thanks to Redis for making this video possible. Your AI agents don't fail because the model isn't smart enough. They fail because of the context you give them. ",
-      "topics": [
-        "RAG",
-        "Agent",
-        "Prompt Engineering",
-        "Multimodal"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.862234+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "o4Vi5uBZYH0",
-    "channel_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
-    "channel_name": "AI Jason",
-    "title": "Jev + Treg is a crazy combo for automation...",
-    "url": "https://www.youtube.com/watch?v=o4Vi5uBZYH0",
-    "published_at": "2026-09-21T11:15:05+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Get prompt for my Jev automation workflow: https://treg.to/jev\nTreg github repo: https://github.com/superdesigndev/treg\n\n🔗 Links\n- Step-by-step workshop in AI builder club: https://www.aibuilderclub.com\n- Follow me on twitter: https://twitter.com/jasonzhou1993",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-21T17:54:35.115526+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Get prompt for my Jev automation workflow:  Treg github repo:  🔗",
-      "topics": [
-        "Agent",
-        "Prompt Engineering"
-      ],
-      "speaker": "AI Jason",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.862287+00:00",
       "_fallback": true
     }
   }
