@@ -1,5 +1,173 @@
 [
   {
+    "video_id": "7cUkSc1aRqw",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Right Answer, Wrong Reason: How AI Cheats on Visual Reasoning — Claas Beger",
+    "url": "https://www.youtube.com/shorts/7cUkSc1aRqw",
+    "published_at": "2026-12-21T16:13:21+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Which shape is at the bottom of the stack?\n\nClaas Beger shows how a model got the right answer by looking for the colour that filled the smallest fraction of its bounding box. That works on the examples. Now cover just one cell of the bottom shape and see what happens to the shortcut.\n\nThe first puzzle is TopBottom3D6 from ConceptARC. The one-cell variation illustrates Claas’s thought experiment.\n\nBeger and colleagues, Figure 9\nhttps://arxiv.org/abs/2510.02125\n\nOriginal grids from Moskvichev, Od",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-21T20:50:30.184253+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Which shape is at the bottom of the stack? Claas Beger shows how a model got the right answer by looking for the colour that filled the smallest fraction of its",
+      "topics": [
+        "Evaluation & Benchmark",
+        "Reasoning"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-21T20:50:30.184516+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "AlKfAZiilvo",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "The Fake Village Hiding Inside AI — Claas Beger on Potemkin Understanding",
+    "url": "https://www.youtube.com/shorts/AlKfAZiilvo",
+    "published_at": "2026-12-21T16:12:57+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "AI models can sound fluent while hiding a Potemkin village of fake understanding underneath.\n\nClaas Beger unpacks Potemkin Understanding in Large Language Models — how LLMs pass surface benchmarks using incoherent internal representations that collapse under probing.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nPrimary paper reference:\nMarina Mancoridis, Bec Weeks, Keyon Vafa, Sendhil Mullainathan, \"Potemkin Understanding in Large Language Models\" (2025): https://arxiv.org/ab",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-21T20:50:43.527250+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】AI models can sound fluent while hiding a Potemkin village of fake understanding underneath. Claas Beger unpacks Potemkin Understanding in Large Language Models",
+      "topics": [
+        "Evaluation & Benchmark",
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-21T20:50:43.527464+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "Gv65rSC9OxI",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Do Your Beliefs Move Your Mouth? — Richard Swinburne on Physicalism",
+    "url": "https://www.youtube.com/shorts/Gv65rSC9OxI",
+    "published_at": "2026-12-21T16:12:39+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "If your beliefs don't cause the words coming out of your mouth, can you even know that physicalism is true?\n\nOxford philosopher Richard Swinburne challenges the causal closure of the physical — arguing that unless our mental beliefs exercise downward causation over what we say, we have no reason to trust our claims to knowledge, including any theory that the physical world is causally closed.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nPrimary book reference:\nRichard Swinbur",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-21T20:50:56.911864+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】If your beliefs don't cause the words coming out of your mouth, can you even know that physicalism is true? Oxford philosopher Richard Swinburne challenges the ",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-21T20:50:56.912098+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "1mQdGvwJ6lg",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why RL Value Functions Jump Off a Cliff — Chris Watkins",
+    "url": "https://www.youtube.com/shorts/1mQdGvwJ6lg",
+    "published_at": "2026-12-21T15:00:51+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Neural networks love smooth curves, but value functions in reinforcement learning can jump off a cliff.\n\nChris Watkins (Professor of Artificial Intelligence at Royal Holloway, University of London, and inventor of Q-learning) explains why using an old-fashioned London bus.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nReferences:\n- Watkins & Dayan (1992), Q-Learning: https://doi.org/10.1007/BF00992698\n- Chris Watkins (1989), Learning from Delayed Rewards (PhD thesis): https://",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-21T20:51:10.233698+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Neural networks love smooth curves, but value functions in reinforcement learning can jump off a cliff. Chris Watkins (Professor of Artificial Intelligence at R",
+      "topics": [
+        "Tool Use"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-21T20:51:10.233860+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "vTmHKIAgWIw",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "INTELLECT-4: We've Been Training Agents Wrong?",
+    "url": "https://www.youtube.com/watch?v=vTmHKIAgWIw",
+    "published_at": "2026-12-21T14:15:30+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "INTELLECT-4 is Prime Intellect's open-weights model (MIT), post-trained from DeepSeek-V4-Flash-Base inside the Prime Agent harness as a recursive language model. In this video, I explain how Prime Agent works, how the model was trained, and what the benchmark table does and doesn't show. The main idea: a model trained inside the harness it runs in does better than the same model dropped into a harness it has never seen.\n\nMy August video on Prime Agent: https://youtu.be/8vUCjYsWeSU\nBlog post: htt",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-21T20:50:17.056632+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】INTELLECT-4 is Prime Intellect's open-weights model (MIT), post-trained from DeepSeek-V4-Flash-Base inside the Prime Agent harness as a recursive language model",
+      "topics": [
+        "Agent",
+        "Fine-tuning",
+        "Model Architecture",
+        "Multimodal"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-21T20:50:17.057098+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "iS7RVanLacU",
+    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
+    "channel_name": "David Shapiro",
+    "title": "My 2027 AI Predictions",
+    "url": "https://www.youtube.com/watch?v=iS7RVanLacU",
+    "published_at": "2026-12-21T12:54:03+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "LABOR ZERO OUT NOW!!!\n\nhttps://a.co/d/00HBuxPA\n\nAlternative link:\n\nhttps://a.co/d/057Kmum1",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-21T20:51:24.584488+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】LABOR ZERO OUT NOW!!!  Alternative link:",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "David Shapiro",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-21T20:51:24.584584+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "N5BlCkiw7HQ",
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "channel_name": "Prompt Engineering",
@@ -27,7 +195,7 @@
       "analyzed_at": "2026-12-20T16:52:17.860298+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "WBduInNhsAc",
@@ -54,7 +222,7 @@
       "analyzed_at": "2026-12-20T16:52:31.773868+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "6iUXhlpcHuc",
@@ -6667,123 +6835,6 @@
       "speaker": "AI Jason",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.861791+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "04qy4OWteio",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Opus 5.5 — Anthropic Finally Listened?",
-    "url": "https://www.youtube.com/watch?v=04qy4OWteio",
-    "published_at": "2026-09-22T18:15:00+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Opus 5.5 from Anthropic is here. Its cheaper, faster and better than Opus 5 and beats Fable 5.1 and Astra on a number of key benchmarks. \n\nLINKS:\nhttps://www.anthropic.com/claude-opus-5-5\nhttps://x.com/ArtificialAnlys/status/2102438210798514391\n\nMy voice to text App: whryte.com\nWebsite: https://engineerprompt.ai/\nRAG Beyond Basics Course:\nhttps://prompt-s-site.thinkific.com/courses/rag\nSignup for Newsletter, localgpt:\nhttps://tally.so/r/3y9bb0\n\n💻 Pre-configured localGPT VM: https://bit.ly/localG",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-23T16:10:10.455515+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Opus 5.5 from Anthropic is here. Its cheaper, faster and better than Opus 5 and beats Fable 5.1 and Astra on a number of key benchmarks.",
-      "topics": [
-        "RAG",
-        "Prompt Engineering",
-        "Multimodal",
-        "Evaluation & Benchmark"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.861858+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "VSh8M3CUP88",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "MiMo v2.6: Xiaomi Just Built the Best Open Model",
-    "url": "https://www.youtube.com/watch?v=VSh8M3CUP88",
-    "published_at": "2026-09-22T13:15:35+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Xiaomi just released MiMo v2.6, now the top open model on the Artificial Analysis index, and they livestreamed the entire RL run that produced it, which cost about $3.5 million. I test the Pro model inside the DeepSeek harness on agentic tasks with verification loops, including a self-researched landing page, a live ISS tracker, Blender assets, and Three.js scenes. I also break down the VRAM you'd actually need to run the Pro and Flash versions locally, and why \"open\" doesn't mean \"runnable at h",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-22T16:20:52.589967+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Xiaomi just released MiMo v2.6, now the top open model on the Artificial Analysis index, and they livestreamed the entire RL run that produced it, which cost ab",
-      "topics": [
-        "Agent",
-        "Evaluation & Benchmark",
-        "Open Source"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.861934+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "qBBRRsH0rQc",
-    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-    "channel_name": "Two Minute Papers",
-    "title": "Yes, Jev Is Insane, But There's A Catch",
-    "url": "https://www.youtube.com/watch?v=qBBRRsH0rQc",
-    "published_at": "2026-09-22T09:32:13+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\n📝 Jev:\nhttps://typesafe.ai/blog/introducing-system-one-models-and-jev\n\nFull song: https://www.youtube.com/watch?v=4RtUJkjrKMI\n\nPrevious papers, implementations, models:\nhttps://huggingface.co/convaiinnovations/laya\nhttps://arxiv.org/abs/2503.23303\nhttps://huggingface.co/DeepMostInnovations/sales-conversion-model-reinf-learning\nhttps://huggingface.co/datasets/DeepMostInnovations/saas-sales-conversations\nhttps://ar",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-22T16:20:38.165330+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society：Yes, Jev Is Insane, But There's A Catch",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "Dr. Károly Zsolnai-Fehér",
-      "technical_level": "Beginner",
-      "analyzed_at": "2026-11-25T07:00:12.862019+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "qAgzA05Q6z0",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "A Perfect World Model of Chess Still Won't Beat Magnus Carlsen - Alexander Mattick",
-    "url": "https://www.youtube.com/shorts/qAgzA05Q6z0",
-    "published_at": "2026-09-22T08:10:54+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Alexander Mattick (Fraunhofer IIS, UTN): a perfect world model of chess still will not beat Magnus Carlsen, because predicting the future and choosing the right action are different problems. It is why humanoid robots do backflips on camera and never fetch a carton of milk.\n\nFrom our full interview: https://www.youtube.com/watch?v=1S1B4XkFCD8\n\n#Shorts #Robotics #WorldModels",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-22T16:21:06.134188+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Alexander Mattick (Fraunhofer IIS, UTN): a perfect world model of chess still will not beat Magnus Carlsen, because predicting the future and choosing the right",
-      "topics": [
-        "Research & Cognition"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.862083+00:00",
       "_fallback": true
     }
   }
