@@ -1,5 +1,61 @@
 [
   {
+    "video_id": "3MZ0plTwTlc",
+    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
+    "channel_name": "David Shapiro",
+    "title": "AI Risks and Safety",
+    "url": "https://www.youtube.com/watch?v=3MZ0plTwTlc",
+    "published_at": "2026-12-23T13:21:30+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "LABOR ZERO OUT NOW: https://a.co/d/0hU2GbP1\n\nPost-Labor Economics!",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-23T18:41:51.272464+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】LABOR ZERO OUT NOW:  Post-Labor Economics!",
+      "topics": [
+        "Safety & Alignment",
+        "Industry & Society"
+      ],
+      "speaker": "David Shapiro",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-23T18:41:51.272555+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "VkgAyJrsYdA",
+    "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
+    "channel_name": "Yannic Kilcher",
+    "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+    "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+    "published_at": "2026-12-22T20:26:15+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "https://arxiv.org/abs/2611.37952\n\nAbstract:\nSparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-23T18:41:37.797280+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attentio",
+      "topics": [
+        "Fine-tuning",
+        "Model Architecture"
+      ],
+      "speaker": "Yannic Kilcher",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-23T18:41:37.797666+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "DUvM458rSL4",
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "channel_name": "Two Minute Papers",
@@ -24,7 +80,7 @@
       "analyzed_at": "2026-12-22T18:47:21.414208+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "2IjJ5gmhqQI",
@@ -52,7 +108,7 @@
       "analyzed_at": "2026-12-22T18:47:36.594633+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "1THNTrZ7KyA",
@@ -79,7 +135,7 @@
       "analyzed_at": "2026-12-22T18:47:50.190195+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "7cUkSc1aRqw",
@@ -6711,96 +6767,6 @@
       "speaker": "Unknown",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.861342+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "8daNaFE-qOg",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "System 1 vs System 2 AI models: what's actually different?",
-    "url": "https://www.youtube.com/shorts/8daNaFE-qOg",
-    "published_at": "2026-09-24T16:26:42+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "A System 1 model like Jev takes one look: a single pass, no scratchpad. A System 2 model runs the same brain in a loop, writing notes and building on them step by step. I tested both on chains of questions that get longer each time. Jev falls off a cliff; Qwen 3.8 with thinking barely moves.\n\nThe rule: count the steps. If the answer is visible in one look, use System 1. If it needs results you don't have yet, use System 2.\n\nFull breakdown and the experiment you can run yourself: [link to full vi",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-25T16:37:14.972968+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】A System 1 model like Jev takes one look: a single pass, no scratchpad. A System 2 model runs the same brain in a loop, writing notes and building on them step ",
-      "topics": [
-        "Evaluation & Benchmark",
-        "Tool Use",
-        "Reasoning"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.861420+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "S4efgdWLvIc",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "System 1 vs System 2 Explained",
-    "url": "https://www.youtube.com/watch?v=S4efgdWLvIc",
-    "published_at": "2026-09-24T13:00:34+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "System 1 vs System 2 AI models: what's actually different, and when should you use each one? With the release of Jev, everyone is talking about System 1 and System 2 models. In this video I explain the real difference between one-pass models and thinking (reasoning) models, test Jev against Qwen 3.8 with thinking on and off, and give you a simple rule for choosing between them.\n\n\nResources:\n- Jev launch post (TypeSafe): https://typesafe.ai/blog/introducing-system-one-models-and-jev\n- Thinking, F",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-24T16:33:39.580132+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】System 1 vs System 2 AI models: what's actually different, and when should you use each one? With the release of Jev, everyone is talking about System 1 and Sys",
-      "topics": [
-        "Multimodal",
-        "Evaluation & Benchmark",
-        "Reasoning",
-        "Research & Cognition"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.861490+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "SA9kdAX2Zj0",
-    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-    "channel_name": "Two Minute Papers",
-    "title": "Claude Opus 5.5 AI: An Incredible Leap Forward",
-    "url": "https://www.youtube.com/watch?v=SA9kdAX2Zj0",
-    "published_at": "2026-09-24T08:40:55+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.ai/papers\n\nNote: in the walking creatures experiment, Astra used a simplified model and was unable to implement the correct one. Things did not improve after simulating it for more generations.\n\nClaude Opus 5.5: https://www.anthropic.com/claude-opus-5-5\n\nWalking creatures video and paper:\nhttps://www.youtube.com/watch?v=kQ2bqz3HPJE\nhttps://www.goatstream.com/research/papers/SA2013/\n\nHoney coiling video and paper:\nhttps://ww",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-24T16:33:26.312536+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Multimodal, Industry & Society：Claude Opus 5.5 AI: An Incredible Leap Forward",
-      "topics": [
-        "Multimodal",
-        "Industry & Society"
-      ],
-      "speaker": "Dr. Károly Zsolnai-Fehér",
-      "technical_level": "Beginner",
-      "analyzed_at": "2026-11-25T07:00:12.861566+00:00",
       "_fallback": true
     }
   }
