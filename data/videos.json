@@ -1,5 +1,60 @@
 [
   {
+    "video_id": "gNyceR67wOg",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+    "url": "https://www.youtube.com/watch?v=gNyceR67wOg",
+    "published_at": "2026-12-24T17:45:02+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "ChatGPT can produce fluent language. Does it understand any of it? I took that question to Prof. Yosef Grodzinsky, one of the founders of neurolinguistics and a longtime mentee of Noam Chomsky. \n\nSPONSOR:\nThis episode is brought to you by GiveDirectly, a nonprofit that sends no-strings cash straight to families in extreme poverty. Their research and financials are all public at https://givedirectly.org/mlst\n\nWe filmed him at Forschungszentrum Jülich in Germany, in the Institute of Neuroscience a",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-24T18:20:22.609022+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】ChatGPT can produce fluent language. Does it understand any of it? I took that question to Prof. Yosef Grodzinsky, one of the founders of neurolinguistics and a",
+      "topics": [
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-24T18:20:22.609209+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "sv32lXG0BRQ",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+    "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+    "published_at": "2026-12-24T16:44:59+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-24T18:20:08.340408+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society：OpenAI's AI Took On A Million Dollar Math Problem",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-24T18:20:08.340804+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "3MZ0plTwTlc",
     "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
     "channel_name": "David Shapiro",
@@ -25,7 +80,7 @@
       "analyzed_at": "2026-12-23T18:41:51.272555+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "VkgAyJrsYdA",
@@ -53,7 +108,7 @@
       "analyzed_at": "2026-12-23T18:41:37.797666+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "DUvM458rSL4",
