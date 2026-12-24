@@ -25,7 +25,7 @@
       "analyzed_at": "2026-12-23T18:41:51.272555+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "VkgAyJrsYdA",
@@ -53,7 +53,7 @@
       "analyzed_at": "2026-12-23T18:41:37.797666+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "DUvM458rSL4",
@@ -6708,65 +6708,6 @@
       "speaker": "Unknown",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.861172+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "D7Gn9IraysI",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "NVIDIA Nemotron 3 Diarization Explained",
-    "url": "https://www.youtube.com/shorts/D7Gn9IraysI",
-    "published_at": "2026-09-25T04:48:49+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "NVIDIA just dropped Nemotron 3 Diarization, a 100M-parameter open model that tells apart up to 8 speakers in real-time streaming audio. Pair it with a speech-to-text model like Parakeet and every line of your meeting notes knows who said it. It runs entirely locally, so your audio never leaves your machine.\n\nHow it works:\n- Every fraction of a second, it decides which of 8 speakers is talking, even when two people talk at once\n- Speakers are numbered in the order they first show up\n- A small spe",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-25T16:37:00.916078+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】NVIDIA just dropped Nemotron 3 Diarization, a 100M-parameter open model that tells apart up to 8 speakers in real-time streaming audio. Pair it with a speech-to",
-      "topics": [
-        "Multimodal",
-        "Open Source",
-        "Reasoning",
-        "Research & Cognition"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.861251+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "R9momwXV9w4",
-    "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-    "channel_name": "AI Explained",
-    "title": "Opus 5.5: How Close Are We to Automated AI Research?",
-    "url": "https://www.youtube.com/watch?v=R9momwXV9w4",
-    "published_at": "2026-09-24T22:51:54+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Not only is Opus 5.5 out, pushing the frontier of AI, it also tells us much about what is going on inside the labs, as they both warn about, and promise, Recursive Self Improvement, aka automated AI research. I cover the model (digging into its 230 page paper), labs’ mixed record on promises, why following what is happening in AI is getting almost impossible, and just so much more that even a summary in this description would get too long.\n\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-25T16:36:46.005888+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Not only is Opus 5.5 out, pushing the frontier of AI, it also tells us much about what is going on inside the labs, as they both warn about, and promise, Recurs",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.861342+00:00",
       "_fallback": true
     }
   }

@@ -8,29 +8,29 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:51.853473+00:00",
-    "updated_at": "2026-12-23T18:41:18.070261+00:00"
+    "updated_at": "2026-12-24T04:57:32.119345+00:00"
   },
   {
     "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
     "name": "AI Explained",
     "url": "https://www.youtube.com/@aiexplained-official",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
-    "content_focus": "AI Explained 频道主要聚焦于大语言模型的前沿动态、行业趋势及社会影响，特别关注各大实验室的最新模型发布和政策监管动向。该频道以客观深入的分析和前瞻性的视角见长，擅长从纷繁复杂的AI新闻中提炼出核心的技术脉络与深远意义。它非常适合AI从业者、科技爱好者以及希望紧跟大模型时代浪潮的普通大众观看。",
+    "content_focus": "AI Explained 频道主要聚焦于大语言模型的前沿动态，涵盖行业发展、社会影响、模型研究及多模态技术等核心领域。该频道擅长通过对最新大模型发布、地缘政治与安全监管等热点事件的深度剖析，揭示技术背后的深层趋势与行业格局。它非常适合AI研究人员、科技行业从业者以及希望紧跟大模型时代发展脉搏的技术爱好者观看。",
     "is_seed": true,
-    "active_score": 1,
+    "active_score": 0,
     "added_at": "2026-05-13T09:24:54.105017+00:00",
-    "updated_at": "2026-12-23T18:41:18.118851+00:00"
+    "updated_at": "2026-12-24T04:57:32.380903+00:00"
   },
   {
     "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
     "name": "Yannic Kilcher",
     "url": "https://www.youtube.com/@YannicKilcher",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZHmQk67mSJgfCCTn7xBfew",
-    "content_focus": "Yannic Kilcher频道专注于前沿大语言模型（LLM）与深度学习领域的最新学术论文深度解析，涵盖模型架构创新、微调技术及稀疏注意力机制等核心议题。其独特之处在于用严谨而通俗的视角拆解复杂的学术前沿成果，并结合代码和直观图解剖析技术本质。该频道非常适合AI研究人员、算法工程师以及希望紧跟大模型技术最前沿的深度技术从业者观看。",
+    "content_focus": "该频道专注于大语言模型前沿技术和最新学术论文的深度解读，涵盖模型架构、微调及稀疏注意力机制等核心方向。其特色在于通过通俗易懂且极具洞察力的方式剖析复杂的AI研究成果，帮助观众快速掌握技术本质。非常适合AI研究人员、工程师以及希望紧跟大模型技术发展前沿的技术爱好者观看。",
     "is_seed": true,
-    "active_score": 1,
+    "active_score": 0,
     "added_at": "2026-05-13T09:24:56.931738+00:00",
-    "updated_at": "2026-12-23T18:41:18.156310+00:00"
+    "updated_at": "2026-12-24T04:57:32.715136+00:00"
   },
   {
     "channel_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -41,61 +41,61 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:58.979663+00:00",
-    "updated_at": "2026-12-23T18:41:18.216191+00:00"
+    "updated_at": "2026-12-24T04:57:32.789441+00:00"
   },
   {
     "channel_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
     "name": "AI Jason",
     "url": "https://www.youtube.com/@AIJasonZ",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw",
-    "content_focus": "AI Jason 频道专注于大语言模型（LLM）的提示词工程与工具调用等前沿应用技术，通过实用的案例分享如何利用AI快速构建应用。其内容风格偏向颠覆传统软件开发、激发创意的应用实践，非常适合想要提升AI提示词技能、探索AI原生应用开发的开发者和创业者观看。",
+    "content_focus": "AI Jason频道的视频内容主要聚焦于提示词工程与大模型工具调用等实用技术。该频道通过生动的实际案例，重点探索如何利用大模型快速构建应用及实现自动化工作流。非常适合希望通过提示词和AI工具提升开发效率的开发者、创业者以及AI技术爱好者观看。",
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:25:03.963499+00:00",
-    "updated_at": "2026-12-23T18:41:18.292331+00:00"
+    "updated_at": "2026-12-24T04:57:33.057992+00:00"
   },
   {
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "name": "Two Minute Papers",
     "url": "https://www.youtube.com/@TwoMinutePapers",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
-    "content_focus": "该频道主要聚焦于大语言模型的前沿研究与认知（Research & Cognition）以及产业动态（Industry & Society），同时也广泛涉足工具使用、RAG及安全对齐等热点议题。其独特之处在于通过极具视觉冲击力的演示和通俗易懂的“两分钟”精炼风格，将复杂的学术突破转化为大众易懂的内容。该频道非常适合AI研究人员、技术爱好者以及希望快速掌握大模型最新进展的行业从业者观看。",
+    "content_focus": "该频道主要聚焦于大语言模型的前沿研究与认知（Research & Cognition）以及产业动态（Industry & Society），同时也广泛涉及多模态、工具使用、安全对齐及RAG等技术方向。其独特之处在于采用标志性的“两分钟”快节奏精炼风格，将复杂的学术论文和技术突破转化为生动直观的可视化解说。它最适合人工智能研究人员、技术开发者以及对AI最新进展感兴趣的科技爱好者观看。",
     "is_seed": true,
-    "active_score": 1,
+    "active_score": 0,
     "added_at": "2026-05-13T09:25:06.568868+00:00",
-    "updated_at": "2026-12-23T18:41:18.333238+00:00"
+    "updated_at": "2026-12-24T04:57:33.358228+00:00"
   },
   {
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "name": "Prompt Engineering",
     "url": "https://www.youtube.com/@engineerprompt",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDq7SjbgRKty5TgGafW8Clg",
-    "content_focus": "该频道专注于大语言模型领域，核心涵盖智能体（Agent）、模型评测、多模态技术及前沿行业动态，尤其以提示词工程为特色。其独特之处在于紧跟大模型最新发布与技术突破，通过前沿模型评测、蒸馏训练及架构反思等硬核案例进行深度拆解。非常适合人工智能领域的开发人员、研究者以及希望深入了解LLM技术演进与实战应用的科技从业者观看。",
+    "content_focus": "该频道专注于大语言模型领域的前沿进展，重点涵盖智能体（Agent）、模型评测与多模态等核心技术。其独特之处在于紧跟行业最新动态，通过前沿模型评测、知识蒸馏与智能体训练等实战案例进行深度拆解。非常适合AI研究人员、开发者以及希望深入了解大模型应用与落地实践的技术从业者观看。",
     "is_seed": true,
-    "active_score": 3,
+    "active_score": 0,
     "added_at": "2026-05-13T09:25:08.955538+00:00",
-    "updated_at": "2026-12-23T18:41:18.372192+00:00"
+    "updated_at": "2026-12-24T04:57:33.692558+00:00"
   },
   {
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "name": "Machine Learning Street Talk",
     "url": "https://www.youtube.com/@MachineLearningStreetTalk",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
-    "content_focus": "Machine Learning Street Talk 是一个深度聚焦于大语言模型前沿研究与行业影响的专业频道，其内容广泛涵盖学术研究、认知本质、推理能力及AI Agent等核心话题。该频道通过邀请顶尖学者与行业实践者进行硬核且不加修饰的深度对话，剖析AI背后的底层逻辑与工程痛点。它非常适合AI研究人员、高级工程师以及对人工智能哲学与技术本质有深度探索需求的专业从业者观看。",
+    "content_focus": "Machine Learning Street Talk 是一个深度聚焦大语言模型前沿进展的专业频道，其内容广泛覆盖学术研究、产业影响、推理机制、评测基准及智能体等核心议题。该频道通过与顶尖研究员和行业专家的深度对话，以批判性和严谨的视角探讨大模型的底层原理与实际局限，而非流于表面的技术 hype。它特别适合对 LLM 的学术本质、工程实践及哲学认知有深入探索需求的 AI 研究人员、资深工程师和技术极客观看。",
     "is_seed": true,
-    "active_score": 11,
+    "active_score": 0,
     "added_at": "2026-05-13T09:25:12.030214+00:00",
-    "updated_at": "2026-12-23T18:41:18.540022+00:00"
+    "updated_at": "2026-12-24T04:57:33.770151+00:00"
   },
   {
     "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
     "name": "David Shapiro",
     "url": "https://www.youtube.com/@DaveShap",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvKRFNawVcuz4b9ihUTApCg",
-    "content_focus": "该频道主要聚焦于大语言模型引发的社会变革、后劳动经济学及人工智能对未来社会的影响等宏观议题。其独特之处在于跳出单纯的技术讨论，从社会学、经济学和人类未来的角度深度剖析AI带来的机遇与风险。最适合对人工智能的社会宏观影响、未来经济形态以及AI政策感兴趣的政策制定者、研究人员及普通科技爱好者观看。",
+    "content_focus": "David Shapiro频道的核心内容主要聚焦于大语言模型对社会、经济及未来产业的深远影响，较少深入技术底层架构。该频道的独特之处在于结合了后劳动力经济学（Post-Labor Economics）视角，探讨AI带来的社会变革与宏观预测。非常适合关注AI宏观趋势、社会伦理以及未来经济形态的政策制定者、研究人员和普通科技爱好者观看。",
     "is_seed": true,
-    "active_score": 2,
+    "active_score": 0,
     "added_at": "2026-05-13T09:25:15.878631+00:00",
-    "updated_at": "2026-12-23T18:41:18.573296+00:00"
+    "updated_at": "2026-12-24T04:57:33.844796+00:00"
   }
 ]
