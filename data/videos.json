@@ -1,5 +1,32 @@
 [
   {
+    "video_id": "0m_ksWy_J9c",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+    "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+    "published_at": "2026-12-24T19:59:42+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-25T04:44:33.255530+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society：DeepSeek’s New AI: This Is Where It Gets Insane",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-25T04:44:33.255849+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "gNyceR67wOg",
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "channel_name": "Machine Learning Street Talk",
@@ -25,7 +52,7 @@
       "analyzed_at": "2026-12-24T18:20:22.609209+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "sv32lXG0BRQ",
@@ -52,7 +79,7 @@
       "analyzed_at": "2026-12-24T18:20:08.340804+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "3MZ0plTwTlc",
