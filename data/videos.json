@@ -1,5 +1,59 @@
 [
   {
+    "video_id": "i7cGwjQCk64",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+    "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
+    "published_at": "2026-12-26T09:19:22+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-26T17:21:44.971378+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society：DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-26T17:21:44.971669+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "gizPI5W0L4g",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+    "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+    "published_at": "2026-12-26T07:06:07+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-26T17:22:00.466628+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Industry & Society：OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-26T17:22:00.466717+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "cTz7CE_gXl8",
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "channel_name": "Prompt Engineering",
@@ -26,7 +80,7 @@
       "analyzed_at": "2026-12-25T18:21:35.884057+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "0m_ksWy_J9c",
