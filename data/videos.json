@@ -24,7 +24,7 @@
       "analyzed_at": "2026-12-26T17:21:44.971669+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "gizPI5W0L4g",
@@ -51,7 +51,7 @@
       "analyzed_at": "2026-12-26T17:22:00.466717+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "cTz7CE_gXl8",
@@ -6722,35 +6722,6 @@
       "speaker": "Unknown",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.860843+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "_Ey6fWliRXc",
-    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
-    "channel_name": "David Shapiro",
-    "title": "Post-Labor Economics explained in 10 minutes",
-    "url": "https://www.youtube.com/watch?v=_Ey6fWliRXc",
-    "published_at": "2026-09-27T19:13:29+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "My book about Post-Labor Economics - \"Labor Zero\" is now available on Amazon for pre-order: https://www.amazon.com/dp/B0HGN2N25V\n\nThe voiceover in this video was recorded organically, by hand. The animation and rendering were aided by AI (but not AI generated).",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-28T19:18:08.598646+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】My book about Post-Labor Economics - \"Labor Zero\" is now available on Amazon for pre-order:  The voiceover in this video was recorded organically, by hand. The ",
-      "topics": [
-        "Multimodal",
-        "Industry & Society"
-      ],
-      "speaker": "David Shapiro",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860892+00:00",
       "_fallback": true
     }
   }
