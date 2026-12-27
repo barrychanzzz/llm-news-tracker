@@ -1,5 +1,258 @@
 [
   {
+    "video_id": "lLYHbagSFko",
+    "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
+    "channel_name": "Yannic Kilcher",
+    "title": "Traditional X-Mas Stream",
+    "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+    "published_at": "2026-12-27T16:58:34+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Letsgooo",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-27T17:48:32.656408+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Yannic Kilcher 发布，聚焦 Industry & Society：Traditional X-Mas Stream",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Yannic Kilcher",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-27T17:48:32.656846+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "rWNlhVv4S3c",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Blood - OpenCode’s NEW Programming Language for AI Agents",
+    "url": "https://www.youtube.com/watch?v=rWNlhVv4S3c",
+    "published_at": "2026-12-27T14:15:07+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Anomaly (the team behind OpenCode) just open-sourced Blood, a brand-new programming language where developers are shipping working apps overnight without knowing a single line of its syntax. In this video, we look at what people actually built with it, why AI coding agents pick it up so fast, Charlie Marsh's benchmark reality check against Rust, and the four real catches sitting inside the repo.\n\nBlood Links:\nWebsite: https://blood-lang.org\nGitHub Repo: https://github.com/anomalyco/blood\nAGENTS.",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-27T17:49:00.379760+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Anomaly (the team behind OpenCode) just open-sourced Blood, a brand-new programming language where developers are shipping working apps overnight without knowin",
+      "topics": [
+        "Agent",
+        "Multimodal",
+        "Evaluation & Benchmark",
+        "Open Source"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-27T17:49:00.379938+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "khu_OA3xfX0",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why Superintelligence Won't Keep Us Around — Connor Leahy",
+    "url": "https://www.youtube.com/shorts/khu_OA3xfX0",
+    "published_at": "2026-12-27T12:56:07+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Governments and companies are racing to build AI systems to gain power. Once those systems actually have power, Connor Leahy argues, keeping humans around and happy is expensive and hard — so by default, superintelligence simply won't bother, the same way we don't build welfare programmes for ants before building a power plant.\n\nFrom our conversation with Connor Leahy.\n\nNote: The 3D visuals in this Short are original MLST illustrations.\n\nFull episodes go out on Patreon first, with early access: ",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-27T17:49:13.477860+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Governments and companies are racing to build AI systems to gain power. Once those systems actually have power, Connor Leahy argues, keeping humans around and h",
+      "topics": [
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-27T17:49:13.478084+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "MR0odNjIz7o",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "5 Bits for 'Dog' vs 24 Million Bits of Pixels — Alexander Kolesnikov",
+    "url": "https://www.youtube.com/shorts/MR0odNjIz7o",
+    "published_at": "2026-12-27T11:55:32+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Tell an image model \"there's a dog in this picture\" and its loss barely moves. Alexander Kolesnikov explains why: the label is worth maybe 5 or 10 bits, while the pixels carry something like 24 million. So the model has to be helped to pick up on high-level information — and diffusion models do this subtly by heavily noising the image early on.\n\nFrom our conversation with Lucas Beyer, Alexander Kolesnikov and Xiaohua Zhai.\n\nNote: The visuals in this Short are original MLST illustrations based on",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-27T17:49:27.487247+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Tell an image model \"there's a dog in this picture\" and its loss barely moves. Alexander Kolesnikov explains why: the label is worth maybe 5 or 10 bits, while t",
+      "topics": [
+        "Multimodal",
+        "Evaluation & Benchmark"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-27T17:49:27.487545+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "4OuLwo9PbBI",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why 100 Million Users Beat Any Safety Team | Lucas Beyer",
+    "url": "https://www.youtube.com/shorts/4OuLwo9PbBI",
+    "published_at": "2026-12-27T10:15:33+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Why ship AI models early and often? Lucas Beyer argues that an internal team of 5, 10 or 30 testers will never be as diverse as hundreds of millions of people trying things on day one. Things pop up that a small safety team wouldn't find in 30 days.\n\nFrom our conversation with Lucas Beyer, Alexander Kolesnikov and Xiaohua Zhai.\n\nNote: The 3D visuals in this Short are bespoke illustrations.\n\nFull episodes go out on Patreon first, with early access: https://patreon.com/MLST\nAnd if you enjoyed this",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-27T17:49:40.956940+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Why ship AI models early and often? Lucas Beyer argues that an internal team of 5, 10 or 30 testers will never be as diverse as hundreds of millions of people t",
+      "topics": [
+        "Evaluation & Benchmark",
+        "Safety & Alignment"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-27T17:49:40.957103+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "s5Y-9NBg8Ac",
+    "channel_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
+    "channel_name": "AI Jason",
+    "title": "6 free github repo that prints $$$ for you",
+    "url": "https://www.youtube.com/watch?v=s5Y-9NBg8Ac",
+    "published_at": "2026-12-27T10:15:32+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Connect Treg to your agents (Free credits + $5 topup bonus): https://go.treg.to/jason-zhou\n\n🔗 Links\n- Corey's 2 hr video for 43 repos: https://www.youtube.com/watch?v=Vp_4em-d7SE\n- Step-by-step workshop in AI builder club: https://www.aibuilderclub.com\n- Follow me on twitter: https://twitter.com/jasonzhou1993",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-27T17:48:46.276068+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Connect Treg to your agents (Free credits + $5 topup bonus):  🔗",
+      "topics": [
+        "Agent",
+        "Multimodal"
+      ],
+      "speaker": "AI Jason",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-27T17:48:46.276242+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "p-Sp1aQmIc0",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
+    "url": "https://www.youtube.com/shorts/p-Sp1aQmIc0",
+    "published_at": "2026-12-27T09:59:59+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Connor Leahy (Conjecture) argues the default risk from autonomous AI systems isn't killer robots marching through the streets — it's economic irrelevance, neglect, and the human equivalent of bug spray.\n\nFrom our conversation with Connor Leahy and Gabriel Alfour.\n\nNote: The 3D miniature scenes in this Short are bespoke illustrations.\n\nFull episodes go out on Patreon first, with early access: https://patreon.com/MLST\nAnd if you enjoyed this, subscribe here on YouTube for more.\n\n#AI #AISafety #Mac",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-27T17:49:54.235092+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Connor Leahy (Conjecture) argues the default risk from autonomous AI systems isn't killer robots marching through the streets — it's economic irrelevance, negle",
+      "topics": [
+        "Agent",
+        "Safety & Alignment",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-27T17:49:54.235282+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "ZrL1WwA864I",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Can a Trained Model Teach Us About Language? — Noam Chomsky & Keith Duggar",
+    "url": "https://www.youtube.com/shorts/ZrL1WwA864I",
+    "published_at": "2026-12-27T08:12:31+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "We believe this is the last interview Noam Chomsky ever did, recorded in June 2023, and we are only just releasing it now.\n\nOnce a language model has been trained, what can its answers tell us about language? Keith Duggar puts that question to Noam Chomsky, who explains how even short-term memory shapes what we actually say. Recorded for MLST on 15 June 2023.\n\nGeorge Miller & Noam Chomsky, Finitary Models of Language Users:\nhttps://courses.cit.cornell.edu/ling7710/readings/ChomskyMillerFinitary.",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-27T17:50:10.780451+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】We believe this is the last interview Noam Chomsky ever did, recorded in June 2023, and we are only just releasing it now. Once a language model has been traine",
+      "topics": [
+        "RAG",
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-27T17:50:10.780615+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "RnElgq_x1yk",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why \"Make Me a Cup of Coffee\" Is Hard for a Robot — Anton van den Hengel",
+    "url": "https://www.youtube.com/shorts/RnElgq_x1yk",
+    "published_at": "2026-12-27T08:11:55+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Ask a robot for a cup of coffee and you've told it what you want. You haven't told it how to get it.\n\nProf. Anton van den Hengel, of the Australian Institute for Machine Learning, explains why that request is a loss function and not an algorithm. The robot still has to find the machine, plug it in, fetch the water and go out for beans. It also has to know when to drop everything, because the curtains are on fire. And if it forgets it all, it's like having a new intern every 30 seconds.\n\nFull con",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-27T17:50:24.204584+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Ask a robot for a cup of coffee and you've told it what you want. You haven't told it how to get it. Prof. Anton van den Hengel, of the Australian Institute for",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-27T17:50:24.204801+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "i7cGwjQCk64",
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "channel_name": "Two Minute Papers",
@@ -24,7 +277,7 @@
       "analyzed_at": "2026-12-26T17:21:44.971669+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "gizPI5W0L4g",
@@ -51,7 +304,7 @@
       "analyzed_at": "2026-12-26T17:22:00.466717+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "cTz7CE_gXl8",
@@ -6633,95 +6886,6 @@
       "speaker": "Various Guests",
       "technical_level": "Advanced",
       "analyzed_at": "2026-11-25T07:00:12.860667+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "w1qb3fMiE7s",
-    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
-    "channel_name": "David Shapiro",
-    "title": "This will keep happening",
-    "url": "https://www.youtube.com/watch?v=w1qb3fMiE7s",
-    "published_at": "2026-09-28T13:18:49+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "My book about Post-Labor Economics - \"Labor Zero\" is now available on Amazon for pre-order: https://www.amazon.com/dp/B0HGN2N25V",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-28T19:17:52.593145+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】My book about Post-Labor Economics - \"Labor Zero\" is now available on Amazon for pre-order:",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "David Shapiro",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860695+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "jxOOiNUB9DQ",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Qwen 27B on 6GB VRAM...",
-    "url": "https://www.youtube.com/watch?v=jxOOiNUB9DQ",
-    "published_at": "2026-09-28T13:00:38+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "PrismML says Bonsai 2 keeps 98% of Qwen3.8 27B's performance in a 6 GB file, so I tested it against the full model in the same agent harness, with thinking off on both. On short tasks it's a tie (48.6 vs 47.1), but on six long agentic builds the full Qwen scored 35 out of 60 while Bonsai didn't produce a single working app, at one point running the same search 114 times. Here's how ternary compression works, what their own whitepaper says about agentic benchmarks, and what to look for in the tra",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-28T19:17:23.412629+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】PrismML says Bonsai 2 keeps 98% of Qwen3.8 27B's performance in a 6 GB file, so I tested it against the full model in the same agent harness, with thinking off ",
-      "topics": [
-        "Agent",
-        "Evaluation & Benchmark",
-        "Reasoning"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860763+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "TOmMp4SU144",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "98% of Qwen - Bonsai 2",
-    "url": "https://www.youtube.com/shorts/TOmMp4SU144",
-    "published_at": "2026-09-28T05:10:52+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Bonsai 2 from PrismML squeezes Qwen3.8 27B into a 6 GB file by retraining every weight to −1, 0 or +1, and PrismML claims it keeps 98% of the full model's performance. On short tasks it matched the full model in my tests. Then I gave it a real job in an agentic loop: build an ISS tracker on a 3D globe. The full Qwen model built a working tracker. Bonsai never wrote a line of the app. It ran the exact same search 114 times and got the same answer every time.\n\nCompression holds up for chat and qui",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-28T19:17:37.898985+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Bonsai 2 from PrismML squeezes Qwen3.8 27B into a 6 GB file by retraining every weight to −1, 0 or +1, and PrismML claims it keeps 98% of the full model's perfo",
-      "topics": [
-        "Agent",
-        "Fine-tuning",
-        "Evaluation & Benchmark",
-        "Research & Cognition"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860843+00:00",
       "_fallback": true
     }
   }
