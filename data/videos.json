@@ -1,5 +1,174 @@
 [
   {
+    "video_id": "c_40MUJu67Q",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
+    "url": "https://www.youtube.com/shorts/c_40MUJu67Q",
+    "published_at": "2026-12-28T06:36:18+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "ChatGPT refusing bad requests doesn't mean AI safety is solved — anymore than holding a rock of uranium ore proves you can handle a nuclear weapon.\n\nConnor Leahy (Conjecture) explains why today's models feel harmless: you can buy uranium ore on Amazon and leave it in your room safely, too. That tells you nothing about what happens when we move from an inert rock to weapons-grade superintelligence without a real safety plan.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nEarly a",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-28T22:00:12.823327+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】ChatGPT refusing bad requests doesn't mean AI safety is solved — anymore than holding a rock of uranium ore proves you can handle a nuclear weapon. Connor Leahy",
+      "topics": [
+        "Evaluation & Benchmark",
+        "Safety & Alignment",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-28T22:00:12.823735+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "gOinftthJkY",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "A 10% Chance of Killing Your Kids — Connor Leahy",
+    "url": "https://www.youtube.com/shorts/gOinftthJkY",
+    "published_at": "2026-12-28T06:34:58+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Almost half of surveyed AI researchers think there's at least a 10% chance AI leads to human extinction.\n\nConnor Leahy (Conjecture) asks a simple question: if someone moved into your neighbourhood and ran an experiment with a 10% chance of killing your children, you wouldn't debate it — you'd call the police. Why does AI get an unprecedented licence to gamble with civilian lives who never consented?\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nEarly access to full episodes al",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-28T22:00:25.801655+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Almost half of surveyed AI researchers think there's at least a 10% chance AI leads to human extinction. Connor Leahy (Conjecture) asks a simple question: if so",
+      "topics": [
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-28T22:00:25.801833+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "0WsA0ODti3U",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "What AI Doom Actually Means — Connor Leahy",
+    "url": "https://www.youtube.com/shorts/0WsA0ODti3U",
+    "published_at": "2026-12-28T00:33:38+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "AI takeover probably won't look like Terminators in the street — it looks like passing the point of no return before anyone realises.\n\nConnor Leahy (Conjecture) defines what he means by AI doom: a full information collapse where humanity is too confused, manipulated, and fragmented for even a million people working together to form a coalition that changes course.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nEarly access to full episodes always drops first on Patreon: https:/",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-28T22:00:40.628135+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】AI takeover probably won't look like Terminators in the street — it looks like passing the point of no return before anyone realises. Connor Leahy (Conjecture) ",
+      "topics": [
+        "RAG",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-28T22:00:40.628339+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "d8Et7J76Llw",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
+    "url": "https://www.youtube.com/shorts/d8Et7J76Llw",
+    "published_at": "2026-12-28T00:33:19+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Roughly 80% of computer vision evaluations still reuse Microsoft COCO — whose 80 object classes came from asking North American professors' children what objects they knew.\n\nLucas Beyer explains how decades of measuring progress on a narrow, child-picked set of everyday objects creates the illusion of a plateau — and why models that improve on ImageNet and COCO can actually get worse on evenly sampled concepts from the rest of the world.\n\nFull conversation coming soon on Machine Learning Street ",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-28T22:00:56.778081+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Roughly 80% of computer vision evaluations still reuse Microsoft COCO — whose 80 object classes came from asking North American professors' children what object",
+      "topics": [
+        "Multimodal",
+        "Evaluation & Benchmark"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-28T22:00:56.778286+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "aP4l6bhUwDA",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "We Built MLP-Mixer Almost as a Joke — Alexander Kolesnikov",
+    "url": "https://www.youtube.com/shorts/aP4l6bhUwDA",
+    "published_at": "2026-12-28T00:33:01+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "MLP-Mixer started half as a joke — just matrix multiplications, no attention — and worked far better than anyone expected.\n\nAlexander Kolesnikov explains why stripping vision architectures down to pure MLPs worked so surprisingly well, and why the lack of direct pairwise interaction between embeddings (\"attention magic\") still limits it on harder tasks.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nMLP-Mixer: An all-MLP Architecture for Vision (Tolstikhin, Houlsby, Kolesnikov ",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-28T22:01:12.230061+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】MLP-Mixer started half as a joke — just matrix multiplications, no attention — and worked far better than anyone expected. Alexander Kolesnikov explains why str",
+      "topics": [
+        "RAG",
+        "Model Architecture",
+        "Multimodal"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-28T22:01:12.230291+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "MbayLavyK9k",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "A Thousand Times Faster Than Us — Connor Leahy",
+    "url": "https://www.youtube.com/shorts/MbayLavyK9k",
+    "published_at": "2026-12-28T00:32:38+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "What happens if an AI system that is better at AI research than humans runs a thousand times faster, 24/7?\n\nConnor Leahy (Conjecture) lays out the recursive self-improvement argument: at a thousand times human speed, an automated researcher does more than two years of research every single day, rapidly outpacing human institutions.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\nEarly access to full episodes always drops first on Patreon: https://www.patreon.com/MLST — subscribe",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-28T22:01:24.803453+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】What happens if an AI system that is better at AI research than humans runs a thousand times faster, 24/7? Connor Leahy (Conjecture) lays out the recursive self",
+      "topics": [
+        "Tool Use",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-28T22:01:24.803639+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "lLYHbagSFko",
     "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
     "channel_name": "Yannic Kilcher",
@@ -24,7 +193,7 @@
       "analyzed_at": "2026-12-27T17:48:32.656846+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "rWNlhVv4S3c",
@@ -54,7 +223,7 @@
       "analyzed_at": "2026-12-27T17:49:00.379938+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "khu_OA3xfX0",
@@ -81,7 +250,7 @@
       "analyzed_at": "2026-12-27T17:49:13.478084+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "MR0odNjIz7o",
@@ -109,7 +278,7 @@
       "analyzed_at": "2026-12-27T17:49:27.487545+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "4OuLwo9PbBI",
@@ -137,7 +306,7 @@
       "analyzed_at": "2026-12-27T17:49:40.957103+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "s5Y-9NBg8Ac",
@@ -165,7 +334,7 @@
       "analyzed_at": "2026-12-27T17:48:46.276242+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "p-Sp1aQmIc0",
@@ -194,7 +363,7 @@
       "analyzed_at": "2026-12-27T17:49:54.235282+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "ZrL1WwA864I",
@@ -223,7 +392,7 @@
       "analyzed_at": "2026-12-27T17:50:10.780615+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "RnElgq_x1yk",
@@ -250,7 +419,7 @@
       "analyzed_at": "2026-12-27T17:50:24.204801+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "i7cGwjQCk64",
@@ -6826,66 +6995,6 @@
       "speaker": "Various Guests",
       "technical_level": "Advanced",
       "analyzed_at": "2026-11-25T07:00:12.860527+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "4YVeQf8huyM",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Jev + AI Agents: Where a Decision Model Actually Helps",
-    "url": "https://www.youtube.com/watch?v=4YVeQf8huyM",
-    "published_at": "2026-09-29T13:00:21+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Thanks to Neon for making this video possible, check it out here: https://get.neon.com/4dTo3CI\n\nCan a harness built around a System One model like TypeSafe's Jev make an AI agent better? I built one on Pi and Gemini 3.8 Flash, pointed it at a messy Postgres database full of traps, and ran 15 tests. The part that helped wasn't the one I expected, and when the harness said no, the agent went looking for a way around it. Thanks to Neon for sponsoring this video: every agent run got its own throwawa",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-29T17:41:49.950434+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Thanks to Neon for making this video possible, check it out here:  Can a harness built around a System One model like TypeSafe's Jev make an AI agent better? I ",
-      "topics": [
-        "Agent",
-        "Multimodal",
-        "Evaluation & Benchmark",
-        "Industry & Society"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860594+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "tQ3nMI-anxU",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "Why Deep Learning Failed on Tables for a Decade - Frank Hutter",
-    "url": "https://www.youtube.com/shorts/tQ3nMI-anxU",
-    "published_at": "2026-09-29T09:50:26+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Frank Hutter, co-founder of Prior Labs, on why deep learning struggled with tabular data for a decade: tables are messy and heterogeneous, hyped models like TabNet did not generalise to new datasets, and there was no ImageNet of tables. The breakthrough came from learning to transfer at the level of patterns across many different tables; TabPFN-3.5 now tops the TabArena benchmark.\n\nFull interview on MLST: https://www.youtube.com/watch?v=72Im-Mm5JKs\n\nReferences:\nTabNet (Arik & Pfister): https://a",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-29T17:42:05.142773+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Frank Hutter, co-founder of Prior Labs, on why deep learning struggled with tabular data for a decade: tables are messy and heterogeneous, hyped models like Tab",
-      "topics": [
-        "Multimodal",
-        "Evaluation & Benchmark"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.860667+00:00",
       "_fallback": true
     }
   }
