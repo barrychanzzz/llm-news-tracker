@@ -26,7 +26,7 @@
       "analyzed_at": "2026-12-28T22:00:12.823735+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "gOinftthJkY",
@@ -53,7 +53,7 @@
       "analyzed_at": "2026-12-28T22:00:25.801833+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "0WsA0ODti3U",
@@ -81,7 +81,7 @@
       "analyzed_at": "2026-12-28T22:00:40.628339+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "d8Et7J76Llw",
@@ -109,7 +109,7 @@
       "analyzed_at": "2026-12-28T22:00:56.778286+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "aP4l6bhUwDA",
@@ -138,7 +138,7 @@
       "analyzed_at": "2026-12-28T22:01:12.230291+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "MbayLavyK9k",
@@ -166,7 +166,7 @@
       "analyzed_at": "2026-12-28T22:01:24.803639+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 1
+    "subtitle_retries": 2
   },
   {
     "video_id": "lLYHbagSFko",
@@ -6966,35 +6966,6 @@
       "speaker": "Unknown",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.860452+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "ZpQFebTK75A",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "AI Can Write the Proof. Who Checks It? — Leonardo de Moura",
-    "url": "https://www.youtube.com/watch?v=ZpQFebTK75A",
-    "published_at": "2026-09-29T22:38:34+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Leonardo de Moura created Lean and co-created Z3. \n\n---\nThis episode is sponsored by Parallel.\nParallel, where agents find answers: web search, extraction and deep research APIs built for AI agents.\nStart free with the Parallel MCP server and $5 of credits every month: https://parallel.ai/mlst?utm_source=creator&amp;utm_medium=podcast&amp;utm_content=MLST\n---\n\nTim Scarfe talks with Leo about how Lean escaped its original audience, why dependent types and Mathlib made it useful to working mathema",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-09-30T17:39:55.526249+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Leonardo de Moura created Lean and co-created Z3. --- This episode is sponsored by Parallel. Parallel, where agents find answers: web search, extraction and dee",
-      "topics": [
-        "Agent",
-        "Tool Use"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.860527+00:00",
       "_fallback": true
     }
   }
