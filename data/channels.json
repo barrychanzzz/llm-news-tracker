@@ -8,29 +8,29 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:51.853473+00:00",
-    "updated_at": "2026-12-29T20:24:29.710437+00:00"
+    "updated_at": "2026-12-30T05:00:56.879900+00:00"
   },
   {
     "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
     "name": "AI Explained",
     "url": "https://www.youtube.com/@aiexplained-official",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
-    "content_focus": "AI Explained 频道的视频内容主要聚焦于大语言模型（LLM）的前沿动态、产业发展与社会影响，并深入探讨模型研发进展及安全对齐等议题。该频道以深度且理性的视角追踪最新技术突破，善于剥离营销炒作，剖析重大事件背后的深远意义与技术本质。它最适合人工智能领域的从业者、研究人员以及希望紧跟大模型时代变革的高级技术爱好者观看。",
+    "content_focus": "AI Explained 频道主要聚焦于大语言模型（LLM）的前沿动态、产业发展及社会影响，内容涵盖最新模型发布、基准评测及安全对齐等议题。该频道以深度剖析和理性解读见长，善于从宏观视角梳理复杂的行业趋势与地缘政治影响。它非常适合AI从业者、研究人员以及希望紧跟大模型技术演进与商业变革的高阶爱好者观看。",
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:54.105017+00:00",
-    "updated_at": "2026-12-29T20:24:29.791869+00:00"
+    "updated_at": "2026-12-30T05:00:56.924586+00:00"
   },
   {
     "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
     "name": "Yannic Kilcher",
     "url": "https://www.youtube.com/@YannicKilcher",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZHmQk67mSJgfCCTn7xBfew",
-    "content_focus": "Yannic Kilcher频道专注于前沿大模型技术，核心涵盖模型架构创新、微调方法及AI行业动态，尤其以深入浅出的学术论文精读和开源技术解析见长。其独特之处在于用严谨而通俗的语言剖析复杂的深度学习底层原理。该频道非常适合AI研究人员、算法工程师以及希望紧跟大模型技术前沿的技术开发者观看。",
+    "content_focus": "Yannic Kilcher频道专注于深度解读大语言模型的前沿学术论文与最新技术进展，涵盖模型架构优化和微调等核心LLM主题。频道通过硬核、直白的源码级论文精读与技术评论，剖析复杂算法背后的数学原理与工程实现。非常适合AI研究人员、算法工程师以及希望深入理解大模型底层技术的开发者观看。",
     "is_seed": true,
-    "active_score": 2,
+    "active_score": 0,
     "added_at": "2026-05-13T09:24:56.931738+00:00",
-    "updated_at": "2026-12-29T20:24:30.826600+00:00"
+    "updated_at": "2026-12-30T05:00:56.962544+00:00"
   },
   {
     "channel_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -41,61 +41,61 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:58.979663+00:00",
-    "updated_at": "2026-12-29T20:24:31.833146+00:00"
+    "updated_at": "2026-12-30T05:00:56.999453+00:00"
   },
   {
     "channel_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
     "name": "AI Jason",
     "url": "https://www.youtube.com/@AIJasonZ",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw",
-    "content_focus": "AI Jason 频道主要聚焦于大语言模型（LLM）的智能体开发、多模态应用、提示词工程及工具使用等前沿话题。其独特之处在于结合实战项目与商业变现视角，通过具体案例展示如何利用 AI 快速构建应用和实现自动化。该频道非常适合希望将 LLM 技术应用于实际产品开发、独立开发者以及对 AI 商业化变现感兴趣的技术爱好者观看。",
+    "content_focus": "AI Jason频道主要聚焦于大模型领域的应用落地，涵盖智能体（Agent）、多模态、提示词工程及工具使用等前沿话题。该频道独辟蹊径地将技术开源项目与商业变现实战相结合，通过极具吸睛力的实操案例展示AI如何重塑软件开发与营销。非常适合希望利用大模型快速构建应用、实现技术变现的独立开发者、创业者及AI应用爱好者观看。",
     "is_seed": true,
-    "active_score": 1,
+    "active_score": 0,
     "added_at": "2026-05-13T09:25:03.963499+00:00",
-    "updated_at": "2026-12-29T20:24:32.842495+00:00"
+    "updated_at": "2026-12-30T05:00:57.041938+00:00"
   },
   {
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "name": "Two Minute Papers",
     "url": "https://www.youtube.com/@TwoMinutePapers",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
-    "content_focus": "Two Minute Papers 频道主要聚焦于大语言模型领域的行业动态与社会影响、前沿研究与认知能力提升，并兼顾工具使用、检索增强生成（RAG）以及安全对齐等热点议题。该频道以标志性的快节奏、通俗易懂且充满热情的风格，将复杂的学术论文与前沿技术突破转化为简明生动的短视频。它非常适合人工智能研究人员、科技行业从业者以及所有希望快速了解 AI 最新进展的科技爱好者观看。",
+    "content_focus": "该频道主要聚焦于大语言模型的前沿应用、行业影响以及最新学术研究进展，内容涵盖产业变革、认知能力、工具使用等多个维度。其独特之处在于采用标志性的“两分钟”快节奏精简解说风格，将复杂的AI论文和技术突破转化为生动直观的视觉化内容。非常适合想要快速了解AI领域最新动态、紧跟技术发展趋势的技术爱好者、行业从业者以及科研人员观看。",
     "is_seed": true,
-    "active_score": 4,
+    "active_score": 0,
     "added_at": "2026-05-13T09:25:06.568868+00:00",
-    "updated_at": "2026-12-29T20:24:32.906522+00:00"
+    "updated_at": "2026-12-30T05:00:57.087928+00:00"
   },
   {
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "name": "Prompt Engineering",
     "url": "https://www.youtube.com/@engineerprompt",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDq7SjbgRKty5TgGafW8Clg",
-    "content_focus": "该频道主要聚焦于大语言模型（LLM）的前沿进展，涵盖智能体（Agent）、多模态技术、模型评估基准以及提示词工程等核心领域。其独特之处在于紧跟行业最新动态，通过深度拆解如模型微调、蒸馏技术及AI专用编程语言等硬核实操案例，展现技术落地的具体路径。这使得该频道非常适合AI开发者、研究人员以及希望深入了解LLM技术应用与行业趋势的技术从业者观看。",
+    "content_focus": "该频道专注于AI大语言模型领域，重点涵盖智能体（Agent）、多模态技术、模型评估与基准测试以及前沿提示词工程。其独特之处在于紧跟行业最新进展，通过深入的模型对比、蒸馏训练实战及开源编程语言等前沿案例解析技术实现细节。该频道非常适合AI开发者、研究人员以及希望深入了解LLM技术应用与落地的技术从业者观看。",
     "is_seed": true,
-    "active_score": 2,
+    "active_score": 0,
     "added_at": "2026-05-13T09:25:08.955538+00:00",
-    "updated_at": "2026-12-29T20:24:33.163957+00:00"
+    "updated_at": "2026-12-30T05:00:57.120357+00:00"
   },
   {
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "name": "Machine Learning Street Talk",
     "url": "https://www.youtube.com/@MachineLearningStreetTalk",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
-    "content_focus": "该频道专注于大语言模型的前沿学术研究、推理能力、行业应用及大模型评估等核心议题。其独特之处在于邀请顶尖学者与行业专家进行深度对话，剖析技术背后的认知本质与工程实践。非常适合AI研究人员、高级工程师以及希望深入理解大模型底层逻辑的技术从业者观看。",
+    "content_focus": "Machine Learning Street Talk频道主要聚焦于大语言模型的前沿学术研究、行业应用、推理能力、模型评测及多模态技术。该频道通过深度访谈顶尖研究者和行业专家，探讨AI的本质认知与长期社会影响，展现出批判性且务实的独特视角。非常适合AI研究人员、高级工程师以及希望深入理解大模型底层逻辑与行业趋势的技术从业者观看。",
     "is_seed": true,
-    "active_score": 13,
+    "active_score": 0,
     "added_at": "2026-05-13T09:25:12.030214+00:00",
-    "updated_at": "2026-12-29T20:24:34.189571+00:00"
+    "updated_at": "2026-12-30T05:00:57.160191+00:00"
   },
   {
     "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
     "name": "David Shapiro",
     "url": "https://www.youtube.com/@DaveShap",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvKRFNawVcuz4b9ihUTApCg",
-    "content_focus": "主要关注Industry & Society相关内容",
+    "content_focus": "该频道主要聚焦于大语言模型引发的行业变革、社会影响及后劳动力经济等宏观议题，较少涉及底层技术架构。其独特之处在于结合政治、经济与前瞻性预测，深入剖析AI对人类社会的深远颠覆。非常适合对AI宏观趋势、社会经济影响及未来预测感兴趣的研究者、政策制定者及普通技术爱好者观看。",
     "is_seed": true,
-    "active_score": 1,
+    "active_score": 0,
     "added_at": "2026-05-13T09:25:15.878631+00:00",
-    "updated_at": "2026-12-29T20:24:34.424753+00:00"
+    "updated_at": "2026-12-30T05:00:57.193312+00:00"
   }
 ]

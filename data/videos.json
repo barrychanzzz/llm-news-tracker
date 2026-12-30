@@ -6939,34 +6939,5 @@
       "analyzed_at": "2026-11-25T07:00:12.860384+00:00",
       "_fallback": true
     }
-  },
-  {
-    "video_id": "OSbjezrUuP0",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Gemini 4 Argon: The New Frontier",
-    "url": "https://www.youtube.com/shorts/OSbjezrUuP0",
-    "published_at": "2026-10-01T04:16:50+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Gemini 4 Argon can generate up to 1 million output tokens in a single response, up from 64K in earlier Gemini models. Most frontier models today cap a single response at around 128K.\n\nArena's testing puts Argon on the Pareto frontier of performance vs. cost: 33% lower cost per task than GPT-6.1 Sol and 70% lower than Claude Opus 5.5.\n\nArgon isn't publicly available yet. It's rolling out first to trusted testers through Google's Fairwind program.\n\nFun fact: argon is the third most abundant gas in",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-01T18:06:41.637269+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Gemini 4 Argon can generate up to 1 million output tokens in a single response, up from 64K in earlier Gemini models. Most frontier models today cap a single re",
-      "topics": [
-        "Evaluation & Benchmark",
-        "Industry & Society"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860452+00:00",
-      "_fallback": true
-    }
   }
 ]
