@@ -1,5 +1,65 @@
 [
   {
+    "video_id": "r9tQdoU5Frk",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "TinyASR vs Whisper vs Parakeet: 32MB CPU Beats 2GB GPU",
+    "url": "https://www.youtube.com/watch?v=r9tQdoU5Frk",
+    "published_at": "2026-12-30T14:15:06+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Telegram just open-sourced TinyASR, a ~32 MB on-device speech-to-text model (now Apache 2.0) that jumped to #1 on Hugging Face across all categories.\n\nI compiled TinyASR from source on my Apple M2 Max and tested it head-to-head on CPU against NVIDIA Parakeet v3 (2.3 GB on GPU) and OpenAI Whisper Large v3 Turbo (1.5 GB on GPU) across a full 17.7-minute recording, everyday conversation, dense developer jargon, noisy audio, offline Chrome WebAssembly, and 4 non-English languages (Spanish, Russian, ",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-30T23:31:48.096868+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Telegram just open-sourced TinyASR, a ~32 MB on-device speech-to-text model (now Apache 2.0) that jumped to #1 on Hugging Face across all categories. I compiled",
+      "topics": [
+        "Multimodal",
+        "Evaluation & Benchmark",
+        "Open Source",
+        "Reasoning"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-30T23:31:48.097382+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "kqimU5VZ4Fw",
+    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
+    "channel_name": "David Shapiro",
+    "title": "Mustafa Suleyman's 15 Predictions for 2027",
+    "url": "https://www.youtube.com/watch?v=kqimU5VZ4Fw",
+    "published_at": "2026-12-30T12:49:44+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "LABOR ZERO OUT NOW: https://a.co/d/0hU2GbP1\n\nPost-Labor Economics!\n\n\n00:00 Intro: Mustafa Suleyman's 2027 AI Predictions  \n00:28 Post-Labor Economics: Money vs. Real Wealth  \n04:52 1. Frontier Labs Break Away with 100x Compute  \n08:18 2. RSI Causes an Intelligence Takeoff  \n11:45 3. Open-Weight Models Fall Behind  \n14:57 4. Frontier API Access Gated by Risk-Based KYC  \n18:04 5. Biology Sees a Decade of Breakthroughs  \n21:31 6. AI Diagnosis Exceeds the Best Doctors  \n24:01 7. 100,000+ Humanoid Ro",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-30T23:32:00.940851+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】LABOR ZERO OUT NOW:  Post-Labor Economics! 00:00 Intro: Mustafa Suleyman's 2027 AI Predictions 00:28 Post-Labor Economics: Money vs. Real Wealth 04:52 1. Fronti",
+      "topics": [
+        "Safety & Alignment",
+        "Tool Use",
+        "Industry & Society",
+        "Research & Cognition"
+      ],
+      "speaker": "David Shapiro",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2026-12-30T23:32:00.940995+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "c_40MUJu67Q",
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "channel_name": "Machine Learning Street Talk",
@@ -6787,156 +6847,6 @@
       "speaker": "David Shapiro",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.860078+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "Pafx-wIwALM",
-    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
-    "channel_name": "David Shapiro",
-    "title": "OpenAI Dev Day was... meh",
-    "url": "https://www.youtube.com/watch?v=Pafx-wIwALM",
-    "published_at": "2026-10-01T21:20:56+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "My book about Post-Labor Economics - \"Labor Zero\" is now available on Amazon for pre-order: https://www.amazon.com/dp/B0HGN2N25V",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-02T17:32:00.684141+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】My book about Post-Labor Economics - \"Labor Zero\" is now available on Amazon for pre-order:",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "David Shapiro",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860105+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "_rtp1XzaP6Q",
-    "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-    "channel_name": "AI Explained",
-    "title": "OpenAI Security: Controlling Models is Now ‘Hell’",
-    "url": "https://www.youtube.com/watch?v=_rtp1XzaP6Q",
-    "published_at": "2026-10-01T21:20:12+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "This video is hard to summarise. A cracked cipher, an OpenAI security warning, Gemini 4 Argon, RSI paper (co-authored by a who’s who of AI), Lab White House commitments, new hacks emerging, ‘deep personas’, biology Kasparov competitions, and so much more, ending with an epic Opus outro.\n\n\nPatreon Exclusives: https://www.patreon.com/AIExplained\n\nChapters:\n00:00 - Introduction\n01:32 - Wrong about Opus 5.5? Deciphering 16th Century Text\n05:01 - Why the models keep breaking out\n11:40 - What the mode",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-02T17:31:05.944996+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】This video is hard to summarise. A cracked cipher, an OpenAI security warning, Gemini 4 Argon, RSI paper (co-authored by a who’s who of AI), Lab White House com",
-      "topics": [
-        "Multimodal",
-        "Evaluation & Benchmark",
-        "Industry & Society"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860185+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "MVRb03jb6Wg",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "The most natural voice agent was a French voice speaking English",
-    "url": "https://www.youtube.com/shorts/MVRb03jb6Wg",
-    "published_at": "2026-10-01T20:09:15+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Shawn Wen of PolyAI on why voice agents should not sound generic. A regional flavour reads as human, and the most natural early voice agent was a French voice speaking English.\n\nTaken from our full interview with Shawn Wen (PolyAI) on Machine Learning Street Talk.\n\nSubscribe for more conversations with the people building AI: https://www.youtube.com/@MachineLearningStreetTalk\n\n#Shorts #VoiceAI #AI #PolyAI",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-02T17:31:20.294123+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Shawn Wen of PolyAI on why voice agents should not sound generic. A regional flavour reads as human, and the most natural early voice agent was a French voice s",
-      "topics": [
-        "Agent",
-        "Multimodal",
-        "Research & Cognition"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.860248+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "VoAPg8Fj6-c",
-    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
-    "channel_name": "Machine Learning Street Talk",
-    "title": "How a Voice Agent Learns the Rhythm of Conversation — Shawn Wen",
-    "url": "https://www.youtube.com/watch?v=VoAPg8Fj6-c",
-    "published_at": "2026-10-01T20:00:18+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Tsung-Hsien (Shawn) Wen, CTO of PolyAI, tells Tim Scarfe why voice agents are harder than text agents. Voice adds time, and a good conversation depends on adapting to the person on the line, not just on reasoning to the best answer. Shawn describes an audio-native model (Dialog-RSN-1) that first predicts a turn-taking signal, then replies in text with citations, and writes the transcript last so enterprises can audit it.\n\nAlong the way: training on real, noisy calls with synthetic noise added, a",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-02T17:31:33.494905+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Tsung-Hsien (Shawn) Wen, CTO of PolyAI, tells Tim Scarfe why voice agents are harder than text agents. Voice adds time, and a good conversation depends on adapt",
-      "topics": [
-        "Agent",
-        "Fine-tuning",
-        "Multimodal",
-        "Reasoning"
-      ],
-      "speaker": "Various Guests",
-      "technical_level": "Advanced",
-      "analyzed_at": "2026-11-25T07:00:12.860322+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "clNh3f97b2Y",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Gemini 4 Argon Changes the Test-Time Compute Game",
-    "url": "https://www.youtube.com/watch?v=clNh3f97b2Y",
-    "published_at": "2026-10-01T13:00:24+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Gemini 4 Argon is Google's new frontier model, and the most interesting part isn't the benchmarks: it's a 1 million token output limit in a single response, up from 64K in earlier Gemini models. In this video I go through Argon's official benchmarks, Arena's cost-per-task testing, pricing, and what a million-token output means for test-time compute and long-running reasoning.\n\nGemini 4 Argon isn't publicly available yet. It's rolling out first to trusted testers through Google's Fairwind program",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-01T18:06:26.727989+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Gemini 4 Argon is Google's new frontier model, and the most interesting part isn't the benchmarks: it's a 1 million token output limit in a single response, up ",
-      "topics": [
-        "Multimodal",
-        "Evaluation & Benchmark",
-        "Reasoning",
-        "Industry & Society"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860384+00:00",
       "_fallback": true
     }
   }
