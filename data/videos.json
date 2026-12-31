@@ -1,5 +1,118 @@
 [
   {
+    "video_id": "wcggb08BiX4",
+    "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+    "channel_name": "Two Minute Papers",
+    "title": "What Anthropic Just Slipped Onto Your Computer",
+    "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+    "published_at": "2026-12-31T10:15:08+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nSources:\nhttps://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nhttps://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md\nhttps://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/field-reference.md\nhttps://thereallo.dev/blog/claude-code-prompt-steganography\nhttps://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-31T19:31:59.293302+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Two Minute Papers 发布与 Dr. Károly Zsolnai-Fehér 的对话，聚焦 Prompt Engineering, Evaluation & Benchmark：What Anthropic Just Slipped Onto Your Computer",
+      "topics": [
+        "Prompt Engineering",
+        "Evaluation & Benchmark",
+        "Industry & Society",
+        "Research & Cognition"
+      ],
+      "speaker": "Dr. Károly Zsolnai-Fehér",
+      "technical_level": "Beginner",
+      "analyzed_at": "2026-12-31T19:31:59.293765+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "o7fdin8w5jw",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Wrong Reasoning Beat Right Reasoning — Subbarao Kambhampati",
+    "url": "https://www.youtube.com/shorts/o7fdin8w5jw",
+    "published_at": "2026-12-31T07:31:49+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "What if you train a model on deliberately wrong reasoning? Subbarao Kambhampati and colleagues at Arizona State University trained small models to solve mazes, then swapped the worked steps so that each maze came with the steps for a different one. The right answers stayed. The swapped models did as well or better in almost every test, most clearly on kinds of maze they hadn't seen in training.\n\n\"Beyond Semantics: The Unreasonable Effectiveness of Reasonless Intermediate Tokens\" (Valmeekam, Palo",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-31T19:32:15.801906+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】What if you train a model on deliberately wrong reasoning? Subbarao Kambhampati and colleagues at Arizona State University trained small models to solve mazes, ",
+      "topics": [
+        "Fine-tuning",
+        "Evaluation & Benchmark",
+        "Reasoning"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-31T19:32:15.802100+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "9J_u7Z03zeo",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Matching Pictures and Words Without a Single Pair — Phillip Isola",
+    "url": "https://www.youtube.com/shorts/9J_u7Z03zeo",
+    "published_at": "2026-12-31T07:28:13+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Can you match pictures to words without ever seeing a single matched pair? In 1688 William Molyneux asked John Locke something similar: would a person born blind, given sight, recognise by eye the shapes they knew by touch?\n\nMIT professor Phillip Isola explains how a model trained only on images and a model trained only on text can be lined up by rotating one onto the other. The match is coarse, not exact: it gets broad categories right, not every picture. In 2011 researchers put Molyneux's ques",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-31T19:32:34.448893+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Can you match pictures to words without ever seeing a single matched pair? In 1688 William Molyneux asked John Locke something similar: would a person born blin",
+      "topics": [
+        "Multimodal"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-31T19:32:34.449083+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "qaJI9B_rcsg",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "The Busy Beaver Problem: Why Maths Never Runs Out — Tom Zahavy",
+    "url": "https://www.youtube.com/shorts/qaJI9B_rcsg",
+    "published_at": "2026-12-31T06:45:21+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "There's a list of numbers that no single algorithm can ever work through. That may be why maths never runs out.\n\nTom Zahavy, Research Scientist at Google DeepMind, on the halting problem and the Busy Beaver numbers: of all the programs of a given size, which one runs the longest and still stops? To find out, you have to sort every program into those that halt and those that never do.\n\nA note on the fifth number: the winning machine was first reported by Heiner Marxen and Jürgen Buntrock in 1990.",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2026-12-31T19:32:50.929600+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】There's a list of numbers that no single algorithm can ever work through. That may be why maths never runs out. Tom Zahavy, Research Scientist at Google DeepMin",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2026-12-31T19:32:50.929813+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "r9tQdoU5Frk",
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "channel_name": "Prompt Engineering",
@@ -27,7 +140,7 @@
       "analyzed_at": "2026-12-30T23:31:48.097382+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "kqimU5VZ4Fw",
@@ -57,7 +170,7 @@
       "analyzed_at": "2026-12-30T23:32:00.940995+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "c_40MUJu67Q",
@@ -6819,34 +6932,6 @@
       "speaker": "David Shapiro",
       "technical_level": "Intermediate",
       "analyzed_at": "2026-11-25T07:00:12.860051+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "6hbiQyWUldg",
-    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
-    "channel_name": "David Shapiro",
-    "title": "I hate to admit this",
-    "url": "https://www.youtube.com/watch?v=6hbiQyWUldg",
-    "published_at": "2026-10-02T14:05:21+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "My book about Post-Labor Economics - \"Labor Zero\" is now available on Amazon for pre-order: https://www.amazon.com/dp/B0HGN2N25V",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-02T17:31:47.189324+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】My book about Post-Labor Economics - \"Labor Zero\" is now available on Amazon for pre-order:",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "David Shapiro",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860078+00:00",
       "_fallback": true
     }
   }
