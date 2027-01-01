@@ -8,29 +8,29 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:51.853473+00:00",
-    "updated_at": "2027-01-01T05:28:54.142216+00:00"
+    "updated_at": "2027-01-01T19:28:28.068085+00:00"
   },
   {
     "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
     "name": "AI Explained",
     "url": "https://www.youtube.com/@aiexplained-official",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
-    "content_focus": "该频道主要聚焦于大语言模型的前沿行业动态、政策监管及社会影响，同时也涵盖学术研究与多模态技术进展。其独特之处在于能够将复杂的AI新闻与技术迭代提炼为清晰易懂的深度解析，并关注地缘政治与国家安全层面的宏观视角。非常适合希望紧跟AI发展浪潮的技术从业者、研究人员以及对人工智能社会影响感兴趣的普通科技爱好者观看。",
+    "content_focus": "AI Explained 频道主要聚焦于大语言模型的前沿动态、行业发展趋势及其对社会的影响。该频道擅长从宏观战略和深度解析的独特视角切入，将复杂的模型更新与国家安全、商业变革等宏大背景相结合。非常适合关注AI行业走向的技术从业者、研究人员以及对人工智能未来发展感兴趣的科技爱好者观看。",
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:54.105017+00:00",
-    "updated_at": "2027-01-01T05:28:54.174611+00:00"
+    "updated_at": "2027-01-01T19:28:28.101993+00:00"
   },
   {
     "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
     "name": "Yannic Kilcher",
     "url": "https://www.youtube.com/@YannicKilcher",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZHmQk67mSJgfCCTn7xBfew",
-    "content_focus": "该频道专注于大语言模型的前沿学术论文深度解析、模型架构创新以及微调技术。其特色在于通过严谨的技术拆解与生动的个人风格，将复杂的AI研究转化为易于理解的内容。非常适合AI研究人员、算法工程师以及希望深入了解LLM底层技术的技术爱好者观看。",
+    "content_focus": "Yannic Kilcher 频道专注于深度学习与大模型领域的前沿进展，涵盖模型架构、微调技术以及行业与社会影响等核心话题。其最大特色是通过硬核且深入浅出的学术论文解读，剖析复杂算法的底层原理与技术细节。该频道最适合对大模型底层技术有强烈好奇心、希望跟进AI最新学术突破的研究人员、开发者及技术爱好者观看。",
     "is_seed": true,
-    "active_score": 0,
+    "active_score": 1,
     "added_at": "2026-05-13T09:24:56.931738+00:00",
-    "updated_at": "2027-01-01T05:28:54.272743+00:00"
+    "updated_at": "2027-01-01T19:28:28.132785+00:00"
   },
   {
     "channel_id": "UCSdphiIAFdD_16nNOpliTIw",
@@ -41,61 +41,61 @@
     "is_seed": true,
     "active_score": 0,
     "added_at": "2026-05-13T09:24:58.979663+00:00",
-    "updated_at": "2027-01-01T05:28:54.309864+00:00"
+    "updated_at": "2027-01-01T19:28:28.267519+00:00"
   },
   {
     "channel_id": "UCrXSVX9a1mj8l0CMLwKgMVw",
     "name": "AI Jason",
     "url": "https://www.youtube.com/@AIJasonZ",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw",
-    "content_focus": "该频道主要聚焦于大语言模型（LLM）的智能体（Agent）、多模态应用、提示词工程及工具调用等前沿AI主题。其特色在于通过盘点实用的开源项目与极端精简的提示词，展示如何快速构建个人应用栈并实现商业变现，风格偏向实战与副业赚钱。非常适合独立开发者、AI爱好者以及希望利用大模型技术实现快速变现和落地的创作者观看。",
+    "content_focus": "AI Jason 频道主要聚焦于大语言模型应用开发，涵盖智能体（Agent）、多模态、提示词工程和工具使用等前沿技术。其独特之处在于结合开源项目与实战案例，直观展示如何利用 LLM 快速构建 SaaS 应用及自动化工作流。该频道非常适合想要探索 AI 变现、独立开发者以及希望将大模型快速落地到实际产品中的技术爱好者观看。",
     "is_seed": true,
-    "active_score": 0,
+    "active_score": 1,
     "added_at": "2026-05-13T09:25:03.963499+00:00",
-    "updated_at": "2027-01-01T05:28:54.342616+00:00"
+    "updated_at": "2027-01-01T19:28:28.345250+00:00"
   },
   {
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "name": "Two Minute Papers",
     "url": "https://www.youtube.com/@TwoMinutePapers",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
-    "content_focus": "该频道主要聚焦于人工智能与大语言模型的前沿研究进展、产业动态及社会影响，涵盖提示词工程、检索增强生成（RAG）、AI安全与对齐等多个核心领域。主持人Dr. Károly Zsolnai-Fehér通过标志性的“两分钟”精炼风格和生动的可视化演示，将复杂的学术论文与行业大新闻转化为通俗易懂的视觉化短片。该频道非常适合希望快速跟进AI领域最新突破、了解技术落地与社会影响的科技爱好者、研究人员及行业从业者观看。",
+    "content_focus": "该频道主要聚焦于人工智能与大语言模型的前沿研究进展、产业动态及社会影响，涵盖提示词工程、模型评估、检索增强生成（RAG）以及安全对齐等多个核心领域。其独特之处在于通过精炼生动的快节奏解说，将复杂的学术论文和技术突破转化为大众易懂的视觉化内容。非常适合人工智能领域的科研人员、技术开发者以及对前沿科技感兴趣的广大爱好者观看。",
     "is_seed": true,
-    "active_score": 0,
+    "active_score": 3,
     "added_at": "2026-05-13T09:25:06.568868+00:00",
-    "updated_at": "2027-01-01T05:28:54.445749+00:00"
+    "updated_at": "2027-01-01T19:28:28.425119+00:00"
   },
   {
     "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
     "name": "Prompt Engineering",
     "url": "https://www.youtube.com/@engineerprompt",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDq7SjbgRKty5TgGafW8Clg",
-    "content_focus": "该频道专注于大语言模型领域，重点涵盖智能体（Agent）、多模态模型以及评测基准等前沿技术。其内容特色在于紧跟行业最新动态，通过实际的模型蒸馏、性能对比和版本解析等硬核实践，揭示技术背后的落地效果。非常适合AI开发者、研究人员以及希望深入了解大模型应用与优化的技术从业者观看。",
+    "content_focus": "该频道专注于大语言模型领域，核心涵盖模型评测与基准、智能体（Agent）、多模态技术及提示词工程等前沿主题。其特色在于紧跟行业最新动态，通过深度解析Claude、Qwen、Grok等主流模型的发布与技术创新，提供极具时效性的实战与蒸馏训练见解。非常适合AI研究人员、开发者以及希望紧跟大模型技术演进的行业从业者观看。",
     "is_seed": true,
-    "active_score": 0,
+    "active_score": 3,
     "added_at": "2026-05-13T09:25:08.955538+00:00",
-    "updated_at": "2027-01-01T05:28:54.483899+00:00"
+    "updated_at": "2027-01-01T19:28:28.540433+00:00"
   },
   {
     "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
     "name": "Machine Learning Street Talk",
     "url": "https://www.youtube.com/@MachineLearningStreetTalk",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
-    "content_focus": "Machine Learning Street Talk 频道主要聚焦于大语言模型的前沿研究与认知探讨、产业应用及社会影响、模型推理能力及基准评估等深度话题。该频道通过邀请业内顶尖专家进行长访谈，剖析技术背后的底层逻辑、哲学思考与工程实践，展现出深刻且具批判性的独特视角。它最适合人工智能研究员、资深开发者以及对大模型技术本质和未来趋势感兴趣的高级从业者观看。",
+    "content_focus": "Machine Learning Street Talk 频道主要深入探讨前沿大模型研究、认知科学、行业应用及推理能力等核心LLM议题。其独特之处在于邀请顶尖学者与行业专家进行深度对话，剖析技术背后的深层原理、局限性及社会影响，而非流于表面的功能介绍。该频道非常适合AI研究人员、高级工程师以及对人工智能哲学与前沿进展感兴趣的深度学习从业者观看。",
     "is_seed": true,
-    "active_score": 0,
+    "active_score": 15,
     "added_at": "2026-05-13T09:25:12.030214+00:00",
-    "updated_at": "2027-01-01T05:28:54.586958+00:00"
+    "updated_at": "2027-01-01T19:28:28.574179+00:00"
   },
   {
     "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
     "name": "David Shapiro",
     "url": "https://www.youtube.com/@DaveShap",
     "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvKRFNawVcuz4b9ihUTApCg",
-    "content_focus": "该频道主要聚焦于大语言模型引发的行业变革、社会影响及后劳动力经济等宏观议题。其独特之处在于将前沿AI技术与社会学、经济学深度结合，探讨AI对人类社会的长期重塑。非常适合对人工智能的社会影响、未来经济形态以及科技治理感兴趣的研究者、政策制定者及广大公众观看。",
+    "content_focus": "David Shapiro频道的视频内容高度聚焦于大语言模型（LLM）对人类社会的深远影响，重点探讨后劳动经济学、AI政策监管及未来趋势等宏观议题。其独特之处在于将前沿AI技术与社会学、政治学和人类未来命运深度结合，剖析AI普及带来的结构性变革。该频道非常适合对人工智能的社会影响、经济转型以及AGI时代人类生存发展感兴趣的研究者、政策制定者和普通科技爱好者观看。",
     "is_seed": true,
-    "active_score": 0,
+    "active_score": 1,
     "added_at": "2026-05-13T09:25:15.878631+00:00",
-    "updated_at": "2027-01-01T05:28:54.624432+00:00"
+    "updated_at": "2027-01-01T19:28:28.605284+00:00"
   }
 ]

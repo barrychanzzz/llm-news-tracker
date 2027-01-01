@@ -1,5 +1,199 @@
 [
   {
+    "video_id": "L2W1UTsddKs",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "I Thought I Was Too Stupid for the Literature — Kevin Buzzard",
+    "url": "https://www.youtube.com/shorts/L2W1UTsddKs",
+    "published_at": "2027-01-01T15:00:51+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "As a student, whenever he didn't understand something in the literature, Kevin Buzzard assumed it was because he was stupid. As an established professor, he began to wonder whether the literature itself was right. That led to a crisis, and to a question: could a machine check mathematics?\n\nTwo things he adds elsewhere in our conversation. The software really could check proofs with superhuman accuracy, but at the time 99 percent of what it was checking was \"really, really basic material\". And \"f",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2027-01-01T19:28:59.047024+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】As a student, whenever he didn't understand something in the literature, Kevin Buzzard assumed it was because he was stupid. As an established professor, he beg",
+      "topics": [
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2027-01-01T19:28:59.047201+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "GTzSRg32UQQ",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Even the Whole Universe Runs Out — Adam Becker",
+    "url": "https://www.youtube.com/shorts/GTzSRg32UQQ",
+    "published_at": "2027-01-01T15:00:19+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Jeff Bezos says we have to go into space so that our energy use can keep growing. Astrophysicist Adam Becker follows that thought to the end: even with a free faster-than-light drive, in less than 4,000 years we'd be using all the energy in the observable universe. It's like a pond where the leaves double at every step. One step before it's full, it's only half covered, and a second pond buys you just one more step.\n\nThe sums assume growth of 3 percent a year, the rate Bezos used in his 2019 tal",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2027-01-01T19:29:11.107360+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Jeff Bezos says we have to go into space so that our energy use can keep growing. Astrophysicist Adam Becker follows that thought to the end: even with a free f",
+      "topics": [
+        "Industry & Society"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2027-01-01T19:29:11.107518+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "NuBl1JfeysE",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Learning to Be a Lobster — Stefania Druga",
+    "url": "https://www.youtube.com/shorts/NuBl1JfeysE",
+    "published_at": "2027-01-01T14:59:21+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Could you learn to steer a body with six extra arms? In the 1980s Jaron Lanier tried it in virtual reality, informally: he gave people the body of a lobster, and they learned to control it. (Stefania says shrimp, it was a lobster.) In a later study, people with a third arm in virtual reality learned to hit more targets than people with two. Paul Bach-y-Rita, whom Stefania also mentions, worked on something related: a device that turned pictures into touch on the skin, as an aid for blind people.",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2027-01-01T19:29:26.514507+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Could you learn to steer a body with six extra arms? In the 1980s Jaron Lanier tried it in virtual reality, informally: he gave people the body of a lobster, an",
+      "topics": [
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2027-01-01T19:29:26.514658+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "cRAcynP5T2s",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Stefania Druga: Draw a Square with Your Body",
+    "url": "https://www.youtube.com/shorts/cRAcynP5T2s",
+    "published_at": "2027-01-01T14:59:00+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Stand up and draw a square without a pencil. Which way do you turn, and when? Stefania Druga of Sakana AI on solving a problem by projecting it onto your own body. The idea goes back to Seymour Papert and Logo, the language in which children steer a robot turtle. Papert called it \"body syntonic\". In his book, a circle is a little step forward and a little turn, again and again. And that small program, he writes, is \"an intuitive analog of the differential equation\".\n\nMindstorms: Children, Comput",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2027-01-01T19:29:43.249163+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Stand up and draw a square without a pencil. Which way do you turn, and when? Stefania Druga of Sakana AI on solving a problem by projecting it onto your own bo",
+      "topics": [
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2027-01-01T19:29:43.249312+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "4WIcjTNSbVw",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+    "url": "https://www.youtube.com/watch?v=4WIcjTNSbVw",
+    "published_at": "2027-01-01T13:21:24+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "Train one model only on pictures and another only on text. As they get bigger, they start to measure the world in similar ways. Why would that happen? I asked Prof. Phillip Isola (MIT) at NeurIPS 2026 in Sydney. He co-wrote the Platonic Representation Hypothesis, which says these models are heading towards the same picture of reality.\n\nSPONSOR:\n---\nCyber Fund built the Monastery to help founders ship products that were impossible a year ago.\nApply now: https://cyber.fund\n---\n\nPhillip is careful ",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2027-01-01T19:29:55.934639+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】Train one model only on pictures and another only on text. As they get bigger, they start to measure the world in similar ways. Why would that happen? I asked P",
+      "topics": [
+        "Multimodal",
+        "Reasoning",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2027-01-01T19:29:55.934792+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "TzuMMDc9zqk",
+    "channel_id": "UCMLtBahI5DMrt0NPvDSoIRQ",
+    "channel_name": "Machine Learning Street Talk",
+    "title": "The Bent-Wire Antenna That Beat the Human Design — Sebastian Risi",
+    "url": "https://www.youtube.com/shorts/TzuMMDc9zqk",
+    "published_at": "2027-01-01T04:49:44+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "A bent piece of wire that looks like a mistake, and it flew in space.\n\nSebastian Risi (Sakana AI and IT University of Copenhagen) on how a genetic algorithm designed an antenna for NASA. It had no idea what an antenna should look like, so it was free to try the odd shapes.\n\nNASA compared it with one human design, in pairs, on a model of the satellite: 38 against 93 percent efficiency. The size of the wire in our animation is ours.\n\nFull conversation coming soon on Machine Learning Street Talk.\n\n",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2027-01-01T19:30:08.794092+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】A bent piece of wire that looks like a mistake, and it flew in space. Sebastian Risi (Sakana AI and IT University of Copenhagen) on how a genetic algorithm desi",
+      "topics": [
+        "Inference Optimization",
+        "Research & Cognition"
+      ],
+      "speaker": "Various Guests",
+      "technical_level": "Advanced",
+      "analyzed_at": "2027-01-01T19:30:08.794268+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
+    "video_id": "r_ddRQwu7aI",
+    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
+    "channel_name": "Prompt Engineering",
+    "title": "Grok 5: All You Need to Know",
+    "url": "https://www.youtube.com/shorts/r_ddRQwu7aI",
+    "published_at": "2027-01-01T02:47:14+00:00",
+    "view_count": 0,
+    "duration": 0,
+    "duration_string": "",
+    "description": "SpaceX just released Grok 5 in beta, a 1.8 trillion parameter looped transformer for coding, engineering and knowledge work. It scores 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7, and costs less per task to run. Access is limited, so you have to apply.\n\nLooped transformers explained: https://www.youtube.com/watch?v=TPtfyKEAk6c\n\nSpaceX's post: https://spacexsi.com/news/grok-5\nApply for the beta: https://grok.com/grok-5-beta\nPlay the San Francisco racing demo: https:/",
+    "has_captions": false,
+    "raw_transcript": "",
+    "fetched_at": "2027-01-01T19:28:46.463067+00:00",
+    "analyzed": true,
+    "analysis": {
+      "summary": "【自动摘要】SpaceX just released Grok 5 in beta, a 1.8 trillion parameter looped transformer for coding, engineering and knowledge work. It scores 60 on the Artificial Anal",
+      "topics": [
+        "Model Architecture",
+        "Evaluation & Benchmark"
+      ],
+      "speaker": "Unknown",
+      "technical_level": "Intermediate",
+      "analyzed_at": "2027-01-01T19:28:46.463407+00:00",
+      "_fallback": true
+    },
+    "subtitle_retries": 1
+  },
+  {
     "video_id": "wcggb08BiX4",
     "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
     "channel_name": "Two Minute Papers",
@@ -27,7 +221,7 @@
       "analyzed_at": "2026-12-31T19:31:59.293765+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "o7fdin8w5jw",
@@ -56,7 +250,7 @@
       "analyzed_at": "2026-12-31T19:32:15.802100+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "9J_u7Z03zeo",
@@ -83,7 +277,7 @@
       "analyzed_at": "2026-12-31T19:32:34.449083+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "qaJI9B_rcsg",
@@ -110,7 +304,7 @@
       "analyzed_at": "2026-12-31T19:32:50.929813+00:00",
       "_fallback": true
     },
-    "subtitle_retries": 2
+    "subtitle_retries": 3
   },
   {
     "video_id": "r9tQdoU5Frk",
@@ -6842,96 +7036,6 @@
       "speaker": "Dr. Károly Zsolnai-Fehér",
       "technical_level": "Beginner",
       "analyzed_at": "2026-11-25T07:00:12.859920+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "eN77oHqAiUU",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "What Are Claude Code Mods?",
-    "url": "https://www.youtube.com/shorts/eN77oHqAiUU",
-    "published_at": "2026-10-03T13:30:33+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Claude Code mods are small functions that run inside Claude Code and can let an action through, change it, or stop it before it happens. Skills, hooks and MCP servers can't do that, because they sit outside Claude Code. The full video shows how to install mods and the custom Claude Code I built with them: https://youtu.be/XaYubuLtW8M\n\n#ClaudeCode #ClaudeMods #Anthropic #AIAgents #codingagents",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-03T15:45:56.158378+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Claude Code mods are small functions that run inside Claude Code and can let an action through, change it, or stop it before it happens. Skills, hooks and MCP s",
-      "topics": [
-        "Agent",
-        "Multimodal",
-        "Tool Use",
-        "Industry & Society"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.859971+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "XaYubuLtW8M",
-    "channel_id": "UCDq7SjbgRKty5TgGafW8Clg",
-    "channel_name": "Prompt Engineering",
-    "title": "Claude Mods - The Biggest Claude Code Upgrade!",
-    "url": "https://www.youtube.com/watch?v=XaYubuLtW8M",
-    "published_at": "2026-10-03T13:15:06+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "Claude Code mods let you run your own JavaScript or TypeScript functions inside Claude Code. A mod can watch, change or stop a tool call before it runs, and it can draw its own panels in the terminal and the desktop app. In this video I explain what a Claude Code mod is and how it differs from hooks, skills and MCP servers. Then I show how to install mods from a marketplace and how I had Claude write a set of mods for my own workflow.\n\nThe session-audit prompt I use (by Vox): https://x.com/Voxyz",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-03T15:46:12.036958+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】Claude Code mods let you run your own JavaScript or TypeScript functions inside Claude Code. A mod can watch, change or stop a tool call before it runs, and it ",
-      "topics": [
-        "Agent",
-        "Prompt Engineering",
-        "Multimodal",
-        "Tool Use"
-      ],
-      "speaker": "Unknown",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860033+00:00",
-      "_fallback": true
-    }
-  },
-  {
-    "video_id": "EOyCHmyf1Hg",
-    "channel_id": "UCvKRFNawVcuz4b9ihUTApCg",
-    "channel_name": "David Shapiro",
-    "title": "I can't do everything",
-    "url": "https://www.youtube.com/watch?v=EOyCHmyf1Hg",
-    "published_at": "2026-10-03T11:41:55+00:00",
-    "view_count": 0,
-    "duration": 0,
-    "duration_string": "",
-    "description": "",
-    "has_captions": false,
-    "raw_transcript": "",
-    "fetched_at": "2026-10-03T15:46:30.271507+00:00",
-    "analyzed": true,
-    "subtitle_retries": 3,
-    "no_subtitle_count": 3,
-    "analysis": {
-      "summary": "【自动摘要】David Shapiro 发布，聚焦 Industry & Society：I can't do everything",
-      "topics": [
-        "Industry & Society"
-      ],
-      "speaker": "David Shapiro",
-      "technical_level": "Intermediate",
-      "analyzed_at": "2026-11-25T07:00:12.860051+00:00",
       "_fallback": true
     }
   }
